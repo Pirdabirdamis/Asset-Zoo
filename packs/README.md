@@ -11,8 +11,11 @@ packs/
       Assets/gltf/                      <- the models (.gltf + .bin + the shared texture)
     KayKit_Adventurers_2.0_FREE/
       Assets/gltf/  Characters/gltf/  Animations/gltf/Rig_Medium/
+  quaternius/
+    Fantasy Props MegaKit[Standard]/    <- Quaternius zips have no top folder, so the zip's name is used
+      License_Standard.txt
+      Exports/glTF/
   kenney/ ...
-  quaternius/ ...
 ```
 
 ## What stays in a pack
