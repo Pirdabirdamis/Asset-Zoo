@@ -1,0 +1,29 @@
+# Files that get created on their own and should never be committed.
+
+# macOS and Windows
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+desktop.ini
+
+# Editor leftovers
+*.swp
+*~
+.vscode/
+.idea/
+
+# Dev-only scripts (scripts/) may use npm; its downloads never belong in the repo.
+node_modules/
+
+# Local AI tool settings (each person's own)
+.claude/settings.local.json
+
+# Test output and logs
+*.log
+test-results/
+playwright-report/
+
+# Zips belong on the `inbox` branch, never on main (see RULES.md).
+*.zip

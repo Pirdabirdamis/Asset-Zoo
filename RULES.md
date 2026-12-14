@@ -1,0 +1,44 @@
+# Asset Zoo: Project Rules
+
+Read this before writing or changing anything. Follow it exactly unless I say otherwise in the chat.
+
+**This file is the one set of rules for every AI tool** (Claude, Gemini or any other). `CLAUDE.md`, `GEMINI.md` and `AGENTS.md` each say only "Read RULES.md first and follow it." Never copy these rules into those files; change them here.
+
+## What this is
+A private store of CC0 3D model packs (Kenney, Quaternius, KayKit), kept in the way their makers arranged them, plus the **Asset Zoo**: a phone-friendly three.js app to browse the packs, see models at real size, and pick the ones to use in Dreamers (and any later project).
+
+Dreamers (the game) lives in its own repo and has its own rules. Nothing here changes how it works. What leaves this repo is a **pick list**, and the models on it are copied into Dreamers.
+
+Read `docs/HANDOFF.md` at the start of every session and update it at the end.
+
+## Packs
+- Packs live in `packs/<author>/<pack-name>/` (for example `packs/kenney/nature-kit/`). **Keep the maker's own folder arrangement inside.** Never rename, move or edit files inside a pack.
+- Keep each pack's license file next to it, and add a row to `CREDITS.md` (author, pack, license, link, date added).
+- Keep only the glTF versions (`.glb`, or `.gltf` with its `.bin` and textures). Leave out the FBX, OBJ and Blender copies to keep the repo small, unless I ask for them.
+- **Never commit zip files to `main`.** I upload zips to a branch named `inbox`; the unzipped pack goes onto a new branch from `main`.
+- Keep the repo under about 1 GB, and any single file under 50 MB (GitHub refuses 100 MB).
+
+## The catalog
+- `catalog/` is **generated** by the scripts in `scripts/`, never edited by hand. It holds one JSON file per pack and a small thumbnail for every model.
+- Each model's entry records: name, pack, path, category (from its folder), real size in meters, triangle count, textures, animations, and flags for anything odd (very large or small, pivot not at the base, big textures).
+- The app browses the catalog and loads a model only when it is shown. It never loads a whole pack at once.
+
+## Technical givens
+- three.js **0.187.0**, loaded through the import map in `index.html`, with **the same two lines as Dreamers** (`three` and `three/addons/`). Never mix versions.
+- The app is plain ES modules that run as-is from static hosting: no build tools, no npm. Dev-only scripts in `scripts/` may use npm (they have their own `package.json`); the app never imports from `scripts/`.
+- One renderer and one canvas for the whole app. Pixel ratio: `Math.min(window.devicePixelRatio, 2)`.
+- **Touch first.** Everything works with touch alone; keyboard and mouse are for testing.
+- **Phone memory comes first.** Load models in small groups, show them, and free them (geometries, materials, textures) before the next group. After leaving a pack, `renderer.info.memory` should drop back down.
+- Unsure about a three.js API? Check https://threejs.org/docs/llms.txt, and `docs/TOOLBOX.md` in the Dreamers repo lists the ready-made parts three.js already ships. Use those before writing your own.
+
+## Working in the repo
+- **One AI per task.** Before starting, check that no other open branch changes the same files.
+- **Never work on `main`.** Start each task from the latest `main`, on a new branch named for the tool and the task, such as `claude/catalog-script`.
+- **I test before anything merges.** I try the branch on my phone and merge it myself. Never merge your own work.
+- **Roles by default:** Claude writes code; Gemini drafts writing in `docs/`. Either may do the other when I ask.
+- Before coding, say in one or two lines which files you'll change and why.
+- In a chat, give **whole files**, never partial snippets. Working in the repo, change the files on your branch.
+- After working, list every file changed or added, and update `docs/HANDOFF.md`.
+- **Never rename, move or delete files without asking.** (Adding a new pack never counts as editing an old one.)
+- If a request would break a rule above, say so and suggest the rule-following way.
+- Keep code plain and commented where the reason isn't obvious; I'm learning as I build.
