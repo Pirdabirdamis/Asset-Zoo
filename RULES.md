@@ -20,9 +20,26 @@ Read `docs/HANDOFF.md` at the start of every session and update it at the end.
 - Keep the repo under about 1 GB, and any single file under 50 MB (GitHub refuses 100 MB).
 
 ## The catalog
-- `catalog/` is **generated** by the scripts in `scripts/`, never edited by hand. It holds one JSON file per pack and a small thumbnail for every model.
-- Each model's entry records: name, pack, path, category (from its folder), real size in meters, triangle count, textures, animations, and flags for anything odd (very large or small, pivot not at the base, big textures).
-- The app browses the catalog and loads a model only when it is shown. It never loads a whole pack at once.
+- `catalog/` is **generated** by `node scripts/build_catalog.mjs`, never edited by hand. It holds one JSON file per pack, an index, and a small thumbnail for every model. Rebuild it whenever a pack is added (the script skips packs that are already done; `--force` redoes them).
+- Each model's entry records: name, pack, path, category (worked out from its name and folder, or from the maker's own category where the pack lists one), real size in meters, triangle count, textures, animations, and flags for anything odd (very large or small, pivot not at the base, big textures).
+- The app browses the catalog and loads a model only when its 3D view is opened. It never loads a whole pack at once, and it works without the model files at all (thumbnails and facts only), so a copy of just the catalog can be used as a private preview.
+- The pick list is what leaves the zoo: plain text naming each model's pack, folder and file. It is the input for putting chosen models into Dreamers.
+
+## Folder structure
+```
+RULES.md                these rules (CLAUDE.md, GEMINI.md, AGENTS.md point here)
+README.md, CREDITS.md
+docs/                   HANDOFF.md
+packs/<maker>/<pack>/   the packs, as their makers arranged them
+catalog/                GENERATED: index.json, packs/<pack>.json, thumbs/<pack>/*.webp
+scripts/                dev-only tools: ingest_pack.py (adds a pack), build_catalog.mjs + catalog_page.js (makes the catalog)
+index.html, style.css   the zoo page
+src/main.js             starts the zoo, nothing else
+src/catalog.js          reads the catalog; sizes, flags and search in plain words
+src/picks.js            the pick list and its screen
+src/viewer.js           the 3D view (three.js); only downloaded when 3D is asked for
+src/ui/                 browser.js (packs, filters, grid), detail.js (a model's sheet)
+```
 
 ## Technical givens
 - three.js **0.187.0**, loaded through the import map in `index.html`, with **the same two lines as Dreamers** (`three` and `three/addons/`). Never mix versions.
