@@ -10,8 +10,17 @@ async function getJson(url) {
 }
 
 // The list of packs, without their models.
-export async function loadIndex() {
-  return getJson('catalog/index.json');
+let indexPromise = null;
+export function loadIndex() {
+  indexPromise ??= getJson('catalog/index.json').catch((error) => { indexPromise = null; throw error; });
+  return indexPromise;
+}
+
+// Find one model by its pack id and file path, or null if the catalog does not have it.
+export async function findModel(packId, file) {
+  const header = (await loadIndex()).packs.find((p) => p.id === packId);
+  if (!header) return null;
+  return (await loadPack(header)).models.find((m) => m.file === file) ?? null;
 }
 
 // One pack with all its models. Each model gets a `pack` link back to its header.

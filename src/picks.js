@@ -2,6 +2,9 @@
 // survives closing the tab) and copied out as plain text, which is what carries
 // the choice to Dreamers.
 
+import { findModel } from './catalog.js';
+import { thumbElement } from './thumb.js';
+
 const KEY = 'asset-zoo-picks-v1';
 const listeners = new Set();
 
@@ -22,11 +25,6 @@ function writeStore(items) {
     // keep going without saving
   }
 }
-
-// The thumbnail's address follows from the pack and file (the same rule scripts/build_catalog.mjs uses),
-// so a pick pasted back in from text can find its picture again.
-const slug = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-const thumbFor = (p) => p.thumb ?? `catalog/thumbs/${p.pack}/${slug(p.file.replace(/\.(gltf|glb)$/i, ''))}.webp`;
 
 let items = readStore();
 const keyOf = (model) => `${model.pack.id}/${model.file}`;
@@ -58,6 +56,7 @@ export const picks = {
         flags: model.flags,
         license: model.pack.license.id,
         thumb: model.thumb,
+        sprite: model.sprite,
       }];
     }
     changed();
@@ -80,12 +79,13 @@ export const picks = {
 
   // The text that goes to Dreamers. The thumbnail is left out (it is only for this screen).
   exportText() {
-    const list = items.map(({ thumb, key, ...rest }) => rest);
+    const list = items.map(({ thumb, sprite, key, ...rest }) => rest);
     return JSON.stringify({ assetZooPicks: 1, picks: list }, null, 1);
   },
 
   // Add picks from pasted text. Returns how many were new, or throws if the text is not a pick list.
-  importText(text) {
+  // Each pick's picture is looked up in the catalog, since the copied text leaves it out.
+  async importText(text) {
     let data;
     try { data = JSON.parse(text); } catch { data = null; }
     if (!data || data.assetZooPicks !== 1 || !Array.isArray(data.picks)) throw new Error('That is not an Asset Zoo pick list.');
@@ -94,7 +94,8 @@ export const picks = {
       if (!p.pack || !p.file) continue;
       const key = `${p.pack}/${p.file}`;
       if (items.some((x) => x.key === key)) continue;
-      items = [...items, { ...p, key, thumb: thumbFor(p) }];
+      const model = await findModel(p.pack, p.file).catch(() => null);
+      items = [...items, { ...p, key, thumb: model?.thumb, sprite: model?.sprite }];
       added++;
     }
     changed();
@@ -144,7 +145,7 @@ export function mountPicksPanel(panel, button, countLabel) {
       const list = el('ul', { class: 'pick-list' });
       for (const p of items) {
         list.append(el('li', {},
-          el('img', { src: thumbFor(p), alt: '', width: '48', height: '48' }),
+          thumbElement(p),
           el('span', { class: 'pick-text' }, el('strong', {}, p.name.replace(/[_-]+/g, ' ')), el('small', {}, p.packName)),
           el('button', { type: 'button', class: 'icon', 'aria-label': `Remove ${p.name}`, onclick: () => picks.remove(p.key) }, '×')));
       }
@@ -172,8 +173,8 @@ export function mountPicksPanel(panel, button, countLabel) {
         el('button', { type: 'button', class: 'primary', disabled: items.length ? null : '', onclick: async () => { status.textContent = (await copyText(out.value, out)) ? 'Copied. Paste it to Claude.' : 'Could not copy automatically: press and hold the text below, then Copy.'; } }, 'Copy the list'),
         clearButton),
       status, out, paste,
-      el('button', { type: 'button', onclick: () => {
-        try { status.textContent = `Added ${picks.importText(paste.value)} new pick(s).`; paste.value = ''; } catch (error) { status.textContent = error.message; }
+      el('button', { type: 'button', onclick: async () => {
+        try { status.textContent = `Added ${await picks.importText(paste.value)} new pick(s).`; paste.value = ''; } catch (error) { status.textContent = error.message; }
       } }, 'Add pasted picks'));
   }
 

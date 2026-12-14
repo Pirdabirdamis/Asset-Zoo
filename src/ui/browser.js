@@ -2,6 +2,7 @@
 
 import { FLAGS, formatCount, formatSize, loadPack, matches, prettyName, sortModels } from '../catalog.js';
 import { picks } from '../picks.js';
+import { thumbElement } from '../thumb.js';
 import { openDetail } from './detail.js';
 
 const PAGE = 120;                       // cards drawn at a time, so a phone is never asked to draw 900 at once
@@ -89,7 +90,7 @@ export function initBrowser(index) {
     const flags = model.flags.map((f) => el('span', { class: `chip ${f}`, title: FLAGS[f].text }, FLAGS[f].label));
     return el('article', { class: 'card', 'data-i': String(i) },
       el('button', { type: 'button', class: 'card-main', 'aria-label': `${prettyName(model.name)}, details` },
-        el('img', { src: model.thumb, alt: '', loading: 'lazy', width: '256', height: '256' }),
+        thumbElement(model, { lazy: true }),
         el('span', { class: 'card-name' }, prettyName(model.name)),
         el('span', { class: 'card-meta' }, `${formatSize(model.size)} · ${formatCount(model.tris)} tris`),
         el('span', { class: 'chips' }, ...flags)),

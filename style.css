@@ -77,7 +77,9 @@ textarea { padding: 8px 10px; width: 100%; resize: vertical; }
 #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; padding: 0 12px 12px; }
 .card { position: relative; content-visibility: auto; contain-intrinsic-size: 220px; }
 .card-main { display: flex; flex-direction: column; align-items: stretch; width: 100%; height: 100%; padding: 6px 6px 8px; text-align: left; background: var(--panel); border-radius: 12px; gap: 2px; }
-.card-main img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 8px; background: #252e3b; object-fit: contain; }
+.thumb { display: block; border-radius: 8px; background-color: #252e3b; object-fit: contain; }
+.thumb.sprite { background-repeat: no-repeat; }
+.card-main .thumb { width: 100%; height: auto; aspect-ratio: 1; }
 .card-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 2px; }
 .card-meta { color: var(--muted); font-size: 12px; padding: 0 2px; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; padding: 2px 2px 0; min-height: 18px; }
@@ -101,7 +103,7 @@ textarea { padding: 8px 10px; width: 100%; resize: vertical; }
 .row > .primary { flex: 1 1 auto; }
 
 .media { position: relative; border-radius: 12px; background: #252e3b; overflow: hidden; }
-.big-thumb { display: block; width: 100%; max-height: 46vh; object-fit: contain; aspect-ratio: 1; }
+.big-thumb { width: min(100%, 46vh); height: auto; margin: 0 auto; aspect-ratio: 1; border-radius: 0; background-color: transparent; }
 .viewer-host { width: 100%; height: min(58vh, 460px); }
 .viewer-host canvas { display: block; width: 100%; height: 100%; touch-action: none; }
 
@@ -118,7 +120,7 @@ dd { margin: 0; word-break: break-word; }
 
 .pick-list { list-style: none; margin: 0; padding: 0; }
 .pick-list li { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
-.pick-list img { width: 48px; height: 48px; border-radius: 8px; background: #252e3b; object-fit: contain; }
+.pick-list .thumb { flex: none; width: 48px; height: 48px; }
 .pick-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .pick-text strong, .pick-text small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pick-text small { color: var(--muted); }

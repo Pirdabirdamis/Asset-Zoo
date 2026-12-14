@@ -2,6 +2,7 @@
 // words, an optional live 3D view, and the pick button.
 
 import { picks } from '../picks.js';
+import { thumbElement } from '../thumb.js';
 import { FLAGS, formatBytes, formatSize, modelUrl, prettyName } from '../catalog.js';
 
 const sheet = document.getElementById('detail');
@@ -56,7 +57,7 @@ function draw() {
   host.remove();
 
   const pack = model.pack;
-  const thumb = el('img', { src: model.thumb, alt: prettyName(model.name), class: 'big-thumb' });
+  const thumb = thumbElement(model, { className: 'big-thumb', alt: prettyName(model.name) });
   const media = el('div', { class: 'media' }, thumb);
   const note = el('p', { class: 'hint', role: 'status' });
 
