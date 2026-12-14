@@ -129,6 +129,7 @@ def main():
     ap.add_argument('--also', action='append', default=[], metavar='PATTERN',
                     help='also keep files matching this pattern (relative to the pack folder); repeatable')
     ap.add_argument('--packs-dir', default='packs')
+    ap.add_argument('--force', action='store_true', help='copy even if every model is already in packs/')
     args = ap.parse_args()
 
     zip_path = Path(args.zip)
@@ -206,6 +207,19 @@ def main():
         for problem in problems:
             print('  PROBLEM:', problem)
 
+        # Duplicate check: are these models already somewhere in packs/? Same bytes = same model.
+        packs_dir = Path(args.packs_dir)
+        known = {}
+        if packs_dir.exists():
+            for q in packs_dir.rglob('*'):
+                if q.is_file() and q.suffix.lower() in ('.gltf', '.glb'):
+                    known.setdefault(sha256(q), q)
+        dupes = [(m, known[sha256(m)]) for m in models if sha256(m) in known]
+        everything_is_dupe = bool(dupes) and len(dupes) == len(models)
+        if dupes:
+            where = sorted({str(old.relative_to(packs_dir).parts[:2]) for _, old in dupes})
+            print(f'  DUPLICATES: {len(dupes)} of {len(models)} models are byte-identical to files already in packs/ ({", ".join(where[:3])})')
+
         # License check: say plainly whether the pack is CC0, and show the wording if not.
         licenses = [p for p in keep if p.parent == root and LICENSE_NAME.search(p.stem) and p.suffix.lower() in ('.txt', '.md')]
         if not licenses:
@@ -223,6 +237,9 @@ def main():
         if args.dry_run:
             print('Dry run: nothing copied.')
             return 1 if problems else 0
+        if everything_is_dupe and not args.force:
+            print('  Every model is already in packs/, so nothing was copied. (Use --force to copy anyway.)')
+            return 0
 
         dest = Path(args.packs_dir) / args.maker / pack_name
         if dest.exists():

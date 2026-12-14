@@ -1,0 +1,76 @@
+Grab3D: free 3D models (https://grab3d.com)
+
+LICENSE: CC0 1.0 Universal (Public Domain Dedication)
+All models in this archive are dedicated to the public domain. You may copy, modify,
+distribute and use them, even for commercial purposes, without asking permission
+and without attribution.
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Downloaded: 2026-12-12
+Included files:
+- Coral Reef Cluster: coral-reef-cluster/coral-reef-cluster.glb  (https://grab3d.com/models/nature/coral-reef-cluster/)
+- Bioluminescent Coral Lamp: bioluminescent-coral-lamp/bioluminescent-coral-lamp.glb  (https://grab3d.com/models/props/bioluminescent-coral-lamp/)
+- Brain Coral: coral-brain-round/coral-brain-round.glb  (https://grab3d.com/models/nature/coral-brain-round/)
+- Brass Diving Helmet: diving-helmet-brass/diving-helmet-brass.glb  (https://grab3d.com/models/props/diving-helmet-brass/)
+- Bubble Vent Rocks: bubble-vent-rocks/bubble-vent-rocks.glb  (https://grab3d.com/models/nature/bubble-vent-rocks/)
+- Diving Bell Station: diving-bell-station/diving-bell-station.glb  (https://grab3d.com/models/props/diving-bell-station/)
+- Glowing Sea Plant: glowing-sea-plant/glowing-sea-plant.glb  (https://grab3d.com/models/nature/glowing-sea-plant/)
+- Kelp Forest Cluster: kelp-forest-cluster/kelp-forest-cluster.glb  (https://grab3d.com/models/nature/kelp-forest-cluster/)
+- Mini Submarine: mini-submarine/mini-submarine.glb  (https://grab3d.com/models/vehicles/mini-submarine/)
+- Orange Table Coral: coral-table-orange/coral-table-orange.glb  (https://grab3d.com/models/nature/coral-table-orange/)
+- Pink Branching Coral: coral-branch-pink/coral-branch-pink.glb  (https://grab3d.com/models/nature/coral-branch-pink/)
+- Purple Sea Fan: coral-fan-purple/coral-fan-purple.glb  (https://grab3d.com/models/nature/coral-fan-purple/)
+- Reef Rock Cluster: reef-rock-cluster/reef-rock-cluster.glb  (https://grab3d.com/models/nature/reef-rock-cluster/)
+- Sand Ripple Floor Tile: sand-ripple-floor-tile/sand-ripple-floor-tile.glb  (https://grab3d.com/models/nature/sand-ripple-floor-tile/)
+- Scuba Tank Rack: scuba-tank-rack/scuba-tank-rack.glb  (https://grab3d.com/models/props/scuba-tank-rack/)
+- Sea Rock Arch: sea-rock-arch/sea-rock-arch.glb  (https://grab3d.com/models/nature/sea-rock-arch/)
+- Seagrass Patch: seagrass-patch/seagrass-patch.glb  (https://grab3d.com/models/nature/seagrass-patch/)
+- Sunken Amphora Pile: underwater-amphora-pile/underwater-amphora-pile.glb  (https://grab3d.com/models/props/underwater-amphora-pile/)
+- Sunken Anchor with Chain: sunken-anchor-chain/sunken-anchor-chain.glb  (https://grab3d.com/models/props/sunken-anchor-chain/)
+- Sunken Cargo Crates: sunken-cargo-crates/sunken-cargo-crates.glb  (https://grab3d.com/models/props/sunken-cargo-crates/)
+- Sunken Ruin Column: sunken-ruin-column/sunken-ruin-column.glb  (https://grab3d.com/models/buildings/sunken-ruin-column/)
+- Sunken Ship Bow: sunken-ship-bow/sunken-ship-bow.glb  (https://grab3d.com/models/props/sunken-ship-bow/)
+- Sunken Ship Mast: sunken-ship-mast/sunken-ship-mast.glb  (https://grab3d.com/models/props/sunken-ship-mast/)
+- Sunken Treasure Chest: underwater-treasure-trove/underwater-treasure-trove.glb  (https://grab3d.com/models/props/underwater-treasure-trove/)
+- Tall Kelp Strand: kelp-strand-tall/kelp-strand-tall.glb  (https://grab3d.com/models/nature/kelp-strand-tall/)
+- Underwater Cave Entrance: underwater-cave-entrance/underwater-cave-entrance.glb  (https://grab3d.com/models/nature/underwater-cave-entrance/)
+- Underwater Habitat Dome: underwater-habitat-dome/underwater-habitat-dome.glb  (https://grab3d.com/models/buildings/underwater-habitat-dome/)
+- Underwater Research Buoy: underwater-research-buoy/underwater-research-buoy.glb  (https://grab3d.com/models/props/underwater-research-buoy/)
+- Underwater Rock Pillar: underwater-rock-pillar/underwater-rock-pillar.glb  (https://grab3d.com/models/nature/underwater-rock-pillar/)
+- Underwater Signal Beacon: underwater-signal-beacon/underwater-signal-beacon.glb  (https://grab3d.com/models/props/underwater-signal-beacon/)
+
+ORIGIN / AI DISCLOSURE
+Procedural (built with Blender scripts, no AI model produced the geometry or textures directly).
+The generator scripts were written with the help of an AI coding assistant:
+- Coral Reef Cluster (coral-reef-cluster)
+- Bioluminescent Coral Lamp (bioluminescent-coral-lamp)
+- Brain Coral (coral-brain-round)
+- Brass Diving Helmet (diving-helmet-brass)
+- Bubble Vent Rocks (bubble-vent-rocks)
+- Diving Bell Station (diving-bell-station)
+- Glowing Sea Plant (glowing-sea-plant)
+- Kelp Forest Cluster (kelp-forest-cluster)
+- Mini Submarine (mini-submarine)
+- Orange Table Coral (coral-table-orange)
+- Pink Branching Coral (coral-branch-pink)
+- Purple Sea Fan (coral-fan-purple)
+- Reef Rock Cluster (reef-rock-cluster)
+- Sand Ripple Floor Tile (sand-ripple-floor-tile)
+- Scuba Tank Rack (scuba-tank-rack)
+- Sea Rock Arch (sea-rock-arch)
+- Seagrass Patch (seagrass-patch)
+- Sunken Amphora Pile (underwater-amphora-pile)
+- Sunken Anchor with Chain (sunken-anchor-chain)
+- Sunken Cargo Crates (sunken-cargo-crates)
+- Sunken Ruin Column (sunken-ruin-column)
+- Sunken Ship Bow (sunken-ship-bow)
+- Sunken Ship Mast (sunken-ship-mast)
+- Sunken Treasure Chest (underwater-treasure-trove)
+- Tall Kelp Strand (kelp-strand-tall)
+- Underwater Cave Entrance (underwater-cave-entrance)
+- Underwater Habitat Dome (underwater-habitat-dome)
+- Underwater Research Buoy (underwater-research-buoy)
+- Underwater Rock Pillar (underwater-rock-pillar)
+- Underwater Signal Beacon (underwater-signal-beacon)
+
+Details per model: https://grab3d.com/dl/<slug>/LICENSE.txt and https://grab3d.com/dl/<slug>/manifest.json

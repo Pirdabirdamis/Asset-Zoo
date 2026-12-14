@@ -21,6 +21,8 @@ Every pack in `packs/`, and where it came from. Most packs are CC0 (public domai
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 16": 33 plants (aloe, bamboo, cactus, orchid, rose, venus flytrap, lily pad, wheat and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 17": 57 ancient-world and alchemy models (alchemy lab gear, potions, Greek, Roman and Egyptian columns, a pyramid, Stonehenge, a Roman villa and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 18": 34 sci-fi models (airlock, cyberdeck, drone and repair bots, medical pod, hologram projector, moon-base dome, cyberpunk building and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
+| Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 19": 30 underwater models (coral, kelp, sunken ship bow and mast, diving bell, mini submarine, habitat dome, treasure trove and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
+| Grab3D (grab3d.com) | "grab3d-basket-2026-12-12": 34 RPG items (anvil, bow, campfire, cauldron, crown, dragon egg, knight helmet, spell book, treasure chest, wizard hat and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 
 ## Code libraries
 
