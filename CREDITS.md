@@ -16,6 +16,7 @@ Every pack in `packs/`, and where it came from. Most packs are CC0 (public domai
 | Quaternius | Medieval Village MegaKit [Standard] (176 modular building pieces; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
 | Quaternius | Stylized Nature MegaKit [Standard] (68 trees, rocks, plants and flowers; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
 | Quaternius | Bestiary - Dungeon Monsters Kit [Standard] (2 rigged monsters, Imp and Puglin, with colour variants; the free part of a larger pack) | **Quaternius Asset License v1.0, NOT CC0**: free to use in games, no credit required, but the asset files may not be redistributed as assets | https://quaternius.com/license.html | 2026-12-14 |
+| Grab3D (grab3d.com) | "grab3d-basket-2026-12-12": 34 haunted-house and abandoned-room props (dollhouse, gurney, tomb, wardrobe, cymbal monkey and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 
 ## Code libraries
 

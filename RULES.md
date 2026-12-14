@@ -5,7 +5,7 @@ Read this before writing or changing anything. Follow it exactly unless I say ot
 **This file is the one set of rules for every AI tool** (Claude, Gemini or any other). `CLAUDE.md`, `GEMINI.md` and `AGENTS.md` each say only "Read RULES.md first and follow it." Never copy these rules into those files; change them here.
 
 ## What this is
-A private store of 3D model packs (Kenney, Quaternius, KayKit; mostly CC0), kept in the way their makers arranged them, plus the **Asset Zoo**: a phone-friendly three.js app to browse the packs, see models at real size, and pick the ones to use in Dreamers (and any later project).
+A private store of 3D model packs (Kenney, Quaternius, KayKit and others; mostly CC0), kept in the way their makers arranged them, plus the **Asset Zoo**: a phone-friendly three.js app to browse the packs, see models at real size, and pick the ones to use in Dreamers (and any later project).
 
 Dreamers (the game) lives in its own repo and has its own rules. Nothing here changes how it works. What leaves this repo is a **pick list**, and the models on it are copied into Dreamers.
 
