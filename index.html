@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>Asset Zoo</title>
-  <meta name="claude:search" content="A browsable catalog of free 3D model packs: a grid of thumbnails you can search, filter by pack and category, and sort. Tap a model to see its size, triangle count and textures, and star the ones you want to keep in a pick list. It looks like a dark, phone-friendly asset store. Also known as a model library or asset browser.">
+  <meta name="claude:search" content="A browsable catalog of free 3D model packs: a grid of thumbnails you can search, filter by pack and category, and sort. Tap a model to see its size, triangle count and textures, and star the ones you want to keep in a pick list. It looks like a dark, phone-friendly asset store. Each pack can also be entered as a walkable 3D place, with every model at its true size. Also known as a model library or asset browser.">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0e1116">
 
@@ -42,6 +42,8 @@
     </select>
     <label class="toggle"><input id="light-only" type="checkbox"> Under 10k triangles</label>
     <span id="result-count"></span>
+    <!-- Shown when one pack is chosen: walk around inside it. Handled by src/ui/browser.js. -->
+    <button id="walk-in" class="primary" type="button" hidden>Walk in</button>
   </div>
 
   <main id="grid"></main>
@@ -52,6 +54,9 @@
 
   <!-- The pick list. Filled in by src/picks.js. -->
   <div id="picks-panel" class="sheet" hidden></div>
+
+  <!-- The walkable pack world. Filled in by src/world/hud.js while someone is inside. -->
+  <div id="world" hidden></div>
 
   <div id="load-error" hidden>
     <p>The catalog couldn't be loaded. If you opened this file straight from disk, serve the folder instead (for example <code>python3 -m http.server</code>) and open <code>http://localhost:8000</code>.</p>

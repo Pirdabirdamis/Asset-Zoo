@@ -4,6 +4,7 @@ import { FLAGS, formatCount, formatSize, loadPack, matches, prettyName, sortMode
 import { picks } from '../picks.js';
 import { thumbElement } from '../thumb.js';
 import { openDetail } from './detail.js';
+import { walkIn } from './walk.js';
 
 const PAGE = 120;                       // cards drawn at a time, so a phone is never asked to draw 900 at once
 const $ = (id) => document.getElementById(id);
@@ -29,6 +30,7 @@ export function initBrowser(index) {
   const countLabel = $('result-count');
   const grid = $('grid');
   const moreButton = $('more');
+  const walkButton = $('walk-in');
 
   const state = { pack: 'all', category: 'all', query: '', sort: 'name', light: false, shown: PAGE };
   let pool = [];            // every model in the chosen pack(s)
@@ -56,6 +58,9 @@ export function initBrowser(index) {
     state.category = 'all';
     state.shown = PAGE;
     paintPacks();
+    const header = index.packs.find((p) => p.id === id);
+    walkButton.hidden = !header;                       // only for one pack at a time
+    walkButton.textContent = header ? `Walk in: ${header.name}` : 'Walk in';
     const mine = ++token;
     const headers = id === 'all' ? index.packs : index.packs.filter((p) => p.id === id);
     const loaded = await Promise.all(headers.map(loadPack));
@@ -139,6 +144,13 @@ export function initBrowser(index) {
   sortSelect.addEventListener('change', () => { state.sort = sortSelect.value; state.shown = PAGE; refresh(); });
   lightToggle.addEventListener('change', () => { state.light = lightToggle.checked; state.shown = PAGE; refresh(); });
   moreButton.addEventListener('click', () => { state.shown += PAGE; drawCards(false); });
+  walkButton.addEventListener('click', async () => {
+    const header = index.packs.find((p) => p.id === state.pack);
+    if (!header) return;
+    walkButton.disabled = true;
+    await walkIn(header);
+    walkButton.disabled = false;
+  });
 
   paintPacks();
   return choosePack('all');

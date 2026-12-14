@@ -4,6 +4,7 @@
 import { picks } from '../picks.js';
 import { thumbElement } from '../thumb.js';
 import { FLAGS, formatBytes, formatSize, modelUrl, prettyName } from '../catalog.js';
+import { walkIn } from './walk.js';
 
 const sheet = document.getElementById('detail');
 
@@ -13,7 +14,7 @@ host.className = 'viewer-host';
 
 let viewer = null;            // made the first time 3D is asked for
 let viewerPromise = null;
-let state = null;             // { list, index }
+let state = null;             // { list, index, options }
 let live = false;             // once someone opens 3D, Previous and Next stay in 3D
 
 function el(tag, props = {}, ...children) {
@@ -44,14 +45,17 @@ export function closeDetail() {
 }
 
 // Open the sheet on list[index]. The list is what is on screen, so Previous and Next walk through it.
-export function openDetail(list, index) {
-  state = { list, index };
+// Opened from inside a pack world ({ inWorld: true }) it is just the facts and the pick button:
+// no 3D view (the world already has the canvas) and no walking.
+export function openDetail(list, index, options = {}) {
+  state = { list, index, options };
   draw();
   sheet.hidden = false;
 }
 
 function draw() {
-  const { list, index } = state;
+  const { list, index, options } = state;
+  const inWorld = !!options.inWorld;
   const model = list[index];
   viewer?.clear();
   host.remove();
@@ -114,6 +118,9 @@ function draw() {
   }
   viewButton.addEventListener('click', showLive);
 
+  // ----- walk to it: leave this sheet and stand beside the model in its pack's world -----
+  const walkButton = el('button', { type: 'button', onclick: () => { closeDetail(); walkIn(model.pack, { focus: model }); } }, 'Walk to it');
+
   // ----- pick button: changes in place so the 3D view is not reset -----
   const pickButton = el('button', { type: 'button' });
   const paintPick = () => {
@@ -136,10 +143,10 @@ function draw() {
       el('h2', {}, prettyName(model.name)),
       el('button', { type: 'button', class: 'icon', 'aria-label': 'Close', onclick: closeDetail }, '×')),
     el('div', { class: 'sheet-body' }, media, note,
-      el('div', { class: 'row' }, viewButton, pickButton),
-      licence, dl, flagList, nav)));
+      el('div', { class: 'row' }, inWorld ? null : viewButton, inWorld ? null : walkButton, pickButton),
+      licence, dl, flagList, inWorld ? null : nav)));
 
-  if (live) showLive();            // stay in 3D while flipping through models
+  if (live && !inWorld) showLive();            // stay in 3D while flipping through models
 }
 
 // Tapping the dark area outside the card closes it.
