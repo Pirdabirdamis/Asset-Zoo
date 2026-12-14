@@ -1,0 +1,2755 @@
+{
+ "tool": "scripts/make_game_copy.mjs",
+ "generated": "2026-12-14",
+ "pack": {
+  "id": "quaternius--stylized-nature-megakit-standard",
+  "name": "Stylized Nature MegaKit (Standard)",
+  "maker": "Quaternius",
+  "license": {
+   "id": "CC0",
+   "label": "CC0 (public domain)",
+   "ok": true
+  },
+  "source": "packs/quaternius/Stylized Nature MegaKit[Standard]"
+ },
+ "maxTexture": 1024,
+ "verticalOnly": false,
+ "notes": [
+  "Game copies: pictures capped at maxTexture px (shared files in textures/), origin moved to the ground point under the lowest part of each model.",
+  "pivot.makerOrigin is where the maker's own origin now is, measured from the new pivot.",
+  "The originals in packs/ are untouched."
+ ],
+ "totals": {
+  "models": 68,
+  "pictures": 15,
+  "picturesShrunk": 9,
+  "pivotsMoved": 40,
+  "modelBytes": 10783968,
+  "pictureBytesBefore": 36496997,
+  "pictureBytesAfter": 14715660,
+  "graphicsMemoryIfAllLoadedBefore": 207998549,
+  "graphicsMemoryIfAllLoadedAfter": 79373227
+ },
+ "models": [
+  {
+   "name": "Bush_Common",
+   "file": "Bush_Common.glb",
+   "category": "bush",
+   "source": "glTF/Bush_Common.gltf",
+   "bytes": 93344,
+   "size": [
+    1.915,
+    1.582,
+    1.965
+   ],
+   "tris": 900,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2347,
+    "baseCentreBefore": [
+     -0.153,
+     -0.0204
+    ],
+    "offset": [
+     0.153,
+     0.2347,
+     0
+    ],
+    "makerOrigin": [
+     -0.153,
+     -0.2347,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves_TwistedTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bush_Common_Flowers",
+   "file": "Bush_Common_Flowers.glb",
+   "category": "bush",
+   "source": "glTF/Bush_Common_Flowers.gltf",
+   "bytes": 131456,
+   "size": [
+    1.915,
+    1.582,
+    1.965
+   ],
+   "tris": 1368,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2347,
+    "baseCentreBefore": [
+     -0.153,
+     -0.0204
+    ],
+    "offset": [
+     0.153,
+     0.2347,
+     0
+    ],
+    "makerOrigin": [
+     -0.153,
+     -0.2347,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves_NormalTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clover_1",
+   "file": "Clover_1.glb",
+   "category": "clover",
+   "source": "glTF/Clover_1.gltf",
+   "bytes": 14424,
+   "size": [
+    0.796,
+    1.145,
+    0.764
+   ],
+   "tris": 379,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0128,
+    "baseCentreBefore": [
+     0.0141,
+     -0.0078
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clover_2",
+   "file": "Clover_2.glb",
+   "category": "clover",
+   "source": "glTF/Clover_2.gltf",
+   "bytes": 22480,
+   "size": [
+    0.851,
+    1.264,
+    0.837
+   ],
+   "tris": 615,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0024,
+    "baseCentreBefore": [
+     0.0004,
+     0.0048
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CommonTree_1",
+   "file": "CommonTree_1.glb",
+   "category": "tree",
+   "source": "glTF/CommonTree_1.gltf",
+   "bytes": 494272,
+   "size": [
+    4.311,
+    7.265,
+    4.578
+   ],
+   "tris": 6265,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2428,
+    "baseCentreBefore": [
+     0,
+     -0.0635
+    ],
+    "offset": [
+     0,
+     0.2428,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2428,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_NormalTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CommonTree_2",
+   "file": "CommonTree_2.glb",
+   "category": "tree",
+   "source": "glTF/CommonTree_2.gltf",
+   "bytes": 425720,
+   "size": [
+    4.464,
+    7.643,
+    4.276
+   ],
+   "tris": 5648,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2428,
+    "baseCentreBefore": [
+     0,
+     -0.0635
+    ],
+    "offset": [
+     0,
+     0.2428,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2428,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_NormalTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CommonTree_3",
+   "file": "CommonTree_3.glb",
+   "category": "tree",
+   "source": "glTF/CommonTree_3.gltf",
+   "bytes": 299680,
+   "size": [
+    4.063,
+    9.425,
+    4.241
+   ],
+   "tris": 3505,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2428,
+    "baseCentreBefore": [
+     0,
+     -0.0635
+    ],
+    "offset": [
+     0,
+     0.2428,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2428,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_NormalTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CommonTree_4",
+   "file": "CommonTree_4.glb",
+   "category": "tree",
+   "source": "glTF/CommonTree_4.gltf",
+   "bytes": 310288,
+   "size": [
+    3.826,
+    9.438,
+    3.755
+   ],
+   "tris": 4066,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2428,
+    "baseCentreBefore": [
+     0,
+     -0.0635
+    ],
+    "offset": [
+     0,
+     0.2428,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2428,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_NormalTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CommonTree_5",
+   "file": "CommonTree_5.glb",
+   "category": "tree",
+   "source": "glTF/CommonTree_5.gltf",
+   "bytes": 255688,
+   "size": [
+    3.671,
+    7.006,
+    4.22
+   ],
+   "tris": 3182,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2428,
+    "baseCentreBefore": [
+     0,
+     -0.0635
+    ],
+    "offset": [
+     0,
+     0.2428,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2428,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_NormalTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DeadTree_1",
+   "file": "DeadTree_1.glb",
+   "category": "tree",
+   "source": "glTF/DeadTree_1.gltf",
+   "bytes": 424348,
+   "size": [
+    6.149,
+    9.495,
+    5.749
+   ],
+   "tris": 6169,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3356,
+    "baseCentreBefore": [
+     0.0513,
+     0
+    ],
+    "offset": [
+     0,
+     0.3356,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3356,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_DeadTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_DeadTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DeadTree_2",
+   "file": "DeadTree_2.glb",
+   "category": "tree",
+   "source": "glTF/DeadTree_2.gltf",
+   "bytes": 455432,
+   "size": [
+    6.73,
+    11.488,
+    6.379
+   ],
+   "tris": 6557,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3356,
+    "baseCentreBefore": [
+     0.0513,
+     0
+    ],
+    "offset": [
+     0,
+     0.3356,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3356,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_DeadTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_DeadTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DeadTree_3",
+   "file": "DeadTree_3.glb",
+   "category": "tree",
+   "source": "glTF/DeadTree_3.gltf",
+   "bytes": 417348,
+   "size": [
+    6.388,
+    13.28,
+    6.43
+   ],
+   "tris": 5802,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3356,
+    "baseCentreBefore": [
+     0.0549,
+     0.0121
+    ],
+    "offset": [
+     0,
+     0.3356,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3356,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_DeadTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_DeadTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DeadTree_4",
+   "file": "DeadTree_4.glb",
+   "category": "tree",
+   "source": "glTF/DeadTree_4.gltf",
+   "bytes": 403164,
+   "size": [
+    7.961,
+    12.771,
+    7.732
+   ],
+   "tris": 5702,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3356,
+    "baseCentreBefore": [
+     -0.0643,
+     -0.0575
+    ],
+    "offset": [
+     0,
+     0.3356,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3356,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_DeadTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_DeadTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DeadTree_5",
+   "file": "DeadTree_5.glb",
+   "category": "tree",
+   "source": "glTF/DeadTree_5.gltf",
+   "bytes": 395448,
+   "size": [
+    8.356,
+    16.437,
+    8.413
+   ],
+   "tris": 5648,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3356,
+    "baseCentreBefore": [
+     -0.0574,
+     0.0645
+    ],
+    "offset": [
+     0,
+     0.3356,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3356,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_DeadTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_DeadTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fern_1",
+   "file": "Fern_1.glb",
+   "category": "fern",
+   "source": "glTF/Fern_1.gltf",
+   "bytes": 12940,
+   "size": [
+    2.827,
+    0.84,
+    2.652
+   ],
+   "tris": 288,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0773,
+    "baseCentreBefore": [
+     -0.0044,
+     -0.0113
+    ],
+    "offset": [
+     0,
+     0.0773,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0773,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Flower_3_Group",
+   "file": "Flower_3_Group.glb",
+   "category": "flower",
+   "source": "glTF/Flower_3_Group.gltf",
+   "bytes": 30288,
+   "size": [
+    1.488,
+    2.055,
+    1.591
+   ],
+   "tris": 755,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0346,
+    "baseCentreBefore": [
+     0.1295,
+     0.0419
+    ],
+    "offset": [
+     -0.1295,
+     0.0346,
+     0
+    ],
+    "makerOrigin": [
+     0.1295,
+     -0.0346,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Flower_3_Single",
+   "file": "Flower_3_Single.glb",
+   "category": "flower",
+   "source": "glTF/Flower_3_Single.gltf",
+   "bytes": 13252,
+   "size": [
+    0.907,
+    2.068,
+    0.878
+   ],
+   "tris": 285,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0183,
+    "baseCentreBefore": [
+     0.0026,
+     0.0036
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Flower_4_Group",
+   "file": "Flower_4_Group.glb",
+   "category": "flower",
+   "source": "glTF/Flower_4_Group.gltf",
+   "bytes": 64732,
+   "size": [
+    1.781,
+    2.487,
+    1.368
+   ],
+   "tris": 1690,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.057,
+    "baseCentreBefore": [
+     -0.0204,
+     0.0219
+    ],
+    "offset": [
+     0,
+     0.057,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.057,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Flower_4_Single",
+   "file": "Flower_4_Single.glb",
+   "category": "flower",
+   "source": "glTF/Flower_4_Single.gltf",
+   "bytes": 26312,
+   "size": [
+    1.072,
+    2.419,
+    0.773
+   ],
+   "tris": 642,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0304,
+    "baseCentreBefore": [
+     0.0284,
+     0.0075
+    ],
+    "offset": [
+     0,
+     0.0304,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0304,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grass_Common_Short",
+   "file": "Grass_Common_Short.glb",
+   "category": "grass",
+   "source": "glTF/Grass_Common_Short.gltf",
+   "bytes": 8508,
+   "size": [
+    0.639,
+    1.334,
+    0.737
+   ],
+   "tris": 155,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0224,
+    "baseCentreBefore": [
+     -0.0363,
+     -0.0471
+    ],
+    "offset": [
+     0,
+     0.0224,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0224,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Grass.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grass_Common_Tall",
+   "file": "Grass_Common_Tall.glb",
+   "category": "grass",
+   "source": "glTF/Grass_Common_Tall.gltf",
+   "bytes": 15536,
+   "size": [
+    0.895,
+    1.873,
+    0.993
+   ],
+   "tris": 326,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0314,
+    "baseCentreBefore": [
+     -0.0196,
+     0.0047
+    ],
+    "offset": [
+     0,
+     0.0314,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0314,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Grass.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grass_Wispy_Short",
+   "file": "Grass_Wispy_Short.glb",
+   "category": "grass",
+   "source": "glTF/Grass_Wispy_Short.gltf",
+   "bytes": 26780,
+   "size": [
+    1.322,
+    1.072,
+    1.21
+   ],
+   "tris": 494,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0858,
+    "baseCentreBefore": [
+     -0.0145,
+     -0.0247
+    ],
+    "offset": [
+     0,
+     0.0858,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0858,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Grass.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grass_Wispy_Tall",
+   "file": "Grass_Wispy_Tall.glb",
+   "category": "grass",
+   "source": "glTF/Grass_Wispy_Tall.gltf",
+   "bytes": 30964,
+   "size": [
+    1.54,
+    1.672,
+    1.594
+   ],
+   "tris": 622,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0361,
+    "baseCentreBefore": [
+     -0.0297,
+     -0.0639
+    ],
+    "offset": [
+     0,
+     0.0361,
+     0.0639
+    ],
+    "makerOrigin": [
+     0,
+     -0.0361,
+     -0.0639
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Grass.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mushroom_Common",
+   "file": "Mushroom_Common.glb",
+   "category": "mushroom",
+   "source": "glTF/Mushroom_Common.gltf",
+   "bytes": 24420,
+   "size": [
+    0.564,
+    0.463,
+    0.779
+   ],
+   "tris": 880,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0175,
+    "baseCentreBefore": [
+     -0.0539,
+     -0.0647
+    ],
+    "offset": [
+     0.0539,
+     0,
+     0.0647
+    ],
+    "makerOrigin": [
+     -0.0539,
+     0,
+     -0.0647
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Mushrooms.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mushroom_Laetiporus",
+   "file": "Mushroom_Laetiporus.glb",
+   "category": "mushroom",
+   "source": "glTF/Mushroom_Laetiporus.gltf",
+   "bytes": 78468,
+   "size": [
+    1.366,
+    0.767,
+    1.103
+   ],
+   "tris": 3216,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1602,
+    "baseCentreBefore": [
+     -0.0454,
+     0.2395
+    ],
+    "offset": [
+     0,
+     0.1602,
+     -0.2395
+    ],
+    "makerOrigin": [
+     0,
+     -0.1602,
+     0.2395
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Mushrooms.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Round_1",
+   "file": "Pebble_Round_1.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Round_1.gltf",
+   "bytes": 11508,
+   "size": [
+    0.5,
+    0.095,
+    0.367
+   ],
+   "tris": 136,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0078,
+    "baseCentreBefore": [
+     0.0302,
+     0.0239
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Round_2",
+   "file": "Pebble_Round_2.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Round_2.gltf",
+   "bytes": 8816,
+   "size": [
+    0.449,
+    0.094,
+    0.411
+   ],
+   "tris": 114,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.003,
+    "baseCentreBefore": [
+     0.0095,
+     -0.0167
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Round_3",
+   "file": "Pebble_Round_3.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Round_3.gltf",
+   "bytes": 9924,
+   "size": [
+    0.45,
+    0.099,
+    0.485
+   ],
+   "tris": 128,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0018,
+    "baseCentreBefore": [
+     -0.0023,
+     0.0209
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Round_4",
+   "file": "Pebble_Round_4.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Round_4.gltf",
+   "bytes": 10608,
+   "size": [
+    0.406,
+    0.099,
+    0.452
+   ],
+   "tris": 126,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0056,
+    "baseCentreBefore": [
+     -0.0074,
+     -0.0045
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Round_5",
+   "file": "Pebble_Round_5.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Round_5.gltf",
+   "bytes": 10216,
+   "size": [
+    0.419,
+    0.101,
+    0.346
+   ],
+   "tris": 124,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0041,
+    "baseCentreBefore": [
+     -0.0073,
+     -0.0279
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Square_1",
+   "file": "Pebble_Square_1.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Square_1.gltf",
+   "bytes": 8884,
+   "size": [
+    0.435,
+    0.13,
+    0.44
+   ],
+   "tris": 104,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0022,
+    "baseCentreBefore": [
+     -0.016,
+     0.0179
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Square_2",
+   "file": "Pebble_Square_2.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Square_2.gltf",
+   "bytes": 6996,
+   "size": [
+    0.391,
+    0.14,
+    0.28
+   ],
+   "tris": 78,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0052,
+    "baseCentreBefore": [
+     -0.0051,
+     0.0207
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Square_3",
+   "file": "Pebble_Square_3.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Square_3.gltf",
+   "bytes": 5112,
+   "size": [
+    0.373,
+    0.159,
+    0.319
+   ],
+   "tris": 52,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0081,
+    "baseCentreBefore": [
+     0,
+     -0.0071
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Square_4",
+   "file": "Pebble_Square_4.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Square_4.gltf",
+   "bytes": 4704,
+   "size": [
+    0.34,
+    0.168,
+    0.291
+   ],
+   "tris": 48,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0028,
+    "baseCentreBefore": [
+     -0.0012,
+     -0.0123
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Square_5",
+   "file": "Pebble_Square_5.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Square_5.gltf",
+   "bytes": 6772,
+   "size": [
+    0.352,
+    0.152,
+    0.45
+   ],
+   "tris": 72,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.008,
+    "baseCentreBefore": [
+     0.0075,
+     -0.0023
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pebble_Square_6",
+   "file": "Pebble_Square_6.glb",
+   "category": "pebble",
+   "source": "glTF/Pebble_Square_6.gltf",
+   "bytes": 6188,
+   "size": [
+    0.462,
+    0.138,
+    0.263
+   ],
+   "tris": 65,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0101,
+    "baseCentreBefore": [
+     0.016,
+     0.0108
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Petal_1",
+   "file": "Petal_1.glb",
+   "category": "petal",
+   "source": "glTF/Petal_1.gltf",
+   "bytes": 1876,
+   "size": [
+    0.46,
+    0.244,
+    0.455
+   ],
+   "tris": 13,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Petal_2",
+   "file": "Petal_2.glb",
+   "category": "petal",
+   "source": "glTF/Petal_2.gltf",
+   "bytes": 1932,
+   "size": [
+    0.673,
+    0.236,
+    0.631
+   ],
+   "tris": 15,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Petal_3",
+   "file": "Petal_3.glb",
+   "category": "petal",
+   "source": "glTF/Petal_3.gltf",
+   "bytes": 1952,
+   "size": [
+    0.619,
+    0.189,
+    0.606
+   ],
+   "tris": 15,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Petal_4",
+   "file": "Petal_4.glb",
+   "category": "petal",
+   "source": "glTF/Petal_4.gltf",
+   "bytes": 2328,
+   "size": [
+    0.329,
+    0.252,
+    0.244
+   ],
+   "tris": 30,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.0036,
+     0.0018
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Petal_5",
+   "file": "Petal_5.glb",
+   "category": "petal",
+   "source": "glTF/Petal_5.gltf",
+   "bytes": 1948,
+   "size": [
+    0.834,
+    0.289,
+    0.795
+   ],
+   "tris": 15,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.001,
+    "baseCentreBefore": [
+     0.0033,
+     0.0015
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Flowers.png",
+     "size": [
+      1008,
+      981
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pine_1",
+   "file": "Pine_1.glb",
+   "category": "pine",
+   "source": "glTF/Pine_1.gltf",
+   "bytes": 278160,
+   "size": [
+    4.945,
+    7.317,
+    4.538
+   ],
+   "tris": 3947,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2351,
+    "baseCentreBefore": [
+     0,
+     -0.0197
+    ],
+    "offset": [
+     0,
+     0.2351,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2351,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaf_Pine_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pine_2",
+   "file": "Pine_2.glb",
+   "category": "pine",
+   "source": "glTF/Pine_2.gltf",
+   "bytes": 261004,
+   "size": [
+    5.728,
+    7.376,
+    5.221
+   ],
+   "tris": 3648,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2351,
+    "baseCentreBefore": [
+     0,
+     -0.0197
+    ],
+    "offset": [
+     0,
+     0.2351,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2351,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaf_Pine_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pine_3",
+   "file": "Pine_3.glb",
+   "category": "pine",
+   "source": "glTF/Pine_3.gltf",
+   "bytes": 347952,
+   "size": [
+    3.611,
+    7.392,
+    3.996
+   ],
+   "tris": 4964,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2351,
+    "baseCentreBefore": [
+     0,
+     -0.0197
+    ],
+    "offset": [
+     0,
+     0.2351,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2351,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaf_Pine_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pine_4",
+   "file": "Pine_4.glb",
+   "category": "pine",
+   "source": "glTF/Pine_4.gltf",
+   "bytes": 257544,
+   "size": [
+    5.802,
+    10.236,
+    5.371
+   ],
+   "tris": 3370,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2351,
+    "baseCentreBefore": [
+     -0.1545,
+     -0.6776
+    ],
+    "offset": [
+     0.1545,
+     0.2351,
+     0.6776
+    ],
+    "makerOrigin": [
+     -0.1545,
+     -0.2351,
+     -0.6776
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaf_Pine_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pine_5",
+   "file": "Pine_5.glb",
+   "category": "pine",
+   "source": "glTF/Pine_5.gltf",
+   "bytes": 123652,
+   "size": [
+    6.42,
+    8.724,
+    6.222
+   ],
+   "tris": 1646,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2351,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.2351,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2351,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_NormalTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_NormalTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaf_Pine_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plant_1",
+   "file": "Plant_1.glb",
+   "category": "plant",
+   "source": "glTF/Plant_1.gltf",
+   "bytes": 7012,
+   "size": [
+    1.273,
+    1.014,
+    1.386
+   ],
+   "tris": 120,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.035,
+    "baseCentreBefore": [
+     0.0018,
+     -0.0109
+    ],
+    "offset": [
+     0,
+     0.035,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.035,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plant_1_Big",
+   "file": "Plant_1_Big.glb",
+   "category": "plant",
+   "source": "glTF/Plant_1_Big.gltf",
+   "bytes": 18060,
+   "size": [
+    1.807,
+    2.348,
+    1.954
+   ],
+   "tris": 360,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.035,
+    "baseCentreBefore": [
+     0.0115,
+     -0.017
+    ],
+    "offset": [
+     0,
+     0.035,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.035,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plant_7",
+   "file": "Plant_7.glb",
+   "category": "plant",
+   "source": "glTF/Plant_7.gltf",
+   "bytes": 3420,
+   "size": [
+    1.048,
+    0.25,
+    0.962
+   ],
+   "tris": 48,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0791,
+    "baseCentreBefore": [
+     0.0758,
+     0.0172
+    ],
+    "offset": [
+     -0.0758,
+     -0.0791,
+     0
+    ],
+    "makerOrigin": [
+     0.0758,
+     0.0791,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plant_7_Big",
+   "file": "Plant_7_Big.glb",
+   "category": "plant",
+   "source": "glTF/Plant_7_Big.gltf",
+   "bytes": 6132,
+   "size": [
+    1.311,
+    0.253,
+    1.362
+   ],
+   "tris": 112,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0503,
+    "baseCentreBefore": [
+     0.0808,
+     -0.2646
+    ],
+    "offset": [
+     -0.0808,
+     -0.0503,
+     0.2646
+    ],
+    "makerOrigin": [
+     0.0808,
+     0.0503,
+     -0.2646
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Leaves.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Round_Small_1",
+   "file": "RockPath_Round_Small_1.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Round_Small_1.gltf",
+   "bytes": 72496,
+   "size": [
+    1.057,
+    0.113,
+    1.476
+   ],
+   "tris": 998,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0089,
+    "baseCentreBefore": [
+     -0.0098,
+     0.0348
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Round_Small_2",
+   "file": "RockPath_Round_Small_2.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Round_Small_2.gltf",
+   "bytes": 80604,
+   "size": [
+    1.14,
+    0.105,
+    1.354
+   ],
+   "tris": 1126,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0078,
+    "baseCentreBefore": [
+     0.0095,
+     -0.0817
+    ],
+    "offset": [
+     0,
+     0,
+     0.0817
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.0817
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Round_Small_3",
+   "file": "RockPath_Round_Small_3.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Round_Small_3.gltf",
+   "bytes": 72204,
+   "size": [
+    1.179,
+    0.109,
+    1.29
+   ],
+   "tris": 1002,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0078,
+    "baseCentreBefore": [
+     0.0022,
+     -0.0453
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Round_Thin",
+   "file": "RockPath_Round_Thin.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Round_Thin.gltf",
+   "bytes": 160672,
+   "size": [
+    1.457,
+    0.11,
+    2.089
+   ],
+   "tris": 2254,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0089,
+    "baseCentreBefore": [
+     0.0316,
+     -0.0415
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Round_Wide",
+   "file": "RockPath_Round_Wide.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Round_Wide.gltf",
+   "bytes": 249044,
+   "size": [
+    2.111,
+    0.113,
+    2.129
+   ],
+   "tris": 3500,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0089,
+    "baseCentreBefore": [
+     0.0073,
+     -0.0614
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Square_Small_1",
+   "file": "RockPath_Square_Small_1.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Square_Small_1.gltf",
+   "bytes": 58316,
+   "size": [
+    1.019,
+    0.15,
+    0.974
+   ],
+   "tris": 783,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0086,
+    "baseCentreBefore": [
+     -0.0095,
+     0.0126
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Square_Small_2",
+   "file": "RockPath_Square_Small_2.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Square_Small_2.gltf",
+   "bytes": 41996,
+   "size": [
+    0.993,
+    0.149,
+    0.966
+   ],
+   "tris": 559,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0132,
+    "baseCentreBefore": [
+     -0.0012,
+     -0.0109
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Square_Small_3",
+   "file": "RockPath_Square_Small_3.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Square_Small_3.gltf",
+   "bytes": 42400,
+   "size": [
+    0.836,
+    0.174,
+    1.076
+   ],
+   "tris": 568,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0081,
+    "baseCentreBefore": [
+     0.0218,
+     -0.0106
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Square_Thin",
+   "file": "RockPath_Square_Thin.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Square_Thin.gltf",
+   "bytes": 131384,
+   "size": [
+    1.56,
+    0.176,
+    1.987
+   ],
+   "tris": 1793,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0101,
+    "baseCentreBefore": [
+     0.0118,
+     -0.0088
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "RockPath_Square_Wide",
+   "file": "RockPath_Square_Wide.glb",
+   "category": "rock",
+   "source": "glTF/RockPath_Square_Wide.gltf",
+   "bytes": 165680,
+   "size": [
+    2.052,
+    0.176,
+    1.987
+   ],
+   "tris": 2256,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0101,
+    "baseCentreBefore": [
+     0.0021,
+     -0.0065
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/PathRocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rock_Medium_1",
+   "file": "Rock_Medium_1.glb",
+   "category": "rock",
+   "source": "glTF/Rock_Medium_1.gltf",
+   "bytes": 14688,
+   "size": [
+    3.225,
+    2.26,
+    2.989
+   ],
+   "tris": 342,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2711,
+    "baseCentreBefore": [
+     -0.2544,
+     -0.4188
+    ],
+    "offset": [
+     0.2544,
+     0.2711,
+     0.4188
+    ],
+    "makerOrigin": [
+     -0.2544,
+     -0.2711,
+     -0.4188
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Rocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rock_Medium_2",
+   "file": "Rock_Medium_2.glb",
+   "category": "rock",
+   "source": "glTF/Rock_Medium_2.gltf",
+   "bytes": 10812,
+   "size": [
+    3.049,
+    1.899,
+    2.479
+   ],
+   "tris": 244,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0508,
+    "baseCentreBefore": [
+     -0.3268,
+     -0.0559
+    ],
+    "offset": [
+     0.3268,
+     0.0508,
+     0
+    ],
+    "makerOrigin": [
+     -0.3268,
+     -0.0508,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Rocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rock_Medium_3",
+   "file": "Rock_Medium_3.glb",
+   "category": "rock",
+   "source": "glTF/Rock_Medium_3.gltf",
+   "bytes": 21532,
+   "size": [
+    3.42,
+    2.316,
+    3.476
+   ],
+   "tris": 522,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3156,
+    "baseCentreBefore": [
+     -1.0065,
+     0.3954
+    ],
+    "offset": [
+     1.0065,
+     0.3156,
+     -0.3954
+    ],
+    "makerOrigin": [
+     -1.0065,
+     -0.3156,
+     0.3954
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Rocks_Diffuse.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TwistedTree_1",
+   "file": "TwistedTree_1.glb",
+   "category": "tree",
+   "source": "glTF/TwistedTree_1.gltf",
+   "bytes": 735108,
+   "size": [
+    13.516,
+    16.725,
+    11.549
+   ],
+   "tris": 9564,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2015,
+    "baseCentreBefore": [
+     0.0029,
+     -0.1224
+    ],
+    "offset": [
+     0,
+     0.2015,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2015,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_TwistedTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_TwistedTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_TwistedTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TwistedTree_2",
+   "file": "TwistedTree_2.glb",
+   "category": "tree",
+   "source": "glTF/TwistedTree_2.gltf",
+   "bytes": 700988,
+   "size": [
+    10.563,
+    18.949,
+    9.203
+   ],
+   "tris": 9134,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2015,
+    "baseCentreBefore": [
+     0,
+     -0.1095
+    ],
+    "offset": [
+     0,
+     0.2015,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2015,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_TwistedTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_TwistedTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_TwistedTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TwistedTree_3",
+   "file": "TwistedTree_3.glb",
+   "category": "tree",
+   "source": "glTF/TwistedTree_3.gltf",
+   "bytes": 773824,
+   "size": [
+    11.357,
+    16.073,
+    11.506
+   ],
+   "tris": 10089,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2015,
+    "baseCentreBefore": [
+     0,
+     -0.1095
+    ],
+    "offset": [
+     0,
+     0.2015,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2015,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_TwistedTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_TwistedTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_TwistedTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TwistedTree_4",
+   "file": "TwistedTree_4.glb",
+   "category": "tree",
+   "source": "glTF/TwistedTree_4.gltf",
+   "bytes": 759896,
+   "size": [
+    10.381,
+    18.738,
+    11.293
+   ],
+   "tris": 9600,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2015,
+    "baseCentreBefore": [
+     0,
+     -0.1095
+    ],
+    "offset": [
+     0,
+     0.2015,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2015,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_TwistedTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_TwistedTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_TwistedTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "TwistedTree_5",
+   "file": "TwistedTree_5.glb",
+   "category": "tree",
+   "source": "glTF/TwistedTree_5.gltf",
+   "bytes": 814332,
+   "size": [
+    9.495,
+    15.662,
+    9.387
+   ],
+   "tris": 10104,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2015,
+    "baseCentreBefore": [
+     0,
+     -0.1095
+    ],
+    "offset": [
+     0,
+     0.2015,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2015,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/Bark_TwistedTree_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Bark_TwistedTree.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/Leaves_TwistedTree_C.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  }
+ ]
+}

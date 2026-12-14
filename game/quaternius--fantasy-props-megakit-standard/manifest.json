@@ -1,0 +1,5661 @@
+{
+ "tool": "scripts/make_game_copy.mjs",
+ "generated": "2026-12-14",
+ "pack": {
+  "id": "quaternius--fantasy-props-megakit-standard",
+  "name": "Fantasy Props MegaKit (Standard)",
+  "maker": "Quaternius",
+  "license": {
+   "id": "CC0",
+   "label": "CC0 (public domain)",
+   "ok": true
+  },
+  "source": "packs/quaternius/Fantasy Props MegaKit[Standard]"
+ },
+ "maxTexture": 1024,
+ "verticalOnly": false,
+ "notes": [
+  "Game copies: pictures capped at maxTexture px (shared files in textures/), origin moved to the ground point under the lowest part of each model.",
+  "pivot.makerOrigin is where the maker's own origin now is, measured from the new pivot.",
+  "The originals in packs/ are untouched."
+ ],
+ "totals": {
+  "models": 94,
+  "pictures": 13,
+  "picturesShrunk": 13,
+  "pivotsMoved": 30,
+  "modelBytes": 5432044,
+  "pictureBytesBefore": 38331006,
+  "pictureBytesAfter": 12506662,
+  "graphicsMemoryIfAllLoadedBefore": 357913941,
+  "graphicsMemoryIfAllLoadedAfter": 72701269
+ },
+ "models": [
+  {
+   "name": "Anvil",
+   "file": "Anvil.glb",
+   "category": "anvil",
+   "source": "Exports/glTF/Anvil.gltf",
+   "bytes": 26268,
+   "size": [
+    1.082,
+    0.556,
+    0.402
+   ],
+   "tris": 750,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0027,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Anvil_Log",
+   "file": "Anvil_Log.glb",
+   "category": "anvil",
+   "source": "Exports/glTF/Anvil_Log.gltf",
+   "bytes": 134856,
+   "size": [
+    0.929,
+    1.073,
+    0.821
+   ],
+   "tris": 3808,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0014,
+    "baseCentreBefore": [
+     0,
+     0.0253
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Axe_Bronze",
+   "file": "Axe_Bronze.glb",
+   "category": "axe",
+   "source": "Exports/glTF/Axe_Bronze.gltf",
+   "bytes": 33064,
+   "size": [
+    0.294,
+    0.827,
+    0.046
+   ],
+   "tris": 826,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3806,
+    "baseCentreBefore": [
+     0.0074,
+     0
+    ],
+    "offset": [
+     0,
+     0.3806,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3806,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bag",
+   "file": "Bag.glb",
+   "category": "bag",
+   "source": "Exports/glTF/Bag.gltf",
+   "bytes": 30220,
+   "size": [
+    0.655,
+    0.799,
+    0.544
+   ],
+   "tris": 858,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0024,
+    "baseCentreBefore": [
+     -0.0022,
+     -0.0122
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Banner_1",
+   "file": "Banner_1.glb",
+   "category": "banner",
+   "source": "Exports/glTF/Banner_1.gltf",
+   "bytes": 22268,
+   "size": [
+    1.613,
+    2.392,
+    0.191
+   ],
+   "tris": 448,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.5487,
+    "baseCentreBefore": [
+     1.0241,
+     0
+    ],
+    "offset": [
+     -1.0241,
+     1.5487,
+     0
+    ],
+    "makerOrigin": [
+     1.0241,
+     -1.5487,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Banner_1_Cloth",
+   "file": "Banner_1_Cloth.glb",
+   "category": "banner",
+   "source": "Exports/glTF/Banner_1_Cloth.gltf",
+   "bytes": 8700,
+   "size": [
+    0.81,
+    2.246,
+    0.057
+   ],
+   "tris": 138,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -2.2464,
+    "baseCentreBefore": [
+     -0.0028,
+     0
+    ],
+    "offset": [
+     0,
+     2.2464,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -2.2464,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Banner_2",
+   "file": "Banner_2.glb",
+   "category": "banner",
+   "source": "Exports/glTF/Banner_2.gltf",
+   "bytes": 20836,
+   "size": [
+    1.613,
+    2.077,
+    0.191
+   ],
+   "tris": 429,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.2336,
+    "baseCentreBefore": [
+     1.0273,
+     0
+    ],
+    "offset": [
+     -1.0273,
+     1.2336,
+     0
+    ],
+    "makerOrigin": [
+     1.0273,
+     -1.2336,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Banner_2_Cloth",
+   "file": "Banner_2_Cloth.glb",
+   "category": "banner",
+   "source": "Exports/glTF/Banner_2_Cloth.gltf",
+   "bytes": 7272,
+   "size": [
+    0.81,
+    1.931,
+    0.057
+   ],
+   "tris": 119,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.9313,
+    "baseCentreBefore": [
+     -0.0028,
+     0
+    ],
+    "offset": [
+     0,
+     1.9313,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -1.9313,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barrel",
+   "file": "Barrel.glb",
+   "category": "barrel",
+   "source": "Exports/glTF/Barrel.gltf",
+   "bytes": 60164,
+   "size": [
+    0.698,
+    0.898,
+    0.698
+   ],
+   "tris": 824,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0034,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barrel_Apples",
+   "file": "Barrel_Apples.glb",
+   "category": "barrel",
+   "source": "Exports/glTF/Barrel_Apples.gltf",
+   "bytes": 108916,
+   "size": [
+    0.698,
+    0.898,
+    0.698
+   ],
+   "tris": 2480,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0034,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Barrel_Holder",
+   "file": "Barrel_Holder.glb",
+   "category": "barrel",
+   "source": "Exports/glTF/Barrel_Holder.gltf",
+   "bytes": 164856,
+   "size": [
+    1.359,
+    1.257,
+    0.741
+   ],
+   "tris": 2676,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0063,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bed_Twin1",
+   "file": "Bed_Twin1.glb",
+   "category": "bed",
+   "source": "Exports/glTF/Bed_Twin1.gltf",
+   "bytes": 81652,
+   "size": [
+    1.876,
+    0.805,
+    2.412
+   ],
+   "tris": 1600,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0005,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bed_Twin2",
+   "file": "Bed_Twin2.glb",
+   "category": "bed",
+   "source": "Exports/glTF/Bed_Twin2.gltf",
+   "bytes": 80916,
+   "size": [
+    1.876,
+    0.76,
+    2.412
+   ],
+   "tris": 1584,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0005,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bench",
+   "file": "Bench.glb",
+   "category": "bench",
+   "source": "Exports/glTF/Bench.gltf",
+   "bytes": 22316,
+   "size": [
+    2.777,
+    0.533,
+    0.534
+   ],
+   "tris": 404,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0073,
+    "baseCentreBefore": [
+     0,
+     0.0033
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookGroup_Medium_1",
+   "file": "BookGroup_Medium_1.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookGroup_Medium_1.gltf",
+   "bytes": 27284,
+   "size": [
+    1.063,
+    0.298,
+    0.247
+   ],
+   "tris": 416,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0038,
+    "baseCentreBefore": [
+     -0.011,
+     -0.0336
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookGroup_Medium_2",
+   "file": "BookGroup_Medium_2.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookGroup_Medium_2.gltf",
+   "bytes": 30480,
+   "size": [
+    1.105,
+    0.295,
+    0.247
+   ],
+   "tris": 468,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0004,
+    "baseCentreBefore": [
+     0.0001,
+     -0.034
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookGroup_Medium_3",
+   "file": "BookGroup_Medium_3.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookGroup_Medium_3.gltf",
+   "bytes": 30480,
+   "size": [
+    1.042,
+    0.295,
+    0.247
+   ],
+   "tris": 468,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0005,
+    "baseCentreBefore": [
+     -0.0073,
+     -0.0346
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookGroup_Small_1",
+   "file": "BookGroup_Small_1.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookGroup_Small_1.gltf",
+   "bytes": 8128,
+   "size": [
+    0.289,
+    0.298,
+    0.226
+   ],
+   "tris": 104,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0045,
+    "baseCentreBefore": [
+     -0.0288,
+     -0.0078
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookGroup_Small_2",
+   "file": "BookGroup_Small_2.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookGroup_Small_2.gltf",
+   "bytes": 8132,
+   "size": [
+    0.228,
+    0.283,
+    0.237
+   ],
+   "tris": 104,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0011,
+    "baseCentreBefore": [
+     0.0093,
+     -0.0136
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookGroup_Small_3",
+   "file": "BookGroup_Small_3.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookGroup_Small_3.gltf",
+   "bytes": 9724,
+   "size": [
+    0.245,
+    0.277,
+    0.237
+   ],
+   "tris": 130,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0011,
+    "baseCentreBefore": [
+     0.0183,
+     -0.0136
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "BookStand",
+   "file": "BookStand.glb",
+   "category": "book",
+   "source": "Exports/glTF/BookStand.gltf",
+   "bytes": 63672,
+   "size": [
+    0.507,
+    1.447,
+    0.511
+   ],
+   "tris": 1526,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0025,
+    "baseCentreBefore": [
+     0.0001,
+     0.0001
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Book_5",
+   "file": "Book_5.glb",
+   "category": "book",
+   "source": "Exports/glTF/Book_5.gltf",
+   "bytes": 7632,
+   "size": [
+    0.213,
+    0.064,
+    0.287
+   ],
+   "tris": 96,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0318,
+    "baseCentreBefore": [
+     -0.0141,
+     0
+    ],
+    "offset": [
+     0,
+     0.0318,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Book_7",
+   "file": "Book_7.glb",
+   "category": "book",
+   "source": "Exports/glTF/Book_7.gltf",
+   "bytes": 35704,
+   "size": [
+    0.247,
+    0.068,
+    0.333
+   ],
+   "tris": 724,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0339,
+    "baseCentreBefore": [
+     -0.0078,
+     0
+    ],
+    "offset": [
+     0,
+     0.0339,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0339,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Book_Simplified_Single",
+   "file": "Book_Simplified_Single.glb",
+   "category": "book",
+   "source": "Exports/glTF/Book_Simplified_Single.gltf",
+   "bytes": 4940,
+   "size": [
+    0.065,
+    0.268,
+    0.21
+   ],
+   "tris": 52,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0008,
+    "baseCentreBefore": [
+     0.0029,
+     -0.0159
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Book_Stack_1",
+   "file": "Book_Stack_1.glb",
+   "category": "book",
+   "source": "Exports/glTF/Book_Stack_1.gltf",
+   "bytes": 14512,
+   "size": [
+    0.285,
+    0.214,
+    0.226
+   ],
+   "tris": 208,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0012,
+    "baseCentreBefore": [
+     -0.0037,
+     0.0038
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Book_Stack_2",
+   "file": "Book_Stack_2.glb",
+   "category": "book",
+   "source": "Exports/glTF/Book_Stack_2.gltf",
+   "bytes": 26968,
+   "size": [
+    0.274,
+    0.198,
+    0.227
+   ],
+   "tris": 446,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0014,
+    "baseCentreBefore": [
+     -0.0058,
+     0.0075
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bookcase_2",
+   "file": "Bookcase_2.glb",
+   "category": "bookcase",
+   "source": "Exports/glTF/Bookcase_2.gltf",
+   "bytes": 96000,
+   "size": [
+    1.461,
+    2.545,
+    0.429
+   ],
+   "tris": 2148,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0174,
+    "baseCentreBefore": [
+     0,
+     0.0009
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bottle_1",
+   "file": "Bottle_1.glb",
+   "category": "bottle",
+   "source": "Exports/glTF/Bottle_1.gltf",
+   "bytes": 15696,
+   "size": [
+    0.113,
+    0.365,
+    0.113
+   ],
+   "tris": 312,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0016,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bucket_Metal",
+   "file": "Bucket_Metal.glb",
+   "category": "bucket",
+   "source": "Exports/glTF/Bucket_Metal.gltf",
+   "bytes": 20460,
+   "size": [
+    0.485,
+    0.365,
+    0.449
+   ],
+   "tris": 540,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0052,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bucket_Wooden_1",
+   "file": "Bucket_Wooden_1.glb",
+   "category": "bucket",
+   "source": "Exports/glTF/Bucket_Wooden_1.gltf",
+   "bytes": 35364,
+   "size": [
+    0.434,
+    0.293,
+    0.383
+   ],
+   "tris": 976,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0007,
+    "baseCentreBefore": [
+     -0.0021,
+     -0.0034
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cabinet",
+   "file": "Cabinet.glb",
+   "category": "cabinet",
+   "source": "Exports/glTF/Cabinet.gltf",
+   "bytes": 117796,
+   "size": [
+    1.362,
+    0.997,
+    0.357
+   ],
+   "tris": 2388,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0002,
+    "baseCentreBefore": [
+     0,
+     -0.002
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cage_Small",
+   "file": "Cage_Small.glb",
+   "category": "cage",
+   "source": "Exports/glTF/Cage_Small.gltf",
+   "bytes": 173524,
+   "size": [
+    0.855,
+    0.805,
+    0.884
+   ],
+   "tris": 4588,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0425,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.0425,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0425,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CandleStick",
+   "file": "CandleStick.glb",
+   "category": "candle",
+   "source": "Exports/glTF/CandleStick.gltf",
+   "bytes": 23068,
+   "size": [
+    0.261,
+    0.155,
+    0.179
+   ],
+   "tris": 730,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0015,
+    "baseCentreBefore": [
+     -0.0007,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CandleStick_Stand",
+   "file": "CandleStick_Stand.glb",
+   "category": "candle",
+   "source": "Exports/glTF/CandleStick_Stand.gltf",
+   "bytes": 229260,
+   "size": [
+    0.732,
+    1.313,
+    0.731
+   ],
+   "tris": 5738,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0079,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "CandleStick_Triple",
+   "file": "CandleStick_Triple.glb",
+   "category": "candle",
+   "source": "Exports/glTF/CandleStick_Triple.gltf",
+   "bytes": 77172,
+   "size": [
+    0.442,
+    0.463,
+    0.136
+   ],
+   "tris": 2528,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0008,
+    "baseCentreBefore": [
+     0.003,
+     0.0022
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Candle_1",
+   "file": "Candle_1.glb",
+   "category": "candle",
+   "source": "Exports/glTF/Candle_1.gltf",
+   "bytes": 7824,
+   "size": [
+    0.094,
+    0.132,
+    0.108
+   ],
+   "tris": 212,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0007,
+    "baseCentreBefore": [
+     0.0011,
+     -0.0066
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Candle_2",
+   "file": "Candle_2.glb",
+   "category": "candle",
+   "source": "Exports/glTF/Candle_2.gltf",
+   "bytes": 7748,
+   "size": [
+    0.094,
+    0.251,
+    0.098
+   ],
+   "tris": 210,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0023,
+    "baseCentreBefore": [
+     0.0006,
+     0.0006
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Carrot",
+   "file": "Carrot.glb",
+   "category": "carrot",
+   "source": "Exports/glTF/Carrot.gltf",
+   "bytes": 24028,
+   "size": [
+    0.18,
+    0.566,
+    0.222
+   ],
+   "tris": 634,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2378,
+    "baseCentreBefore": [
+     0.0026,
+     0.0062
+    ],
+    "offset": [
+     0,
+     0.2378,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2378,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cauldron",
+   "file": "Cauldron.glb",
+   "category": "cauldron",
+   "source": "Exports/glTF/Cauldron.gltf",
+   "bytes": 64376,
+   "size": [
+    0.989,
+    0.816,
+    0.944
+   ],
+   "tris": 2020,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0028,
+    "baseCentreBefore": [
+     -0.0005,
+     -0.0742
+    ],
+    "offset": [
+     0,
+     0,
+     0.0742
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.0742
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chain_Coil",
+   "file": "Chain_Coil.glb",
+   "category": "chain",
+   "source": "Exports/glTF/Chain_Coil.gltf",
+   "bytes": 195412,
+   "size": [
+    1.07,
+    0.087,
+    0.908
+   ],
+   "tris": 3744,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0047,
+    "baseCentreBefore": [
+     -0.0466,
+     0.0475
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chair_1",
+   "file": "Chair_1.glb",
+   "category": "chair",
+   "source": "Exports/glTF/Chair_1.gltf",
+   "bytes": 31120,
+   "size": [
+    0.581,
+    1.123,
+    0.549
+   ],
+   "tris": 496,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0027,
+    "baseCentreBefore": [
+     0,
+     -0.0161
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chalice",
+   "file": "Chalice.glb",
+   "category": "chalice",
+   "source": "Exports/glTF/Chalice.gltf",
+   "bytes": 17276,
+   "size": [
+    0.118,
+    0.257,
+    0.125
+   ],
+   "tris": 458,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0009,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chandelier",
+   "file": "Chandelier.glb",
+   "category": "chandelier",
+   "source": "Exports/glTF/Chandelier.gltf",
+   "bytes": 271040,
+   "size": [
+    1.303,
+    1.458,
+    1.303
+   ],
+   "tris": 5680,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.4217,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     1.4217,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -1.4217,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chest_Wood",
+   "file": "Chest_Wood.glb",
+   "category": "chest",
+   "source": "Exports/glTF/Chest_Wood.gltf",
+   "bytes": 194976,
+   "size": [
+    1.276,
+    0.715,
+    0.755
+   ],
+   "tris": 2546,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0227,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.0227,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0227,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coin",
+   "file": "Coin.glb",
+   "category": "coin",
+   "source": "Exports/glTF/Coin.gltf",
+   "bytes": 16248,
+   "size": [
+    0.068,
+    0.068,
+    0.015
+   ],
+   "tris": 304,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0341,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.0341,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0341,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coin_Pile",
+   "file": "Coin_Pile.glb",
+   "category": "coin",
+   "source": "Exports/glTF/Coin_Pile.gltf",
+   "bytes": 49272,
+   "size": [
+    0.197,
+    0.073,
+    0.154
+   ],
+   "tris": 960,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0035,
+    "baseCentreBefore": [
+     0.0003,
+     -0.0002
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coin_Pile_2",
+   "file": "Coin_Pile_2.glb",
+   "category": "coin",
+   "source": "Exports/glTF/Coin_Pile_2.gltf",
+   "bytes": 54364,
+   "size": [
+    0.279,
+    0.058,
+    0.2
+   ],
+   "tris": 1062,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0003,
+    "baseCentreBefore": [
+     -0.0305,
+     0.0029
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crate_Metal",
+   "file": "Crate_Metal.glb",
+   "category": "crate",
+   "source": "Exports/glTF/Crate_Metal.gltf",
+   "bytes": 129864,
+   "size": [
+    0.864,
+    0.868,
+    0.866
+   ],
+   "tris": 2738,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0026,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crate_Wooden",
+   "file": "Crate_Wooden.glb",
+   "category": "crate",
+   "source": "Exports/glTF/Crate_Wooden.gltf",
+   "bytes": 69628,
+   "size": [
+    0.842,
+    0.931,
+    0.908
+   ],
+   "tris": 1576,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0524,
+    "baseCentreBefore": [
+     -0.0047,
+     0
+    ],
+    "offset": [
+     0,
+     0.0524,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0524,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dummy",
+   "file": "Dummy.glb",
+   "category": "dummy",
+   "source": "Exports/glTF/Dummy.gltf",
+   "bytes": 84956,
+   "size": [
+    0.809,
+    1.863,
+    0.585
+   ],
+   "tris": 2858,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0029,
+    "baseCentreBefore": [
+     0.0002,
+     0.0002
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FarmCrate_Apple",
+   "file": "FarmCrate_Apple.glb",
+   "category": "crate",
+   "source": "Exports/glTF/FarmCrate_Apple.gltf",
+   "bytes": 138820,
+   "size": [
+    0.714,
+    0.244,
+    0.414
+   ],
+   "tris": 4028,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.016,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FarmCrate_Carrot",
+   "file": "FarmCrate_Carrot.glb",
+   "category": "crate",
+   "source": "Exports/glTF/FarmCrate_Carrot.gltf",
+   "bytes": 208628,
+   "size": [
+    0.714,
+    0.411,
+    0.567
+   ],
+   "tris": 5262,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.016,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FarmCrate_Empty",
+   "file": "FarmCrate_Empty.glb",
+   "category": "crate",
+   "source": "Exports/glTF/FarmCrate_Empty.gltf",
+   "bytes": 57528,
+   "size": [
+    0.714,
+    0.244,
+    0.414
+   ],
+   "tris": 1928,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.016,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Key_Gold",
+   "file": "Key_Gold.glb",
+   "category": "key",
+   "source": "Exports/glTF/Key_Gold.gltf",
+   "bytes": 60384,
+   "size": [
+    0.058,
+    0.012,
+    0.122
+   ],
+   "tris": 1366,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0063,
+    "baseCentreBefore": [
+     0,
+     0.0098
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Key_Metal",
+   "file": "Key_Metal.glb",
+   "category": "key",
+   "source": "Exports/glTF/Key_Metal.gltf",
+   "bytes": 20972,
+   "size": [
+    0.048,
+    0.012,
+    0.111
+   ],
+   "tris": 546,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0063,
+    "baseCentreBefore": [
+     -0.0007,
+     0.003
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lantern_Wall",
+   "file": "Lantern_Wall.glb",
+   "category": "lantern",
+   "source": "Exports/glTF/Lantern_Wall.gltf",
+   "bytes": 121728,
+   "size": [
+    0.357,
+    1.337,
+    1.302
+   ],
+   "tris": 2822,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0818,
+    "baseCentreBefore": [
+     0,
+     0.4506
+    ],
+    "offset": [
+     0,
+     -0.0818,
+     -0.4506
+    ],
+    "makerOrigin": [
+     0,
+     0.0818,
+     0.4506
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mug",
+   "file": "Mug.glb",
+   "category": "mug",
+   "source": "Exports/glTF/Mug.gltf",
+   "bytes": 15292,
+   "size": [
+    0.192,
+    0.184,
+    0.147
+   ],
+   "tris": 268,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0046,
+    "baseCentreBefore": [
+     0.016,
+     -0.0013
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nightstand_Shelf",
+   "file": "Nightstand_Shelf.glb",
+   "category": "shelf",
+   "source": "Exports/glTF/Nightstand_Shelf.gltf",
+   "bytes": 23180,
+   "size": [
+    0.693,
+    1.216,
+    0.393
+   ],
+   "tris": 262,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0062,
+    "baseCentreBefore": [
+     0,
+     0.0036
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Peg_Rack",
+   "file": "Peg_Rack.glb",
+   "category": "peg",
+   "source": "Exports/glTF/Peg_Rack.gltf",
+   "bytes": 29516,
+   "size": [
+    1.184,
+    0.348,
+    0.096
+   ],
+   "tris": 712,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1739,
+    "baseCentreBefore": [
+     0,
+     0.0172
+    ],
+    "offset": [
+     0,
+     0.1739,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1739,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pickaxe_Bronze",
+   "file": "Pickaxe_Bronze.glb",
+   "category": "pickaxe",
+   "source": "Exports/glTF/Pickaxe_Bronze.gltf",
+   "bytes": 32524,
+   "size": [
+    0.813,
+    1.198,
+    0.136
+   ],
+   "tris": 776,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.4939,
+    "baseCentreBefore": [
+     -0.0208,
+     0
+    ],
+    "offset": [
+     0,
+     0.4939,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.4939,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pot_1",
+   "file": "Pot_1.glb",
+   "category": "pot",
+   "source": "Exports/glTF/Pot_1.gltf",
+   "bytes": 38820,
+   "size": [
+    0.539,
+    0.224,
+    0.486
+   ],
+   "tris": 1068,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0226,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.0226,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0226,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pot_1_Lid",
+   "file": "Pot_1_Lid.glb",
+   "category": "pot",
+   "source": "Exports/glTF/Pot_1_Lid.gltf",
+   "bytes": 47788,
+   "size": [
+    0.539,
+    0.28,
+    0.486
+   ],
+   "tris": 1292,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0226,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.0226,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0226,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Potion_1",
+   "file": "Potion_1.glb",
+   "category": "potion",
+   "source": "Exports/glTF/Potion_1.gltf",
+   "bytes": 19948,
+   "size": [
+    0.114,
+    0.14,
+    0.114
+   ],
+   "tris": 440,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0004,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Potion_2",
+   "file": "Potion_2.glb",
+   "category": "potion",
+   "source": "Exports/glTF/Potion_2.gltf",
+   "bytes": 21420,
+   "size": [
+    0.127,
+    0.262,
+    0.127
+   ],
+   "tris": 472,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0002,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Potion_4",
+   "file": "Potion_4.glb",
+   "category": "potion",
+   "source": "Exports/glTF/Potion_4.gltf",
+   "bytes": 24284,
+   "size": [
+    0.148,
+    0.201,
+    0.148
+   ],
+   "tris": 536,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0002,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pouch_Large",
+   "file": "Pouch_Large.glb",
+   "category": "pouch",
+   "source": "Exports/glTF/Pouch_Large.gltf",
+   "bytes": 34592,
+   "size": [
+    0.225,
+    0.159,
+    0.12
+   ],
+   "tris": 730,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0007,
+    "baseCentreBefore": [
+     -0.001,
+     0.0099
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rope_1",
+   "file": "Rope_1.glb",
+   "category": "rope",
+   "source": "Exports/glTF/Rope_1.gltf",
+   "bytes": 43320,
+   "size": [
+    0.557,
+    0.098,
+    0.606
+   ],
+   "tris": 1748,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0269,
+    "baseCentreBefore": [
+     -0.0069,
+     -0.0286
+    ],
+    "offset": [
+     0,
+     0.0269,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0269,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rope_2",
+   "file": "Rope_2.glb",
+   "category": "rope",
+   "source": "Exports/glTF/Rope_2.gltf",
+   "bytes": 36564,
+   "size": [
+    0.808,
+    0.124,
+    0.845
+   ],
+   "tris": 1460,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0033,
+    "baseCentreBefore": [
+     0.0311,
+     -0.023
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rope_3",
+   "file": "Rope_3.glb",
+   "category": "rope",
+   "source": "Exports/glTF/Rope_3.gltf",
+   "bytes": 43340,
+   "size": [
+    1.228,
+    0.102,
+    0.951
+   ],
+   "tris": 1748,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0271,
+    "baseCentreBefore": [
+     -0.2156,
+     -0.0373
+    ],
+    "offset": [
+     0.2156,
+     0.0271,
+     0
+    ],
+    "makerOrigin": [
+     -0.2156,
+     -0.0271,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Scroll_1",
+   "file": "Scroll_1.glb",
+   "category": "scroll",
+   "source": "Exports/glTF/Scroll_1.gltf",
+   "bytes": 22844,
+   "size": [
+    0.244,
+    0.059,
+    0.063
+   ],
+   "tris": 512,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.001,
+    "baseCentreBefore": [
+     0.0013,
+     0.0061
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Page_Noise.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Scroll_2",
+   "file": "Scroll_2.glb",
+   "category": "scroll",
+   "source": "Exports/glTF/Scroll_2.gltf",
+   "bytes": 31132,
+   "size": [
+    0.233,
+    0.059,
+    0.064
+   ],
+   "tris": 672,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0004,
+    "baseCentreBefore": [
+     0.0038,
+     0.0064
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Page_Noise.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Shelf_Arch",
+   "file": "Shelf_Arch.glb",
+   "category": "shelf",
+   "source": "Exports/glTF/Shelf_Arch.gltf",
+   "bytes": 67928,
+   "size": [
+    1.245,
+    1.589,
+    0.312
+   ],
+   "tris": 1286,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.6145,
+    "baseCentreBefore": [
+     0,
+     0.151
+    ],
+    "offset": [
+     0,
+     0.6145,
+     -0.151
+    ],
+    "makerOrigin": [
+     0,
+     -0.6145,
+     0.151
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Shelf_Simple",
+   "file": "Shelf_Simple.glb",
+   "category": "shelf",
+   "source": "Exports/glTF/Shelf_Simple.gltf",
+   "bytes": 23728,
+   "size": [
+    1.184,
+    0.309,
+    0.292
+   ],
+   "tris": 480,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2011,
+    "baseCentreBefore": [
+     0,
+     0.0869
+    ],
+    "offset": [
+     0,
+     0.2011,
+     -0.0869
+    ],
+    "makerOrigin": [
+     0,
+     -0.2011,
+     0.0869
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Shelf_Small_Bottles",
+   "file": "Shelf_Small_Bottles.glb",
+   "category": "shelf",
+   "source": "Exports/glTF/Shelf_Small_Bottles.gltf",
+   "bytes": 233848,
+   "size": [
+    1.137,
+    0.647,
+    0.285
+   ],
+   "tris": 5234,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0191,
+    "baseCentreBefore": [
+     -0.0001,
+     0.1524
+    ],
+    "offset": [
+     0,
+     0,
+     -0.1524
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     0.1524
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Shield_Wooden",
+   "file": "Shield_Wooden.glb",
+   "category": "shield",
+   "source": "Exports/glTF/Shield_Wooden.gltf",
+   "bytes": 68540,
+   "size": [
+    0.615,
+    0.621,
+    0.179
+   ],
+   "tris": 1404,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3104,
+    "baseCentreBefore": [
+     0,
+     0.0305
+    ],
+    "offset": [
+     0,
+     0.3104,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3104,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SmallBottle",
+   "file": "SmallBottle.glb",
+   "category": "bottle",
+   "source": "Exports/glTF/SmallBottle.gltf",
+   "bytes": 7424,
+   "size": [
+    0.06,
+    0.119,
+    0.049
+   ],
+   "tris": 130,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SmallBottles_1",
+   "file": "SmallBottles_1.glb",
+   "category": "small",
+   "source": "Exports/glTF/SmallBottles_1.gltf",
+   "bytes": 22304,
+   "size": [
+    0.215,
+    0.145,
+    0.056
+   ],
+   "tris": 486,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0013,
+    "baseCentreBefore": [
+     -0.0054,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stall_Cart_Empty",
+   "file": "Stall_Cart_Empty.glb",
+   "category": "stall",
+   "source": "Exports/glTF/Stall_Cart_Empty.gltf",
+   "bytes": 205972,
+   "size": [
+    3.021,
+    2.632,
+    1.06
+   ],
+   "tris": 3936,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0039,
+    "baseCentreBefore": [
+     -0.0361,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stall_Empty",
+   "file": "Stall_Empty.glb",
+   "category": "stall",
+   "source": "Exports/glTF/Stall_Empty.gltf",
+   "bytes": 79268,
+   "size": [
+    1.845,
+    2.627,
+    0.932
+   ],
+   "tris": 1496,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0048,
+    "baseCentreBefore": [
+     0,
+     0.0004
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Cloth_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stool",
+   "file": "Stool.glb",
+   "category": "stool",
+   "source": "Exports/glTF/Stool.gltf",
+   "bytes": 13228,
+   "size": [
+    0.475,
+    0.589,
+    0.475
+   ],
+   "tris": 152,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0064,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sword_Bronze",
+   "file": "Sword_Bronze.glb",
+   "category": "sword",
+   "source": "Exports/glTF/Sword_Bronze.gltf",
+   "bytes": 71716,
+   "size": [
+    0.267,
+    1.132,
+    0.065
+   ],
+   "tris": 1540,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2081,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.2081,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.2081,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Table_Fork",
+   "file": "Table_Fork.glb",
+   "category": "table",
+   "source": "Exports/glTF/Table_Fork.gltf",
+   "bytes": 6556,
+   "size": [
+    0.05,
+    0.006,
+    0.263
+   ],
+   "tris": 108,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0031,
+    "baseCentreBefore": [
+     -0.0004,
+     -0.0488
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Table_Knife",
+   "file": "Table_Knife.glb",
+   "category": "table",
+   "source": "Exports/glTF/Table_Knife.gltf",
+   "bytes": 3844,
+   "size": [
+    0.042,
+    0.006,
+    0.287
+   ],
+   "tris": 54,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0031,
+    "baseCentreBefore": [
+     -0.0075,
+     -0.0608
+    ],
+    "offset": [
+     0,
+     0,
+     0.0608
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.0608
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Table_Large",
+   "file": "Table_Large.glb",
+   "category": "table",
+   "source": "Exports/glTF/Table_Large.gltf",
+   "bytes": 59420,
+   "size": [
+    2.848,
+    0.813,
+    1.097
+   ],
+   "tris": 986,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0013,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Table_Plate",
+   "file": "Table_Plate.glb",
+   "category": "table",
+   "source": "Exports/glTF/Table_Plate.gltf",
+   "bytes": 8424,
+   "size": [
+    0.333,
+    0.02,
+    0.337
+   ],
+   "tris": 172,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0008,
+    "baseCentreBefore": [
+     0.0001,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Table_Spoon",
+   "file": "Table_Spoon.glb",
+   "category": "table",
+   "source": "Exports/glTF/Table_Spoon.gltf",
+   "bytes": 6520,
+   "size": [
+    0.046,
+    0.018,
+    0.272
+   ],
+   "tris": 164,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0151,
+    "baseCentreBefore": [
+     0.0004,
+     -0.0534
+    ],
+    "offset": [
+     0,
+     0,
+     0.0534
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.0534
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Torch_Metal",
+   "file": "Torch_Metal.glb",
+   "category": "torch",
+   "source": "Exports/glTF/Torch_Metal.gltf",
+   "bytes": 40792,
+   "size": [
+    0.223,
+    0.648,
+    0.388
+   ],
+   "tris": 970,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2776,
+    "baseCentreBefore": [
+     0,
+     0.1201
+    ],
+    "offset": [
+     0,
+     0.2776,
+     -0.1201
+    ],
+    "makerOrigin": [
+     0,
+     -0.2776,
+     0.1201
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vase_2",
+   "file": "Vase_2.glb",
+   "category": "vase",
+   "source": "Exports/glTF/Vase_2.gltf",
+   "bytes": 22928,
+   "size": [
+    0.695,
+    0.516,
+    0.695
+   ],
+   "tris": 598,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0009,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vase_4",
+   "file": "Vase_4.glb",
+   "category": "vase",
+   "source": "Exports/glTF/Vase_4.gltf",
+   "bytes": 23772,
+   "size": [
+    0.36,
+    0.485,
+    0.36
+   ],
+   "tris": 598,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0008,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vase_Rubble_Medium",
+   "file": "Vase_Rubble_Medium.glb",
+   "category": "vase",
+   "source": "Exports/glTF/Vase_Rubble_Medium.gltf",
+   "bytes": 87728,
+   "size": [
+    0.797,
+    0.175,
+    0.598
+   ],
+   "tris": 1113,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0032,
+    "baseCentreBefore": [
+     0.0188,
+     0.0213
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WeaponStand",
+   "file": "WeaponStand.glb",
+   "category": "weapon",
+   "source": "Exports/glTF/WeaponStand.gltf",
+   "bytes": 79124,
+   "size": [
+    1.386,
+    1.109,
+    0.983
+   ],
+   "tris": 2084,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0034,
+    "baseCentreBefore": [
+     0,
+     -0.0031
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Whetstone",
+   "file": "Whetstone.glb",
+   "category": "whetstone",
+   "source": "Exports/glTF/Whetstone.gltf",
+   "bytes": 63572,
+   "size": [
+    1.141,
+    1.17,
+    0.902
+   ],
+   "tris": 1100,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0029,
+    "baseCentreBefore": [
+     0.0004,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Props_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Workbench",
+   "file": "Workbench.glb",
+   "category": "workbench",
+   "source": "Exports/glTF/Workbench.gltf",
+   "bytes": 66432,
+   "size": [
+    2.019,
+    0.895,
+    1.024
+   ],
+   "tris": 1368,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0002,
+    "baseCentreBefore": [
+     0,
+     -0.0085
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Workbench_Drawers",
+   "file": "Workbench_Drawers.glb",
+   "category": "workbench",
+   "source": "Exports/glTF/Workbench_Drawers.gltf",
+   "bytes": 19920,
+   "size": [
+    0.423,
+    0.242,
+    0.299
+   ],
+   "tris": 364,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.8842,
+    "baseCentreBefore": [
+     0.516,
+     -0.3455
+    ],
+    "offset": [
+     -0.516,
+     -0.8842,
+     0.3455
+    ],
+    "makerOrigin": [
+     0.516,
+     0.8842,
+     -0.3455
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Trim_Furniture_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Furniture_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Trim_Metal_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  }
+ ]
+}

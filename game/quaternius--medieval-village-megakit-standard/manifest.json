@@ -1,0 +1,11410 @@
+{
+ "tool": "scripts/make_game_copy.mjs",
+ "generated": "2026-12-14",
+ "pack": {
+  "id": "quaternius--medieval-village-megakit-standard",
+  "name": "Medieval Village MegaKit (Standard)",
+  "maker": "Quaternius",
+  "license": {
+   "id": "CC0",
+   "label": "CC0 (public domain)",
+   "ok": true
+  },
+  "source": "packs/quaternius/Medieval Village MegaKit[Standard]"
+ },
+ "maxTexture": 1024,
+ "verticalOnly": false,
+ "notes": [
+  "Game copies: pictures capped at maxTexture px (shared files in textures/), origin moved to the ground point under the lowest part of each model.",
+  "pivot.makerOrigin is where the maker's own origin now is, measured from the new pivot.",
+  "The originals in packs/ are untouched."
+ ],
+ "totals": {
+  "models": 176,
+  "pictures": 22,
+  "picturesShrunk": 19,
+  "pivotsMoved": 151,
+  "modelBytes": 5359128,
+  "pictureBytesBefore": 54082890,
+  "pictureBytesAfter": 20990136,
+  "graphicsMemoryIfAllLoadedBefore": 433411413,
+  "graphicsMemoryIfAllLoadedAfter": 114644309
+ },
+ "models": [
+  {
+   "name": "Balcony_Cross_Corner",
+   "file": "Balcony_Cross_Corner.glb",
+   "category": "balcony",
+   "source": "glTF/Balcony_Cross_Corner.gltf",
+   "bytes": 19400,
+   "size": [
+    2.104,
+    1.23,
+    2.104
+   ],
+   "tris": 264,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0.0511,
+     -0.0511
+    ],
+    "offset": [
+     0,
+     0.1051,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Balcony_Cross_Straight",
+   "file": "Balcony_Cross_Straight.glb",
+   "category": "balcony",
+   "source": "glTF/Balcony_Cross_Straight.gltf",
+   "bytes": 10560,
+   "size": [
+    2,
+    1.23,
+    0.206
+   ],
+   "tris": 132,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0,
+     1.0001
+    ],
+    "offset": [
+     0,
+     0.1051,
+     -1.0001
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     1.0001
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Balcony_Simple_Corner",
+   "file": "Balcony_Simple_Corner.glb",
+   "category": "balcony",
+   "source": "glTF/Balcony_Simple_Corner.gltf",
+   "bytes": 125728,
+   "size": [
+    2.104,
+    1.23,
+    2.104
+   ],
+   "tris": 2240,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0.0511,
+     -0.0511
+    ],
+    "offset": [
+     0,
+     0.1051,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Balcony_Simple_Straight",
+   "file": "Balcony_Simple_Straight.glb",
+   "category": "balcony",
+   "source": "glTF/Balcony_Simple_Straight.gltf",
+   "bytes": 63712,
+   "size": [
+    2,
+    1.23,
+    0.206
+   ],
+   "tris": 1120,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0,
+     1.0001
+    ],
+    "offset": [
+     0,
+     0.1051,
+     -1.0001
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     1.0001
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_ExteriorWide_Brick",
+   "file": "Corner_ExteriorWide_Brick.glb",
+   "category": "corner",
+   "source": "glTF/Corner_ExteriorWide_Brick.gltf",
+   "bytes": 90960,
+   "size": [
+    0.712,
+    3.043,
+    0.756
+   ],
+   "tris": 2882,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0185,
+    "baseCentreBefore": [
+     -0.1337,
+     0.156
+    ],
+    "offset": [
+     0.1337,
+     0,
+     -0.156
+    ],
+    "makerOrigin": [
+     -0.1337,
+     0,
+     0.156
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_ExteriorWide_Wood",
+   "file": "Corner_ExteriorWide_Wood.glb",
+   "category": "corner",
+   "source": "glTF/Corner_ExteriorWide_Wood.gltf",
+   "bytes": 3400,
+   "size": [
+    0.29,
+    3,
+    0.331
+   ],
+   "tris": 36,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_Exterior_Brick",
+   "file": "Corner_Exterior_Brick.glb",
+   "category": "corner",
+   "source": "glTF/Corner_Exterior_Brick.gltf",
+   "bytes": 97880,
+   "size": [
+    0.531,
+    3.016,
+    0.576
+   ],
+   "tris": 3102,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0071,
+    "baseCentreBefore": [
+     -0.0738,
+     0.0624
+    ],
+    "offset": [
+     0.0738,
+     0,
+     -0.0624
+    ],
+    "makerOrigin": [
+     -0.0738,
+     0,
+     0.0624
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_Exterior_TopDown",
+   "file": "Corner_Exterior_TopDown.glb",
+   "category": "corner",
+   "source": "glTF/Corner_Exterior_TopDown.gltf",
+   "bytes": 2868,
+   "size": [
+    0.093,
+    2.467,
+    0.093
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.6496,
+    "baseCentreBefore": [
+     -0.0462,
+     0.0461
+    ],
+    "offset": [
+     0,
+     -0.6496,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     0.6496,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_Exterior_TopOnly",
+   "file": "Corner_Exterior_TopOnly.glb",
+   "category": "corner",
+   "source": "glTF/Corner_Exterior_TopOnly.gltf",
+   "bytes": 2308,
+   "size": [
+    0.093,
+    0.234,
+    0.093
+   ],
+   "tris": 8,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 2.8832,
+    "baseCentreBefore": [
+     -0.0459,
+     0.0459
+    ],
+    "offset": [
+     0,
+     -2.8832,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     2.8832,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_Exterior_Wood",
+   "file": "Corner_Exterior_Wood.glb",
+   "category": "corner",
+   "source": "glTF/Corner_Exterior_Wood.gltf",
+   "bytes": 2480,
+   "size": [
+    0.21,
+    3,
+    0.24
+   ],
+   "tris": 12,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_Interior_Big",
+   "file": "Corner_Interior_Big.glb",
+   "category": "corner",
+   "source": "glTF/Corner_Interior_Big.gltf",
+   "bytes": 3000,
+   "size": [
+    0.333,
+    3,
+    0.368
+   ],
+   "tris": 24,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.1573,
+     -0.1398
+    ],
+    "offset": [
+     -0.1573,
+     0,
+     0.1398
+    ],
+    "makerOrigin": [
+     0.1573,
+     0,
+     -0.1398
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Corner_Interior_Small",
+   "file": "Corner_Interior_Small.glb",
+   "category": "corner",
+   "source": "glTF/Corner_Interior_Small.gltf",
+   "bytes": 2540,
+   "size": [
+    0.21,
+    3,
+    0.24
+   ],
+   "tris": 12,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.3,
+     -0.3
+    ],
+    "offset": [
+     -0.3,
+     0,
+     0.3
+    ],
+    "makerOrigin": [
+     0.3,
+     0,
+     -0.3
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DoorFrame_Flat_Brick",
+   "file": "DoorFrame_Flat_Brick.glb",
+   "category": "door",
+   "source": "glTF/DoorFrame_Flat_Brick.gltf",
+   "bytes": 60568,
+   "size": [
+    1.575,
+    2.376,
+    0.494
+   ],
+   "tris": 1880,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0017,
+    "baseCentreBefore": [
+     -0.0125,
+     -0.0645
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DoorFrame_Flat_WoodDark",
+   "file": "DoorFrame_Flat_WoodDark.glb",
+   "category": "door",
+   "source": "glTF/DoorFrame_Flat_WoodDark.gltf",
+   "bytes": 5444,
+   "size": [
+    1.574,
+    2.312,
+    0.388
+   ],
+   "tris": 56,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0085,
+    "baseCentreBefore": [
+     0,
+     -0.0578
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DoorFrame_Round_Brick",
+   "file": "DoorFrame_Round_Brick.glb",
+   "category": "door",
+   "source": "glTF/DoorFrame_Round_Brick.gltf",
+   "bytes": 65628,
+   "size": [
+    1.603,
+    2.586,
+    0.477
+   ],
+   "tris": 2046,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0017,
+    "baseCentreBefore": [
+     -0.0125,
+     -0.0645
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "DoorFrame_Round_WoodDark",
+   "file": "DoorFrame_Round_WoodDark.glb",
+   "category": "door",
+   "source": "glTF/DoorFrame_Round_WoodDark.gltf",
+   "bytes": 15216,
+   "size": [
+    1.407,
+    2.563,
+    0.539
+   ],
+   "tris": 320,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0085,
+    "baseCentreBefore": [
+     0,
+     -0.0674
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_1_Flat",
+   "file": "Door_1_Flat.glb",
+   "category": "door",
+   "source": "glTF/Door_1_Flat.gltf",
+   "bytes": 22540,
+   "size": [
+    1.118,
+    2.1,
+    0.121
+   ],
+   "tris": 314,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0352,
+    "baseCentreBefore": [
+     0.5142,
+     0
+    ],
+    "offset": [
+     -0.5142,
+     -0.0352,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0352,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_1_Round",
+   "file": "Door_1_Round.glb",
+   "category": "door",
+   "source": "glTF/Door_1_Round.gltf",
+   "bytes": 29756,
+   "size": [
+    1.12,
+    2.318,
+    0.121
+   ],
+   "tris": 470,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0331,
+    "baseCentreBefore": [
+     0.5142,
+     0
+    ],
+    "offset": [
+     -0.5142,
+     -0.0331,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0331,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_2_Flat",
+   "file": "Door_2_Flat.glb",
+   "category": "door",
+   "source": "glTF/Door_2_Flat.gltf",
+   "bytes": 167076,
+   "size": [
+    1.114,
+    2.1,
+    0.261
+   ],
+   "tris": 6032,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0396,
+    "baseCentreBefore": [
+     0.5142,
+     0
+    ],
+    "offset": [
+     -0.5142,
+     -0.0396,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0396,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_2_Round",
+   "file": "Door_2_Round.glb",
+   "category": "door",
+   "source": "glTF/Door_2_Round.gltf",
+   "bytes": 178636,
+   "size": [
+    1.115,
+    2.327,
+    0.261
+   ],
+   "tris": 6188,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0283,
+    "baseCentreBefore": [
+     0.5142,
+     0
+    ],
+    "offset": [
+     -0.5142,
+     -0.0283,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0283,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_4_Flat",
+   "file": "Door_4_Flat.glb",
+   "category": "door",
+   "source": "glTF/Door_4_Flat.gltf",
+   "bytes": 58544,
+   "size": [
+    1.118,
+    2.092,
+    0.209
+   ],
+   "tris": 1044,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0352,
+    "baseCentreBefore": [
+     0.5142,
+     -0.0001
+    ],
+    "offset": [
+     -0.5142,
+     -0.0352,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0352,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_4_Round",
+   "file": "Door_4_Round.glb",
+   "category": "door",
+   "source": "glTF/Door_4_Round.gltf",
+   "bytes": 65704,
+   "size": [
+    1.115,
+    2.323,
+    0.209
+   ],
+   "tris": 1228,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0331,
+    "baseCentreBefore": [
+     0.5142,
+     -0.0001
+    ],
+    "offset": [
+     -0.5142,
+     -0.0331,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0331,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_8_Flat",
+   "file": "Door_8_Flat.glb",
+   "category": "door",
+   "source": "glTF/Door_8_Flat.gltf",
+   "bytes": 48756,
+   "size": [
+    1.118,
+    2.099,
+    0.199
+   ],
+   "tris": 986,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0352,
+    "baseCentreBefore": [
+     0.5142,
+     0.0139
+    ],
+    "offset": [
+     -0.5142,
+     -0.0352,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0352,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Door_8_Round",
+   "file": "Door_8_Round.glb",
+   "category": "door",
+   "source": "glTF/Door_8_Round.gltf",
+   "bytes": 59232,
+   "size": [
+    1.152,
+    2.324,
+    0.199
+   ],
+   "tris": 1142,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0331,
+    "baseCentreBefore": [
+     0.5142,
+     0.0139
+    ],
+    "offset": [
+     -0.5142,
+     -0.0331,
+     0
+    ],
+    "makerOrigin": [
+     0.5142,
+     0.0331,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_Brick",
+   "file": "Floor_Brick.glb",
+   "category": "floor",
+   "source": "glTF/Floor_Brick.gltf",
+   "bytes": 1820,
+   "size": [
+    2,
+    0.02,
+    2
+   ],
+   "tris": 4,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_RedBrick",
+   "file": "Floor_RedBrick.glb",
+   "category": "floor",
+   "source": "glTF/Floor_RedBrick.gltf",
+   "bytes": 1832,
+   "size": [
+    2,
+    0.02,
+    2
+   ],
+   "tris": 4,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RedBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_UnevenBrick",
+   "file": "Floor_UnevenBrick.glb",
+   "category": "floor",
+   "source": "glTF/Floor_UnevenBrick.gltf",
+   "bytes": 1868,
+   "size": [
+    2,
+    0.02,
+    2
+   ],
+   "tris": 4,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodDark",
+   "file": "Floor_WoodDark.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodDark.gltf",
+   "bytes": 3812,
+   "size": [
+    2,
+    0.02,
+    2
+   ],
+   "tris": 32,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodDark_Half1",
+   "file": "Floor_WoodDark_Half1.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodDark_Half1.gltf",
+   "bytes": 3776,
+   "size": [
+    1,
+    0.02,
+    2
+   ],
+   "tris": 32,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     -0.5,
+     0
+    ],
+    "offset": [
+     0.5,
+     0,
+     0
+    ],
+    "makerOrigin": [
+     -0.5,
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodDark_Half2",
+   "file": "Floor_WoodDark_Half2.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodDark_Half2.gltf",
+   "bytes": 3776,
+   "size": [
+    1,
+    0.02,
+    2
+   ],
+   "tris": 32,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0.5,
+     0
+    ],
+    "offset": [
+     -0.5,
+     0,
+     0
+    ],
+    "makerOrigin": [
+     0.5,
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodDark_Half3",
+   "file": "Floor_WoodDark_Half3.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodDark_Half3.gltf",
+   "bytes": 2756,
+   "size": [
+    2,
+    0.02,
+    1
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0,
+     -0.5
+    ],
+    "offset": [
+     0,
+     0,
+     0.5
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodDark_OverhangCorner",
+   "file": "Floor_WoodDark_OverhangCorner.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodDark_OverhangCorner.gltf",
+   "bytes": 2800,
+   "size": [
+    1,
+    0.02,
+    1.756
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     -0.5,
+     0.1218
+    ],
+    "offset": [
+     0.5,
+     0,
+     -0.1218
+    ],
+    "makerOrigin": [
+     -0.5,
+     0,
+     0.1218
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodDark_OverhangCorner2",
+   "file": "Floor_WoodDark_OverhangCorner2.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodDark_OverhangCorner2.gltf",
+   "bytes": 3536,
+   "size": [
+    0.957,
+    0.02,
+    1.75
+   ],
+   "tris": 26,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     -0.5217,
+     0.125
+    ],
+    "offset": [
+     0.5217,
+     0,
+     -0.125
+    ],
+    "makerOrigin": [
+     -0.5217,
+     0,
+     0.125
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodLight",
+   "file": "Floor_WoodLight.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodLight.gltf",
+   "bytes": 3812,
+   "size": [
+    2,
+    0.02,
+    2
+   ],
+   "tris": 32,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodLight_OverhangCorner",
+   "file": "Floor_WoodLight_OverhangCorner.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodLight_OverhangCorner.gltf",
+   "bytes": 2800,
+   "size": [
+    1,
+    0.02,
+    1.756
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     -0.5,
+     0.1218
+    ],
+    "offset": [
+     0.5,
+     0,
+     -0.1218
+    ],
+    "makerOrigin": [
+     -0.5,
+     0,
+     0.1218
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Floor_WoodLight_OverhangCorner2",
+   "file": "Floor_WoodLight_OverhangCorner2.glb",
+   "category": "floor",
+   "source": "glTF/Floor_WoodLight_OverhangCorner2.gltf",
+   "bytes": 3540,
+   "size": [
+    0.957,
+    0.02,
+    1.75
+   ],
+   "tris": 26,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.01,
+    "baseCentreBefore": [
+     -0.5217,
+     0.125
+    ],
+    "offset": [
+     0.5217,
+     0,
+     -0.125
+    ],
+    "makerOrigin": [
+     -0.5217,
+     0,
+     0.125
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HoleCover_90Angle",
+   "file": "HoleCover_90Angle.glb",
+   "category": "hole",
+   "source": "glTF/HoleCover_90Angle.gltf",
+   "bytes": 3076,
+   "size": [
+    2.12,
+    0.21,
+    2.12
+   ],
+   "tris": 20,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0.0599,
+     -0.0599
+    ],
+    "offset": [
+     0,
+     0.1051,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HoleCover_90Half",
+   "file": "HoleCover_90Half.glb",
+   "category": "hole",
+   "source": "glTF/HoleCover_90Half.gltf",
+   "bytes": 2836,
+   "size": [
+    1.12,
+    0.21,
+    1.12
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0.5599,
+     -0.5599
+    ],
+    "offset": [
+     -0.5599,
+     0.1051,
+     0.5599
+    ],
+    "makerOrigin": [
+     0.5599,
+     -0.1051,
+     -0.5599
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HoleCover_90Stairs",
+   "file": "HoleCover_90Stairs.glb",
+   "category": "stairs",
+   "source": "glTF/HoleCover_90Stairs.gltf",
+   "bytes": 2956,
+   "size": [
+    0.324,
+    0.21,
+    2.12
+   ],
+   "tris": 18,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0.9577,
+     -0.0599
+    ],
+    "offset": [
+     -0.9577,
+     0.1051,
+     0
+    ],
+    "makerOrigin": [
+     0.9577,
+     -0.1051,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HoleCover_Straight",
+   "file": "HoleCover_Straight.glb",
+   "category": "hole",
+   "source": "glTF/HoleCover_Straight.gltf",
+   "bytes": 2516,
+   "size": [
+    2,
+    0.21,
+    0.24
+   ],
+   "tris": 12,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0,
+     -1
+    ],
+    "offset": [
+     0,
+     0.1051,
+     1
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     -1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "HoleCover_StraightHalf",
+   "file": "HoleCover_StraightHalf.glb",
+   "category": "hole",
+   "source": "glTF/HoleCover_StraightHalf.gltf",
+   "bytes": 2364,
+   "size": [
+    1,
+    0.21,
+    0.24
+   ],
+   "tris": 10,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1051,
+    "baseCentreBefore": [
+     0,
+     -1
+    ],
+    "offset": [
+     0,
+     0.1051,
+     1
+    ],
+    "makerOrigin": [
+     0,
+     -0.1051,
+     -1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Plaster_Corner",
+   "file": "Overhang_Plaster_Corner.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Plaster_Corner.gltf",
+   "bytes": 22540,
+   "size": [
+    3.101,
+    3.117,
+    3.101
+   ],
+   "tris": 440,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -1,
+     1
+    ],
+    "offset": [
+     1,
+     0,
+     -1
+    ],
+    "makerOrigin": [
+     -1,
+     0,
+     1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Plaster_Corner_Front",
+   "file": "Overhang_Plaster_Corner_Front.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Plaster_Corner_Front.gltf",
+   "bytes": 11748,
+   "size": [
+    3.118,
+    3.14,
+    3.118
+   ],
+   "tris": 142,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.023,
+    "baseCentreBefore": [
+     -0.4572,
+     0.4572
+    ],
+    "offset": [
+     0.4572,
+     0.023,
+     -0.4572
+    ],
+    "makerOrigin": [
+     -0.4572,
+     -0.023,
+     0.4572
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Plaster_Long",
+   "file": "Overhang_Plaster_Long.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Plaster_Long.gltf",
+   "bytes": 12316,
+   "size": [
+    2,
+    3.028,
+    2.2
+   ],
+   "tris": 204,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Plaster_Short",
+   "file": "Overhang_Plaster_Short.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Plaster_Short.gltf",
+   "bytes": 12460,
+   "size": [
+    2,
+    3.123,
+    1.323
+   ],
+   "tris": 222,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_RoofIncline_Plaster",
+   "file": "Overhang_RoofIncline_Plaster.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_RoofIncline_Plaster.gltf",
+   "bytes": 5268,
+   "size": [
+    2,
+    0.266,
+    1.43
+   ],
+   "tris": 36,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3244,
+    "baseCentreBefore": [
+     -0.0004,
+     -0.296
+    ],
+    "offset": [
+     0,
+     0.3244,
+     0.296
+    ],
+    "makerOrigin": [
+     0,
+     -0.3244,
+     -0.296
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_RoofIncline_UnevenBricks",
+   "file": "Overhang_RoofIncline_UnevenBricks.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_RoofIncline_UnevenBricks.gltf",
+   "bytes": 5332,
+   "size": [
+    2,
+    0.266,
+    1.43
+   ],
+   "tris": 36,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3244,
+    "baseCentreBefore": [
+     -0.0004,
+     -0.296
+    ],
+    "offset": [
+     0,
+     0.3244,
+     0.296
+    ],
+    "makerOrigin": [
+     0,
+     -0.3244,
+     -0.296
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Roof_Plaster",
+   "file": "Overhang_Roof_Plaster.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Roof_Plaster.gltf",
+   "bytes": 5348,
+   "size": [
+    2,
+    0.266,
+    2.022
+   ],
+   "tris": 38,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3244,
+    "baseCentreBefore": [
+     -0.0004,
+     0
+    ],
+    "offset": [
+     0,
+     0.3244,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3244,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Roof_UnevenBricks",
+   "file": "Overhang_Roof_UnevenBricks.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Roof_UnevenBricks.gltf",
+   "bytes": 5412,
+   "size": [
+    2,
+    0.266,
+    2.022
+   ],
+   "tris": 38,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3244,
+    "baseCentreBefore": [
+     -0.0004,
+     0
+    ],
+    "offset": [
+     0,
+     0.3244,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3244,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_Plaster_Long_L",
+   "file": "Overhang_Side_Plaster_Long_L.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_Plaster_Long_L.gltf",
+   "bytes": 18968,
+   "size": [
+    0.479,
+    6.117,
+    2.314
+   ],
+   "tris": 314,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.9594,
+     -0.1197
+    ],
+    "offset": [
+     0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     -0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_Plaster_Long_R",
+   "file": "Overhang_Side_Plaster_Long_R.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_Plaster_Long_R.gltf",
+   "bytes": 18964,
+   "size": [
+    0.479,
+    6.117,
+    2.314
+   ],
+   "tris": 314,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.9594,
+     -0.1197
+    ],
+    "offset": [
+     -0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_Plaster_Short_L",
+   "file": "Overhang_Side_Plaster_Short_L.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_Plaster_Short_L.gltf",
+   "bytes": 18016,
+   "size": [
+    0.479,
+    6.117,
+    1.437
+   ],
+   "tris": 302,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.9594,
+     -0.1197
+    ],
+    "offset": [
+     0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     -0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_Plaster_Short_R",
+   "file": "Overhang_Side_Plaster_Short_R.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_Plaster_Short_R.gltf",
+   "bytes": 18016,
+   "size": [
+    0.479,
+    6.117,
+    1.437
+   ],
+   "tris": 302,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.9594,
+     -0.1197
+    ],
+    "offset": [
+     -0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_UnevenBrick_Long_L",
+   "file": "Overhang_Side_UnevenBrick_Long_L.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_UnevenBrick_Long_L.gltf",
+   "bytes": 18652,
+   "size": [
+    0.479,
+    6.117,
+    2.314
+   ],
+   "tris": 292,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.9594,
+     -0.1197
+    ],
+    "offset": [
+     0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     -0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_UnevenBrick_Long_R",
+   "file": "Overhang_Side_UnevenBrick_Long_R.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_UnevenBrick_Long_R.gltf",
+   "bytes": 18648,
+   "size": [
+    0.479,
+    6.117,
+    2.314
+   ],
+   "tris": 292,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.9594,
+     -0.1197
+    ],
+    "offset": [
+     -0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_UnevenBrick_Short_L",
+   "file": "Overhang_Side_UnevenBrick_Short_L.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_UnevenBrick_Short_L.gltf",
+   "bytes": 18312,
+   "size": [
+    0.479,
+    6.117,
+    1.437
+   ],
+   "tris": 294,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.9594,
+     -0.1197
+    ],
+    "offset": [
+     0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     -0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_Side_UnevenBrick_Short_R",
+   "file": "Overhang_Side_UnevenBrick_Short_R.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_Side_UnevenBrick_Short_R.gltf",
+   "bytes": 18308,
+   "size": [
+    0.479,
+    6.117,
+    1.437
+   ],
+   "tris": 294,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0.9594,
+     -0.1197
+    ],
+    "offset": [
+     -0.9594,
+     0,
+     0.1197
+    ],
+    "makerOrigin": [
+     0.9594,
+     0,
+     -0.1197
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_UnevenBrick_Corner",
+   "file": "Overhang_UnevenBrick_Corner.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_UnevenBrick_Corner.gltf",
+   "bytes": 22412,
+   "size": [
+    3.101,
+    3.117,
+    3.101
+   ],
+   "tris": 420,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -1,
+     1
+    ],
+    "offset": [
+     1,
+     0,
+     -1
+    ],
+    "makerOrigin": [
+     -1,
+     0,
+     1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_UnevenBrick_Corner_Front",
+   "file": "Overhang_UnevenBrick_Corner_Front.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_UnevenBrick_Corner_Front.gltf",
+   "bytes": 7568,
+   "size": [
+    3.118,
+    3.117,
+    3.118
+   ],
+   "tris": 60,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.5,
+     0.5
+    ],
+    "offset": [
+     0.5,
+     0,
+     -0.5
+    ],
+    "makerOrigin": [
+     -0.5,
+     0,
+     0.5
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_UnevenBrick_Long",
+   "file": "Overhang_UnevenBrick_Long.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_UnevenBrick_Long.gltf",
+   "bytes": 12876,
+   "size": [
+    2,
+    3.028,
+    2.2
+   ],
+   "tris": 196,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overhang_UnevenBrick_Short",
+   "file": "Overhang_UnevenBrick_Short.glb",
+   "category": "overhang",
+   "source": "glTF/Overhang_UnevenBrick_Short.gltf",
+   "bytes": 13020,
+   "size": [
+    2,
+    3.123,
+    1.323
+   ],
+   "tris": 214,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Brick1",
+   "file": "Prop_Brick1.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Brick1.gltf",
+   "bytes": 4932,
+   "size": [
+    0.346,
+    0.208,
+    0.25
+   ],
+   "tris": 108,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1104,
+    "baseCentreBefore": [
+     0.0021,
+     0.0003
+    ],
+    "offset": [
+     0,
+     0.1104,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1104,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Brick2",
+   "file": "Prop_Brick2.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Brick2.gltf",
+   "bytes": 4688,
+   "size": [
+    0.395,
+    0.245,
+    0.217
+   ],
+   "tris": 94,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.112,
+    "baseCentreBefore": [
+     0.0131,
+     -0.0028
+    ],
+    "offset": [
+     0,
+     0.112,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.112,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Brick3",
+   "file": "Prop_Brick3.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Brick3.gltf",
+   "bytes": 5552,
+   "size": [
+    0.381,
+    0.25,
+    0.216
+   ],
+   "tris": 126,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1149,
+    "baseCentreBefore": [
+     0.0091,
+     0.0021
+    ],
+    "offset": [
+     0,
+     0.1149,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1149,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Brick4",
+   "file": "Prop_Brick4.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Brick4.gltf",
+   "bytes": 5552,
+   "size": [
+    0.257,
+    0.25,
+    0.216
+   ],
+   "tris": 126,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1149,
+    "baseCentreBefore": [
+     0.001,
+     -0.0021
+    ],
+    "offset": [
+     0,
+     0.1149,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1149,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Chimney",
+   "file": "Prop_Chimney.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Chimney.gltf",
+   "bytes": 23268,
+   "size": [
+    0.946,
+    3.178,
+    1
+   ],
+   "tris": 618,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.5,
+     0
+    ],
+    "offset": [
+     0.5,
+     0,
+     0
+    ],
+    "makerOrigin": [
+     -0.5,
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Chimney2",
+   "file": "Prop_Chimney2.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Chimney2.gltf",
+   "bytes": 6380,
+   "size": [
+    0.946,
+    3,
+    0.988
+   ],
+   "tris": 130,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.4477,
+     0
+    ],
+    "offset": [
+     0.4477,
+     0,
+     0
+    ],
+    "makerOrigin": [
+     -0.4477,
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Crate",
+   "file": "Prop_Crate.glb",
+   "category": "crate",
+   "source": "glTF/Prop_Crate.gltf",
+   "bytes": 17740,
+   "size": [
+    1.084,
+    1.06,
+    1.084
+   ],
+   "tris": 230,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0.0034,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_ExteriorBorder_Corner",
+   "file": "Prop_ExteriorBorder_Corner.glb",
+   "category": "corner",
+   "source": "glTF/Prop_ExteriorBorder_Corner.gltf",
+   "bytes": 2872,
+   "size": [
+    0.7,
+    0.134,
+    0.7
+   ],
+   "tris": 18,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.35,
+     0.35
+    ],
+    "offset": [
+     0.35,
+     0,
+     -0.35
+    ],
+    "makerOrigin": [
+     -0.35,
+     0,
+     0.35
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_ExteriorBorder_Straight1",
+   "file": "Prop_ExteriorBorder_Straight1.glb",
+   "category": "prop",
+   "source": "glTF/Prop_ExteriorBorder_Straight1.gltf",
+   "bytes": 2628,
+   "size": [
+    2,
+    0.134,
+    0.7
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0.35
+    ],
+    "offset": [
+     0,
+     0,
+     -0.35
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     0.35
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_ExteriorBorder_Straight2",
+   "file": "Prop_ExteriorBorder_Straight2.glb",
+   "category": "prop",
+   "source": "glTF/Prop_ExteriorBorder_Straight2.gltf",
+   "bytes": 2628,
+   "size": [
+    2,
+    0.134,
+    0.7
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0.35
+    ],
+    "offset": [
+     0,
+     0,
+     -0.35
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     0.35
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_MetalFence_Ornament",
+   "file": "Prop_MetalFence_Ornament.glb",
+   "category": "fence",
+   "source": "glTF/Prop_MetalFence_Ornament.gltf",
+   "bytes": 152372,
+   "size": [
+    1.952,
+    2.852,
+    0.156
+   ],
+   "tris": 3988,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.0032,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_MetalFence_Simple",
+   "file": "Prop_MetalFence_Simple.glb",
+   "category": "fence",
+   "source": "glTF/Prop_MetalFence_Simple.gltf",
+   "bytes": 104968,
+   "size": [
+    1.949,
+    2.868,
+    0.156
+   ],
+   "tris": 2744,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.0032,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Support",
+   "file": "Prop_Support.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Support.gltf",
+   "bytes": 2812,
+   "size": [
+    0.199,
+    1.709,
+    2.036
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.2114,
+    "baseCentreBefore": [
+     0,
+     -0.1181
+    ],
+    "offset": [
+     0,
+     -1.2114,
+     0.1181
+    ],
+    "makerOrigin": [
+     0,
+     1.2114,
+     -0.1181
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Vine1",
+   "file": "Prop_Vine1.glb",
+   "category": "vine",
+   "source": "glTF/Prop_Vine1.gltf",
+   "bytes": 7072,
+   "size": [
+    1.536,
+    2.603,
+    0.219
+   ],
+   "tris": 82,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -2.1205,
+    "baseCentreBefore": [
+     -0.1704,
+     0.0384
+    ],
+    "offset": [
+     0.1704,
+     2.1205,
+     0
+    ],
+    "makerOrigin": [
+     -0.1704,
+     -2.1205,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_VineLeaf_png.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Vine2",
+   "file": "Prop_Vine2.glb",
+   "category": "vine",
+   "source": "glTF/Prop_Vine2.gltf",
+   "bytes": 4580,
+   "size": [
+    1.386,
+    2.603,
+    0.214
+   ],
+   "tris": 45,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -2.1205,
+    "baseCentreBefore": [
+     0.1557,
+     0.0384
+    ],
+    "offset": [
+     -0.1557,
+     2.1205,
+     0
+    ],
+    "makerOrigin": [
+     0.1557,
+     -2.1205,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_VineLeaf_png.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Vine4",
+   "file": "Prop_Vine4.glb",
+   "category": "vine",
+   "source": "glTF/Prop_Vine4.gltf",
+   "bytes": 3632,
+   "size": [
+    1.017,
+    1.588,
+    0.15
+   ],
+   "tris": 31,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.0139,
+    "baseCentreBefore": [
+     -0.1851,
+     0.0454
+    ],
+    "offset": [
+     0.1851,
+     1.0139,
+     0
+    ],
+    "makerOrigin": [
+     -0.1851,
+     -1.0139,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_VineLeaf_png.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Vine5",
+   "file": "Prop_Vine5.glb",
+   "category": "vine",
+   "source": "glTF/Prop_Vine5.gltf",
+   "bytes": 8132,
+   "size": [
+    2.301,
+    2.986,
+    1.126
+   ],
+   "tris": 117,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.9548,
+    "baseCentreBefore": [
+     -0.6577,
+     -0.1537
+    ],
+    "offset": [
+     0.6577,
+     1.9548,
+     0.1537
+    ],
+    "makerOrigin": [
+     -0.6577,
+     -1.9548,
+     -0.1537
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_VineLeaf_png.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Vine6",
+   "file": "Prop_Vine6.glb",
+   "category": "vine",
+   "source": "glTF/Prop_Vine6.gltf",
+   "bytes": 7888,
+   "size": [
+    4.137,
+    2.468,
+    1.47
+   ],
+   "tris": 114,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.072,
+    "baseCentreBefore": [
+     -0.9474,
+     -0.0683
+    ],
+    "offset": [
+     0.9474,
+     1.072,
+     0.0683
+    ],
+    "makerOrigin": [
+     -0.9474,
+     -1.072,
+     -0.0683
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_VineLeaf_png.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Vine9",
+   "file": "Prop_Vine9.glb",
+   "category": "vine",
+   "source": "glTF/Prop_Vine9.gltf",
+   "bytes": 4076,
+   "size": [
+    4.137,
+    1.467,
+    1.47
+   ],
+   "tris": 44,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.6334,
+    "baseCentreBefore": [
+     0.1899,
+     0.6553
+    ],
+    "offset": [
+     -0.1899,
+     0.6334,
+     -0.6553
+    ],
+    "makerOrigin": [
+     0.1899,
+     -0.6334,
+     0.6553
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_VineLeaf_png.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_Wagon",
+   "file": "Prop_Wagon.glb",
+   "category": "prop",
+   "source": "glTF/Prop_Wagon.gltf",
+   "bytes": 86312,
+   "size": [
+    1.951,
+    1.529,
+    4.024
+   ],
+   "tris": 1672,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0031,
+    "baseCentreBefore": [
+     -0.0037,
+     -0.9075
+    ],
+    "offset": [
+     0,
+     0,
+     0.9075
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.9075
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_WoodenFence_Extension1",
+   "file": "Prop_WoodenFence_Extension1.glb",
+   "category": "fence",
+   "source": "glTF/Prop_WoodenFence_Extension1.gltf",
+   "bytes": 3948,
+   "size": [
+    2.045,
+    0.838,
+    0.11
+   ],
+   "tris": 32,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0283,
+    "baseCentreBefore": [
+     0.9523,
+     -0.0026
+    ],
+    "offset": [
+     -0.9523,
+     0.0283,
+     0
+    ],
+    "makerOrigin": [
+     0.9523,
+     -0.0283,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_WoodenFence_Extension2",
+   "file": "Prop_WoodenFence_Extension2.glb",
+   "category": "fence",
+   "source": "glTF/Prop_WoodenFence_Extension2.gltf",
+   "bytes": 3668,
+   "size": [
+    2.027,
+    0.838,
+    0.11
+   ],
+   "tris": 28,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0283,
+    "baseCentreBefore": [
+     0.9523,
+     -0.0026
+    ],
+    "offset": [
+     -0.9523,
+     0.0283,
+     0
+    ],
+    "makerOrigin": [
+     0.9523,
+     -0.0283,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Prop_WoodenFence_Single",
+   "file": "Prop_WoodenFence_Single.glb",
+   "category": "fence",
+   "source": "glTF/Prop_WoodenFence_Single.gltf",
+   "bytes": 4488,
+   "size": [
+    2.064,
+    0.838,
+    0.12
+   ],
+   "tris": 40,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0283,
+    "baseCentreBefore": [
+     0.0068,
+     0
+    ],
+    "offset": [
+     0,
+     0.0283,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.0283,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_2x4_RoundTile",
+   "file": "Roof_2x4_RoundTile.glb",
+   "category": "roof",
+   "source": "glTF/Roof_2x4_RoundTile.gltf",
+   "bytes": 52484,
+   "size": [
+    3.293,
+    2.666,
+    4.232
+   ],
+   "tris": 1112,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3416,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.3416,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.3416,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Dormer_RoundTile",
+   "file": "Roof_Dormer_RoundTile.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Dormer_RoundTile.gltf",
+   "bytes": 53564,
+   "size": [
+    1.966,
+    2.673,
+    2.439
+   ],
+   "tris": 904,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0297,
+    "baseCentreBefore": [
+     1.486,
+     0.0018
+    ],
+    "offset": [
+     -1.486,
+     -0.0297,
+     0
+    ],
+    "makerOrigin": [
+     1.486,
+     0.0297,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_FrontSupports",
+   "file": "Roof_FrontSupports.glb",
+   "category": "roof",
+   "source": "glTF/Roof_FrontSupports.gltf",
+   "bytes": 5904,
+   "size": [
+    5.486,
+    0.231,
+    0.655
+   ],
+   "tris": 60,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1183,
+    "baseCentreBefore": [
+     0,
+     0.3
+    ],
+    "offset": [
+     0,
+     0.1183,
+     -0.3
+    ],
+    "makerOrigin": [
+     0,
+     -0.1183,
+     0.3
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick2",
+   "file": "Roof_Front_Brick2.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick2.gltf",
+   "bytes": 8016,
+   "size": [
+    2.607,
+    1.775,
+    0.751
+   ],
+   "tris": 78,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1331,
+    "baseCentreBefore": [
+     -0.0287,
+     -0.0993
+    ],
+    "offset": [
+     0,
+     0.1331,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1331,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick4",
+   "file": "Roof_Front_Brick4.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick4.gltf",
+   "bytes": 16104,
+   "size": [
+    4.4,
+    3.069,
+    1.129
+   ],
+   "tris": 252,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     0.0161,
+     -0.1087
+    ],
+    "offset": [
+     0,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick4_Half_L",
+   "file": "Roof_Front_Brick4_Half_L.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick4_Half_L.gltf",
+   "bytes": 10660,
+   "size": [
+    2.41,
+    3.197,
+    0.49
+   ],
+   "tris": 140,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     -1.0757,
+     -0.1087
+    ],
+    "offset": [
+     1.0757,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     -1.0757,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick4_Half_R",
+   "file": "Roof_Front_Brick4_Half_R.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick4_Half_R.gltf",
+   "bytes": 11080,
+   "size": [
+    2.416,
+    3.197,
+    0.49
+   ],
+   "tris": 146,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     1.0788,
+     -0.1087
+    ],
+    "offset": [
+     -1.0788,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     1.0788,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick6",
+   "file": "Roof_Front_Brick6.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick6.gltf",
+   "bytes": 21552,
+   "size": [
+    6.694,
+    4.516,
+    1.129
+   ],
+   "tris": 328,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     0.0007,
+     -0.1087
+    ],
+    "offset": [
+     0,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick6_Half_L",
+   "file": "Roof_Front_Brick6_Half_L.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick6_Half_L.gltf",
+   "bytes": 13816,
+   "size": [
+    3.414,
+    4.516,
+    0.49
+   ],
+   "tris": 186,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     -1.6819,
+     -0.1087
+    ],
+    "offset": [
+     1.6819,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     -1.6819,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick6_Half_R",
+   "file": "Roof_Front_Brick6_Half_R.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick6_Half_R.gltf",
+   "bytes": 13816,
+   "size": [
+    3.4,
+    4.516,
+    0.49
+   ],
+   "tris": 186,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     1.6749,
+     -0.1087
+    ],
+    "offset": [
+     -1.6749,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     1.6749,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick8",
+   "file": "Roof_Front_Brick8.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick8.gltf",
+   "bytes": 24584,
+   "size": [
+    8.511,
+    5.446,
+    1.129
+   ],
+   "tris": 364,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     0.0007,
+     -0.1087
+    ],
+    "offset": [
+     0,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick8_Half_L",
+   "file": "Roof_Front_Brick8_Half_L.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick8_Half_L.gltf",
+   "bytes": 15336,
+   "size": [
+    4.327,
+    5.446,
+    0.49
+   ],
+   "tris": 204,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     -2.138,
+     -0.1087
+    ],
+    "offset": [
+     2.138,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     -2.138,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Front_Brick8_Half_R",
+   "file": "Roof_Front_Brick8_Half_R.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Front_Brick8_Half_R.gltf",
+   "bytes": 15336,
+   "size": [
+    4.349,
+    5.446,
+    0.49
+   ],
+   "tris": 204,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1318,
+    "baseCentreBefore": [
+     2.1494,
+     -0.1087
+    ],
+    "offset": [
+     -2.1494,
+     0.1318,
+     0
+    ],
+    "makerOrigin": [
+     2.1494,
+     -0.1318,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Log",
+   "file": "Roof_Log.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Log.gltf",
+   "bytes": 8280,
+   "size": [
+    1.149,
+    1.387,
+    10.696
+   ],
+   "tris": 164,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 3.8487,
+    "baseCentreBefore": [
+     -0.0191,
+     0
+    ],
+    "offset": [
+     0,
+     -3.8487,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     3.8487,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Modular_RoundTiles",
+   "file": "Roof_Modular_RoundTiles.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Modular_RoundTiles.gltf",
+   "bytes": 7640,
+   "size": [
+    0.663,
+    0.505,
+    2.252
+   ],
+   "tris": 136,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0064,
+    "baseCentreBefore": [
+     -0.0009,
+     0.497
+    ],
+    "offset": [
+     0,
+     0,
+     -0.497
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     0.497
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTile_2x1",
+   "file": "Roof_RoundTile_2x1.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTile_2x1.gltf",
+   "bytes": 34408,
+   "size": [
+    3.297,
+    2.659,
+    1.952
+   ],
+   "tris": 612,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.3416,
+    "baseCentreBefore": [
+     0,
+     0.502
+    ],
+    "offset": [
+     0,
+     0.3416,
+     -0.502
+    ],
+    "makerOrigin": [
+     0,
+     -0.3416,
+     0.502
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTile_2x1_Long",
+   "file": "Roof_RoundTile_2x1_Long.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTile_2x1_Long.gltf",
+   "bytes": 35588,
+   "size": [
+    4.347,
+    3.325,
+    1.952
+   ],
+   "tris": 628,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -1.0081,
+    "baseCentreBefore": [
+     0,
+     0.502
+    ],
+    "offset": [
+     0,
+     1.0081,
+     -0.502
+    ],
+    "makerOrigin": [
+     0,
+     -1.0081,
+     0.502
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_4x4",
+   "file": "Roof_RoundTiles_4x4.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_4x4.gltf",
+   "bytes": 91012,
+   "size": [
+    5.513,
+    4.249,
+    5.561
+   ],
+   "tris": 1996,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.5157,
+    "baseCentreBefore": [
+     0,
+     0.0028
+    ],
+    "offset": [
+     0,
+     0.5157,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.5157,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_4x6",
+   "file": "Roof_RoundTiles_4x6.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_4x6.gltf",
+   "bytes": 109772,
+   "size": [
+    5.513,
+    4.234,
+    7.572
+   ],
+   "tris": 2520,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.5157,
+    "baseCentreBefore": [
+     0,
+     0.0001
+    ],
+    "offset": [
+     0,
+     0.5157,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.5157,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_4x8",
+   "file": "Roof_RoundTiles_4x8.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_4x8.gltf",
+   "bytes": 132484,
+   "size": [
+    5.513,
+    4.229,
+    9.683
+   ],
+   "tris": 3116,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.5157,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.5157,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.5157,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_6x10",
+   "file": "Roof_RoundTiles_6x10.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_6x10.gltf",
+   "bytes": 176128,
+   "size": [
+    8.25,
+    5.672,
+    11.852
+   ],
+   "tris": 4300,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.7821,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.7821,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.7821,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_6x12",
+   "file": "Roof_RoundTiles_6x12.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_6x12.gltf",
+   "bytes": 192156,
+   "size": [
+    8.25,
+    5.672,
+    13.658
+   ],
+   "tris": 4752,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.7821,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.7821,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.7821,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_6x14",
+   "file": "Roof_RoundTiles_6x14.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_6x14.gltf",
+   "bytes": 211488,
+   "size": [
+    8.25,
+    5.672,
+    15.706
+   ],
+   "tris": 5372,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.7821,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.7821,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.7821,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_6x4",
+   "file": "Roof_RoundTiles_6x4.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_6x4.gltf",
+   "bytes": 97004,
+   "size": [
+    8.25,
+    5.672,
+    4.992
+   ],
+   "tris": 2192,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.7821,
+    "baseCentreBefore": [
+     0,
+     2.3552
+    ],
+    "offset": [
+     0,
+     0.7821,
+     -2.3552
+    ],
+    "makerOrigin": [
+     0,
+     -0.7821,
+     2.3552
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_6x6",
+   "file": "Roof_RoundTiles_6x6.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_6x6.gltf",
+   "bytes": 140740,
+   "size": [
+    8.25,
+    5.672,
+    8.032
+   ],
+   "tris": 3244,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.7821,
+    "baseCentreBefore": [
+     0,
+     0.0059
+    ],
+    "offset": [
+     0,
+     0.7821,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.7821,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_6x8",
+   "file": "Roof_RoundTiles_6x8.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_6x8.gltf",
+   "bytes": 157616,
+   "size": [
+    8.25,
+    5.672,
+    9.683
+   ],
+   "tris": 3796,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.7821,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.7821,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.7821,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_8x10",
+   "file": "Roof_RoundTiles_8x10.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_8x10.gltf",
+   "bytes": 188860,
+   "size": [
+    9.952,
+    6.781,
+    11.859
+   ],
+   "tris": 4480,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.78,
+    "baseCentreBefore": [
+     0,
+     0.0031
+    ],
+    "offset": [
+     0,
+     0.78,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.78,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_8x12",
+   "file": "Roof_RoundTiles_8x12.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_8x12.gltf",
+   "bytes": 265140,
+   "size": [
+    9.952,
+    6.781,
+    14.132
+   ],
+   "tris": 6356,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.78,
+    "baseCentreBefore": [
+     0,
+     0.0264
+    ],
+    "offset": [
+     0,
+     0.78,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.78,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_8x14",
+   "file": "Roof_RoundTiles_8x14.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_8x14.gltf",
+   "bytes": 219940,
+   "size": [
+    9.952,
+    6.781,
+    15.706
+   ],
+   "tris": 5484,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.78,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.78,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.78,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_RoundTiles_8x8",
+   "file": "Roof_RoundTiles_8x8.glb",
+   "category": "roof",
+   "source": "glTF/Roof_RoundTiles_8x8.gltf",
+   "bytes": 163800,
+   "size": [
+    9.952,
+    6.781,
+    10.332
+   ],
+   "tris": 3888,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.78,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.78,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.78,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Support2",
+   "file": "Roof_Support2.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Support2.gltf",
+   "bytes": 6152,
+   "size": [
+    0.2,
+    0.743,
+    0.765
+   ],
+   "tris": 84,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.6773,
+    "baseCentreBefore": [
+     0,
+     0.0082
+    ],
+    "offset": [
+     0,
+     0.6773,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.6773,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Tower_RoundTiles",
+   "file": "Roof_Tower_RoundTiles.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Tower_RoundTiles.gltf",
+   "bytes": 172536,
+   "size": [
+    5.651,
+    7.361,
+    5.427
+   ],
+   "tris": 4024,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.572,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     0.572,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.572,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RoundTiles_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_MetalOrnaments_Roughness.png",
+     "size": [
+      512,
+      512
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1",
+   "file": "Roof_Wooden_2x1.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1.gltf",
+   "bytes": 17876,
+   "size": [
+    2.258,
+    1.248,
+    1.56
+   ],
+   "tris": 224,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1612,
+    "baseCentreBefore": [
+     0,
+     0.7596
+    ],
+    "offset": [
+     0,
+     0.1612,
+     -0.7596
+    ],
+    "makerOrigin": [
+     0,
+     -0.1612,
+     0.7596
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1_Center",
+   "file": "Roof_Wooden_2x1_Center.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1_Center.gltf",
+   "bytes": 5916,
+   "size": [
+    2,
+    1.208,
+    1.499
+   ],
+   "tris": 52,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1453,
+    "baseCentreBefore": [
+     0,
+     1.1892
+    ],
+    "offset": [
+     0,
+     0.1453,
+     -1.1892
+    ],
+    "makerOrigin": [
+     0,
+     -0.1453,
+     1.1892
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1_Center_Mirror",
+   "file": "Roof_Wooden_2x1_Center_Mirror.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1_Center_Mirror.gltf",
+   "bytes": 5920,
+   "size": [
+    2,
+    1.208,
+    1.499
+   ],
+   "tris": 52,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1453,
+    "baseCentreBefore": [
+     0,
+     -1.1892
+    ],
+    "offset": [
+     0,
+     0.1453,
+     1.1892
+    ],
+    "makerOrigin": [
+     0,
+     -0.1453,
+     -1.1892
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1_Corner",
+   "file": "Roof_Wooden_2x1_Corner.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1_Corner.gltf",
+   "bytes": 7940,
+   "size": [
+    1.544,
+    1.183,
+    1.557
+   ],
+   "tris": 82,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1688,
+    "baseCentreBefore": [
+     0.6827,
+     -0.7015
+    ],
+    "offset": [
+     -0.6827,
+     0.1688,
+     0.7015
+    ],
+    "makerOrigin": [
+     0.6827,
+     -0.1688,
+     -0.7015
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1_L",
+   "file": "Roof_Wooden_2x1_L.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1_L.gltf",
+   "bytes": 13236,
+   "size": [
+    2.129,
+    1.248,
+    1.56
+   ],
+   "tris": 158,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1612,
+    "baseCentreBefore": [
+     -0.0645,
+     0.7596
+    ],
+    "offset": [
+     0,
+     0.1612,
+     -0.7596
+    ],
+    "makerOrigin": [
+     0,
+     -0.1612,
+     0.7596
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1_Middle",
+   "file": "Roof_Wooden_2x1_Middle.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1_Middle.gltf",
+   "bytes": 3316,
+   "size": [
+    2,
+    0.138,
+    2
+   ],
+   "tris": 24,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.9243,
+    "baseCentreBefore": [
+     0,
+     0
+    ],
+    "offset": [
+     0,
+     -0.9243,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     0.9243,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roof_Wooden_2x1_R",
+   "file": "Roof_Wooden_2x1_R.glb",
+   "category": "roof",
+   "source": "glTF/Roof_Wooden_2x1_R.gltf",
+   "bytes": 13236,
+   "size": [
+    2.129,
+    1.248,
+    1.56
+   ],
+   "tris": 158,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1612,
+    "baseCentreBefore": [
+     0.0645,
+     0.7596
+    ],
+    "offset": [
+     0,
+     0.1612,
+     -0.7596
+    ],
+    "makerOrigin": [
+     0,
+     -0.1612,
+     0.7596
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stair_Interior_Rails",
+   "file": "Stair_Interior_Rails.glb",
+   "category": "stair",
+   "source": "glTF/Stair_Interior_Rails.gltf",
+   "bytes": 137040,
+   "size": [
+    1.717,
+    3.931,
+    4.563
+   ],
+   "tris": 3144,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.0225,
+    "baseCentreBefore": [
+     0,
+     0.0289
+    ],
+    "offset": [
+     0,
+     -0.0225,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     0.0225,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stair_Interior_Simple",
+   "file": "Stair_Interior_Simple.glb",
+   "category": "stair",
+   "source": "glTF/Stair_Interior_Simple.gltf",
+   "bytes": 16248,
+   "size": [
+    1.676,
+    3.035,
+    4.62
+   ],
+   "tris": 208,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0104,
+    "baseCentreBefore": [
+     0.0211,
+     -0.1725
+    ],
+    "offset": [
+     0,
+     0,
+     0.1725
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1725
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stair_Interior_Solid",
+   "file": "Stair_Interior_Solid.glb",
+   "category": "stair",
+   "source": "glTF/Stair_Interior_Solid.gltf",
+   "bytes": 22916,
+   "size": [
+    1.769,
+    3.046,
+    4.71
+   ],
+   "tris": 306,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0182,
+    "baseCentreBefore": [
+     0,
+     -1.9841
+    ],
+    "offset": [
+     0,
+     0,
+     1.9841
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -1.9841
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stair_Interior_SolidExtended",
+   "file": "Stair_Interior_SolidExtended.glb",
+   "category": "stair",
+   "source": "glTF/Stair_Interior_SolidExtended.gltf",
+   "bytes": 27056,
+   "size": [
+    1.769,
+    3.046,
+    6.158
+   ],
+   "tris": 376,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.0182,
+    "baseCentreBefore": [
+     0,
+     -2.7213
+    ],
+    "offset": [
+     0,
+     0,
+     2.7213
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -2.7213
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_NoFirstStep",
+   "file": "Stairs_Exterior_NoFirstStep.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_NoFirstStep.gltf",
+   "bytes": 6240,
+   "size": [
+    2,
+    1,
+    2.077
+   ],
+   "tris": 52,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Platform",
+   "file": "Stairs_Exterior_Platform.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Platform.gltf",
+   "bytes": 4908,
+   "size": [
+    2,
+    1,
+    2.001
+   ],
+   "tris": 32,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Platform45",
+   "file": "Stairs_Exterior_Platform45.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Platform45.gltf",
+   "bytes": 5820,
+   "size": [
+    2.001,
+    1,
+    2.001
+   ],
+   "tris": 55,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Platform45Clean",
+   "file": "Stairs_Exterior_Platform45Clean.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Platform45Clean.gltf",
+   "bytes": 5124,
+   "size": [
+    2,
+    1,
+    2.001
+   ],
+   "tris": 45,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_PlatformU",
+   "file": "Stairs_Exterior_PlatformU.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_PlatformU.gltf",
+   "bytes": 6136,
+   "size": [
+    2,
+    1,
+    2.001
+   ],
+   "tris": 68,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_SidePlatform",
+   "file": "Stairs_Exterior_SidePlatform.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_SidePlatform.gltf",
+   "bytes": 4684,
+   "size": [
+    2,
+    1,
+    2.001
+   ],
+   "tris": 30,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.9,
+     0
+    ],
+    "offset": [
+     0.9,
+     0,
+     0
+    ],
+    "makerOrigin": [
+     -0.9,
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Sides",
+   "file": "Stairs_Exterior_Sides.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Sides.gltf",
+   "bytes": 2688,
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "tris": 16,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Sides45",
+   "file": "Stairs_Exterior_Sides45.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Sides45.gltf",
+   "bytes": 3120,
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "tris": 28,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_SidesU",
+   "file": "Stairs_Exterior_SidesU.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_SidesU.gltf",
+   "bytes": 4360,
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "tris": 56,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_SingleSide",
+   "file": "Stairs_Exterior_SingleSide.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_SingleSide.gltf",
+   "bytes": 2432,
+   "size": [
+    0.2,
+    1,
+    2
+   ],
+   "tris": 12,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     -0.9,
+     0
+    ],
+    "offset": [
+     0.9,
+     0,
+     0
+    ],
+    "makerOrigin": [
+     -0.9,
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_SingleSideThick",
+   "file": "Stairs_Exterior_SingleSideThick.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_SingleSideThick.gltf",
+   "bytes": 2400,
+   "size": [
+    0.4,
+    1,
+    2
+   ],
+   "tris": 12,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Straight",
+   "file": "Stairs_Exterior_Straight.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Straight.gltf",
+   "bytes": 6928,
+   "size": [
+    2,
+    1.204,
+    2.078
+   ],
+   "tris": 62,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2037,
+    "baseCentreBefore": [
+     0,
+     0.7682
+    ],
+    "offset": [
+     0,
+     0.2037,
+     -0.7682
+    ],
+    "makerOrigin": [
+     0,
+     -0.2037,
+     0.7682
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Straight_Center",
+   "file": "Stairs_Exterior_Straight_Center.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Straight_Center.gltf",
+   "bytes": 4840,
+   "size": [
+    2,
+    1.022,
+    2.078
+   ],
+   "tris": 50,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2037,
+    "baseCentreBefore": [
+     0,
+     0.7682
+    ],
+    "offset": [
+     0,
+     0.2037,
+     -0.7682
+    ],
+    "makerOrigin": [
+     0,
+     -0.2037,
+     0.7682
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Straight_L",
+   "file": "Stairs_Exterior_Straight_L.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Straight_L.gltf",
+   "bytes": 6448,
+   "size": [
+    2,
+    1.204,
+    2.078
+   ],
+   "tris": 56,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2037,
+    "baseCentreBefore": [
+     0.05,
+     0.7682
+    ],
+    "offset": [
+     0,
+     0.2037,
+     -0.7682
+    ],
+    "makerOrigin": [
+     0,
+     -0.2037,
+     0.7682
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Stairs_Exterior_Straight_R",
+   "file": "Stairs_Exterior_Straight_R.glb",
+   "category": "stairs",
+   "source": "glTF/Stairs_Exterior_Straight_R.gltf",
+   "bytes": 6444,
+   "size": [
+    2,
+    1.204,
+    2.078
+   ],
+   "tris": 56,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.2037,
+    "baseCentreBefore": [
+     -0.05,
+     0.7682
+    ],
+    "offset": [
+     0,
+     0.2037,
+     -0.7682
+    ],
+    "makerOrigin": [
+     0,
+     -0.2037,
+     0.7682
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Arch",
+   "file": "Wall_Arch.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Arch.gltf",
+   "bytes": 11084,
+   "size": [
+    2,
+    3,
+    0.064
+   ],
+   "tris": 196,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     0.032
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_BottomCover",
+   "file": "Wall_BottomCover.glb",
+   "category": "wall",
+   "source": "glTF/Wall_BottomCover.gltf",
+   "bytes": 3416,
+   "size": [
+    2,
+    0.238,
+    0.432
+   ],
+   "tris": 36,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.1168,
+    "baseCentreBefore": [
+     0,
+     0.0581
+    ],
+    "offset": [
+     0,
+     0.1168,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.1168,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Door_Flat",
+   "file": "Wall_Plaster_Door_Flat.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Door_Flat.gltf",
+   "bytes": 9336,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 92,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Door_Round",
+   "file": "Wall_Plaster_Door_Round.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Door_Round.gltf",
+   "bytes": 11052,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 137,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Door_RoundInset",
+   "file": "Wall_Plaster_Door_RoundInset.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Door_RoundInset.gltf",
+   "bytes": 11580,
+   "size": [
+    2,
+    3.123,
+    1.092
+   ],
+   "tris": 180,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.5
+    ],
+    "offset": [
+     0,
+     0,
+     0.5
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_RockTrim_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Straight",
+   "file": "Wall_Plaster_Straight.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Straight.gltf",
+   "bytes": 7496,
+   "size": [
+    2,
+    3.125,
+    0.406
+   ],
+   "tris": 86,
+   "pivot": {
+    "changed": false,
+    "lowestBefore": -0.0021,
+    "baseCentreBefore": [
+     0,
+     -0.0572
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Straight_Base",
+   "file": "Wall_Plaster_Straight_Base.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Straight_Base.gltf",
+   "bytes": 7124,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 64,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Straight_L",
+   "file": "Wall_Plaster_Straight_L.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Straight_L.gltf",
+   "bytes": 7700,
+   "size": [
+    2.002,
+    3.123,
+    0.406
+   ],
+   "tris": 72,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Straight_R",
+   "file": "Wall_Plaster_Straight_R.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Straight_R.gltf",
+   "bytes": 7684,
+   "size": [
+    2.002,
+    3.123,
+    0.406
+   ],
+   "tris": 72,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Window_Thin_Round",
+   "file": "Wall_Plaster_Window_Thin_Round.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Window_Thin_Round.gltf",
+   "bytes": 11660,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 166,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Window_Wide_Flat",
+   "file": "Wall_Plaster_Window_Wide_Flat.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+   "bytes": 8224,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 96,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Window_Wide_Flat2",
+   "file": "Wall_Plaster_Window_Wide_Flat2.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Window_Wide_Flat2.gltf",
+   "bytes": 8912,
+   "size": [
+    2,
+    3.146,
+    0.406
+   ],
+   "tris": 122,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": -0.023,
+    "baseCentreBefore": [
+     0,
+     -0.0572
+    ],
+    "offset": [
+     0,
+     0.023,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     -0.023,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_Window_Wide_Round",
+   "file": "Wall_Plaster_Window_Wide_Round.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_Window_Wide_Round.gltf",
+   "bytes": 9288,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 124,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Brick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_Plaster_WoodGrid",
+   "file": "Wall_Plaster_WoodGrid.glb",
+   "category": "wall",
+   "source": "glTF/Wall_Plaster_WoodGrid.gltf",
+   "bytes": 16856,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 248,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_UnevenBrick_Door_Flat",
+   "file": "Wall_UnevenBrick_Door_Flat.glb",
+   "category": "wall",
+   "source": "glTF/Wall_UnevenBrick_Door_Flat.gltf",
+   "bytes": 7344,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 74,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_UnevenBrick_Door_Round",
+   "file": "Wall_UnevenBrick_Door_Round.glb",
+   "category": "wall",
+   "source": "glTF/Wall_UnevenBrick_Door_Round.gltf",
+   "bytes": 9200,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 136,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_UnevenBrick_Straight",
+   "file": "Wall_UnevenBrick_Straight.glb",
+   "category": "wall",
+   "source": "glTF/Wall_UnevenBrick_Straight.gltf",
+   "bytes": 6588,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 56,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_UnevenBrick_Window_Thin_Round",
+   "file": "Wall_UnevenBrick_Window_Thin_Round.glb",
+   "category": "wall",
+   "source": "glTF/Wall_UnevenBrick_Window_Thin_Round.gltf",
+   "bytes": 10068,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 158,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_UnevenBrick_Window_Wide_Flat",
+   "file": "Wall_UnevenBrick_Window_Wide_Flat.glb",
+   "category": "wall",
+   "source": "glTF/Wall_UnevenBrick_Window_Wide_Flat.gltf",
+   "bytes": 7628,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 88,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall_UnevenBrick_Window_Wide_Round",
+   "file": "Wall_UnevenBrick_Window_Wide_Round.glb",
+   "category": "wall",
+   "source": "glTF/Wall_UnevenBrick_Window_Wide_Round.gltf",
+   "bytes": 8696,
+   "size": [
+    2,
+    3.123,
+    0.406
+   ],
+   "tris": 116,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0,
+    "baseCentreBefore": [
+     0,
+     -0.1
+    ],
+    "offset": [
+     0,
+     0,
+     0.1
+    ],
+    "makerOrigin": [
+     0,
+     0,
+     -0.1
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_Plaster_ORM.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_UnevenBrick_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Thin_Flat_Closed",
+   "file": "WindowShutters_Thin_Flat_Closed.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Thin_Flat_Closed.gltf",
+   "bytes": 8432,
+   "size": [
+    0.852,
+    1.424,
+    0.136
+   ],
+   "tris": 96,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     0.0075,
+     0.26
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.26
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.26
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Thin_Flat_Open",
+   "file": "WindowShutters_Thin_Flat_Open.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Thin_Flat_Open.gltf",
+   "bytes": 8436,
+   "size": [
+    1.354,
+    1.424,
+    0.377
+   ],
+   "tris": 96,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     -0.0168,
+     0.314
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.314
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.314
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Thin_Round_Closed",
+   "file": "WindowShutters_Thin_Round_Closed.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Thin_Round_Closed.gltf",
+   "bytes": 9428,
+   "size": [
+    0.867,
+    1.518,
+    0.136
+   ],
+   "tris": 112,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     0.0075,
+     0.2415
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.2415
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.2415
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Thin_Round_Open",
+   "file": "WindowShutters_Thin_Round_Open.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Thin_Round_Open.gltf",
+   "bytes": 9428,
+   "size": [
+    1.606,
+    1.518,
+    0.376
+   ],
+   "tris": 112,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     -0.0169,
+     0.2251
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.2251
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.2251
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Wide_Flat_Closed",
+   "file": "WindowShutters_Wide_Flat_Closed.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Wide_Flat_Closed.gltf",
+   "bytes": 10112,
+   "size": [
+    1.347,
+    1.424,
+    0.136
+   ],
+   "tris": 120,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     0.0053,
+     0.2415
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.2415
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.2415
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Wide_Flat_Open",
+   "file": "WindowShutters_Wide_Flat_Open.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Wide_Flat_Open.gltf",
+   "bytes": 10112,
+   "size": [
+    2.481,
+    1.424,
+    0.457
+   ],
+   "tris": 120,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     0.0013,
+     0.3452
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.3452
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.3452
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Wide_Round_Closed",
+   "file": "WindowShutters_Wide_Round_Closed.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Wide_Round_Closed.gltf",
+   "bytes": 11108,
+   "size": [
+    1.347,
+    1.647,
+    0.136
+   ],
+   "tris": 136,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     0.0053,
+     0.2415
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.2415
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.2415
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WindowShutters_Wide_Round_Open",
+   "file": "WindowShutters_Wide_Round_Open.glb",
+   "category": "window",
+   "source": "glTF/WindowShutters_Wide_Round_Open.gltf",
+   "bytes": 11104,
+   "size": [
+    2.303,
+    1.647,
+    0.472
+   ],
+   "tris": 136,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.0932,
+    "baseCentreBefore": [
+     -0.0489,
+     0.3078
+    ],
+    "offset": [
+     0,
+     -1.0932,
+     -0.3078
+    ],
+    "makerOrigin": [
+     0,
+     1.0932,
+     0.3078
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Window_Roof_Thin",
+   "file": "Window_Roof_Thin.glb",
+   "category": "window",
+   "source": "glTF/Window_Roof_Thin.gltf",
+   "bytes": 5516,
+   "size": [
+    0.852,
+    1.177,
+    1.179
+   ],
+   "tris": 46,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.3382,
+    "baseCentreBefore": [
+     -0.0098,
+     -0.0385
+    ],
+    "offset": [
+     0,
+     -1.3382,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     1.3382,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Window_Roof_Wide",
+   "file": "Window_Roof_Wide.glb",
+   "category": "window",
+   "source": "glTF/Window_Roof_Wide.gltf",
+   "bytes": 6916,
+   "size": [
+    1.416,
+    1.181,
+    1.179
+   ],
+   "tris": 66,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.3382,
+    "baseCentreBefore": [
+     0,
+     -0.0385
+    ],
+    "offset": [
+     0,
+     -1.3382,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     1.3382,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Window_Thin_Flat1",
+   "file": "Window_Thin_Flat1.glb",
+   "category": "window",
+   "source": "glTF/Window_Thin_Flat1.gltf",
+   "bytes": 9940,
+   "size": [
+    0.788,
+    1.558,
+    0.436
+   ],
+   "tris": 112,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.9747,
+    "baseCentreBefore": [
+     -0.0123,
+     -0.0487
+    ],
+    "offset": [
+     0,
+     -0.9747,
+     0
+    ],
+    "makerOrigin": [
+     0,
+     0.9747,
+     0
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Window_Thin_Round1",
+   "file": "Window_Thin_Round1.glb",
+   "category": "window",
+   "source": "glTF/Window_Thin_Round1.gltf",
+   "bytes": 22484,
+   "size": [
+    0.888,
+    1.605,
+    0.344
+   ],
+   "tris": 418,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.016,
+    "baseCentreBefore": [
+     0.0041,
+     -0.0799
+    ],
+    "offset": [
+     0,
+     -1.016,
+     0.0799
+    ],
+    "makerOrigin": [
+     0,
+     1.016,
+     -0.0799
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Window_Wide_Flat1",
+   "file": "Window_Wide_Flat1.glb",
+   "category": "window",
+   "source": "glTF/Window_Wide_Flat1.gltf",
+   "bytes": 13196,
+   "size": [
+    1.608,
+    1.58,
+    0.683
+   ],
+   "tris": 160,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 0.9442,
+    "baseCentreBefore": [
+     0,
+     0.0751
+    ],
+    "offset": [
+     0,
+     -0.9442,
+     -0.0751
+    ],
+    "makerOrigin": [
+     0,
+     0.9442,
+     0.0751
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Window_Wide_Round1",
+   "file": "Window_Wide_Round1.glb",
+   "category": "window",
+   "source": "glTF/Window_Wide_Round1.gltf",
+   "bytes": 19528,
+   "size": [
+    1.365,
+    1.726,
+    0.53
+   ],
+   "tris": 354,
+   "pivot": {
+    "changed": true,
+    "lowestBefore": 1.016,
+    "baseCentreBefore": [
+     0.0041,
+     -0.0799
+    ],
+    "offset": [
+     0,
+     -1.016,
+     0.0799
+    ],
+    "makerOrigin": [
+     0,
+     1.016,
+     -0.0799
+    ]
+   },
+   "textures": [
+    {
+     "file": "textures/T_WoodTrim_Normal.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_BaseColor.png",
+     "size": [
+      1024,
+      1024
+     ]
+    },
+    {
+     "file": "textures/T_WoodTrim_Roughness.png",
+     "size": [
+      1024,
+      1024
+     ]
+    }
+   ]
+  }
+ ]
+}
