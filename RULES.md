@@ -15,7 +15,7 @@ Read `docs/HANDOFF.md` at the start of every session and update it at the end.
 - Packs live in `packs/<author>/<pack-name>/` (for example `packs/kenney/nature-kit/`). **Keep the maker's own folder arrangement inside.** Never rename, move or edit files inside a pack.
 - Keep each pack's license file next to it, and add a row to `CREDITS.md` (author, pack, license, link, date added).
 - Keep only the glTF versions (`.glb`, or `.gltf` with its `.bin` and textures). Leave out the FBX, OBJ and Blender copies to keep the repo small, unless I ask for them.
-- **Never commit zip files to `main`.** I upload zips to a branch named `inbox`; the unzipped pack goes onto a new branch from `main`.
+- **Zip files don't stay in the repo.** I upload them to a branch named `inbox`, or, if branches are fiddly, anywhere on `main`. Claude unzips each pack onto a new branch from `main` and removes the zip in a commit of its own (git history keeps it).
 - Keep the repo under about 1 GB, and any single file under 50 MB (GitHub refuses 100 MB).
 
 ## The catalog

@@ -6,7 +6,9 @@ Every pack in `packs/`, and where it came from. All packs are CC0 (public domain
 
 | Author | Pack | License | Link | Added |
 | --- | --- | --- | --- | --- |
-| (add a row for each pack as it is added) | | | | |
+| Kay Lousberg (KayKit) | Adventurers Character Pack 2.0 (6 rigged characters, gear, shared animations) | CC0 | https://www.kaylousberg.com | 2026-12-14 |
+| Kay Lousberg (KayKit) | Furniture Bits 1.0 (53 models) | CC0 | https://www.kaylousberg.com | 2026-12-14 |
+| Kay Lousberg (KayKit) | Resource Bits 1.0 (76 models) | CC0 | https://www.kaylousberg.com | 2026-12-14 |
 
 ## Code libraries
 

@@ -25,5 +25,5 @@ node_modules/
 test-results/
 playwright-report/
 
-# Zips belong on the `inbox` branch, never on main (see RULES.md).
+# Zips are only ever a delivery format: they get unzipped and removed (see RULES.md).
 *.zip
