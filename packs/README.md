@@ -18,7 +18,19 @@ packs/
 ## What stays in a pack
 The glTF/GLB models (with the `.bin` and texture files they use), the license, and the pack's `contents.png` if it has one. The FBX, OBJ, Blender and Unity copies, sample pictures and web shortcuts are left out, because they are the same models again and would only make the repo large. Nothing that stays is changed: every file is byte-for-byte what the maker made.
 
-## Adding a pack
+## Easiest: a Google Drive link
+
+No size limit and no slimming on the iPad.
+
+1. Put the original, untouched zip in Google Drive.
+2. Press and hold it, tap Share, set access to **Anyone with the link** (Viewer), and copy the link. Share each zip on its own, not a whole folder.
+3. Paste the link to Claude and say what the pack is called.
+4. Claude downloads it, runs `scripts/ingest_pack.py` (keeps only the models and the files they need, checks every file is byte-for-byte the maker's, and rescues a zip that was cut off), checks that every model loads, and puts it on a branch.
+5. When Claude says it's in, turn the link sharing off.
+
+If the zip looks smaller in Drive than on your iPad (Get Info shows the size), the upload was probably interrupted. Claude can usually still rescue it, but re-uploading is safer.
+
+## Other ways to send a pack
 
 1. Upload the pack's **zip** to GitHub. The tidy way is a branch called `inbox` (open the branch menu at the top left, type `inbox`, choose "Create branch"), then Add file, then Upload files. If branches are fiddly, upload it anywhere on `main`: Claude will sort it out.
 2. Tell Claude the pack's name and where it came from.
