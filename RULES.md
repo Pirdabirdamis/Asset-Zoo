@@ -32,11 +32,13 @@ README.md, CREDITS.md
 docs/                   HANDOFF.md
 packs/<maker>/<pack>/   the packs, as their makers arranged them
 catalog/                GENERATED: index.json, packs/<pack>.json, thumbs/<pack>/*.webp
-scripts/                dev-only tools: ingest_pack.py (adds a pack), build_catalog.mjs + catalog_page.js (makes the catalog)
+scripts/                dev-only tools: ingest_pack.py (adds a pack), build_catalog.mjs + catalog_page.js (makes the catalog),
+                        make_preview.py (packs the zoo without the models, for a private preview)
 index.html, style.css   the zoo page
 src/main.js             starts the zoo, nothing else
 src/catalog.js          reads the catalog; sizes, flags and search in plain words
 src/picks.js            the pick list and its screen
+src/thumb.js            a model's picture: its own thumbnail file, or a cut-out of a sprite sheet (preview package)
 src/viewer.js           the 3D view (three.js); only downloaded when 3D is asked for
 src/ui/                 browser.js (packs, filters, grid), detail.js (a model's sheet)
 ```

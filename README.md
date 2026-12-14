@@ -29,4 +29,14 @@ node scripts/build_catalog.mjs      # needs Node 18+ and Playwright with Chromiu
 
 It loads every new model in a headless browser, measures it, draws its thumbnail and writes `catalog/`. Options are listed at the top of the script.
 
+## A private preview with no hosting
+
+To open the zoo on a phone or iPad without hosting 480 MB of packs, make a copy that holds only the app, the catalog and the thumbnails (packed into about 25 sprite sheets: 48 files, 4 MB; the models are left out):
+
+```
+python3 scripts/make_preview.py ../zoo-preview --force      # needs Pillow
+```
+
+That folder can be published as a private page. (A published page may hold at most 512 files, which is why the thumbnails are packed into sheets.) Browsing, facts and picks work there; **View in 3D** says the file is not available. Run it again after rebuilding the catalog.
+
 **This repo must stay private** while any pack in it is not CC0 (see RULES.md and CREDITS.md).
