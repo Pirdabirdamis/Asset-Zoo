@@ -1,8 +1,8 @@
 # Credits
 
-Every pack in `packs/`, and where it came from. Most packs are CC0 (public domain), which needs no credit. Not all: check the License column. Listing them keeps track of what came from where and lets Dreamers' own CREDITS.md point back here.
+Every pack in `packs/`, and where it came from. Every pack here is CC0 (public domain), which needs no credit. The seven Grab3D ones are CC0 by the `LICENSE.txt` that came with each download; grab3d.com's own terms were not checked. Keep the License column honest. Listing them keeps track of what came from where and lets Dreamers' own CREDITS.md point back here.
 
-**Packs that are not CC0 may be used in the game but must not be redistributed as assets, so this repo must stay private and the zoo must not be hosted publicly while one is in it** (see RULES.md).
+**A pack that is not CC0 may be used in the game but must not be redistributed as assets, so this repo must stay private and the zoo must not be hosted publicly while one is in it, and a pack that was ever committed stays in git history until the history is cleaned** (see RULES.md). There is none now: the one that was (Quaternius Bestiary, Quaternius Asset License) was removed on 2026-12-14, files and history.
 
 ## Packs
 
@@ -15,7 +15,6 @@ Every pack in `packs/`, and where it came from. Most packs are CC0 (public domai
 | Quaternius | Fantasy Props MegaKit [Standard] (94 models; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
 | Quaternius | Medieval Village MegaKit [Standard] (176 modular building pieces; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
 | Quaternius | Stylized Nature MegaKit [Standard] (68 trees, rocks, plants and flowers; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
-| Quaternius | Bestiary - Dungeon Monsters Kit [Standard] (2 rigged monsters, Imp and Puglin, with colour variants; the free part of a larger pack) | **Quaternius Asset License v1.0, NOT CC0**: free to use in games, no credit required, but the asset files may not be redistributed as assets | https://quaternius.com/license.html | 2026-12-14 |
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12": 34 haunted-house and abandoned-room props (dollhouse, gurney, tomb, wardrobe, cymbal monkey and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 15": 36 fantasy dungeon props (mimic chest, altar, throne, magic portal, portcullis, sword in the stone, potion rack and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 16": 33 plants (aloe, bamboo, cactus, orchid, rose, venus flytrap, lily pad, wheat and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |

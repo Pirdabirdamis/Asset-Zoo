@@ -39,7 +39,7 @@ If the zip looks smaller in Drive than on your iPad (Get Info shows the size), t
 2. Tell Claude the pack's name and where it came from.
 3. Claude unzips it on a new branch with only the glTF files and the license, adds a row to `CREDITS.md`, checks that every model loads, and removes the zip in a commit of its own. You try the branch and merge it.
 
-Every pack's license is read when it arrives. Most are CC0. A pack under another license (the Quaternius Bestiary kit uses the Quaternius Asset License) may still be used in the game, but it is flagged in `CREDITS.md`, and while one is in the repo the repo stays private and the zoo is never hosted publicly (see `RULES.md`).
+Every pack's license is read when it arrives. Most are CC0. Every pack now in the repo is CC0. A pack under another license (for example the Quaternius Asset License) may still be used in the game, but it is flagged in `CREDITS.md`, and while one is in the repo or its history the repo stays private and the zoo is never hosted publicly (see `RULES.md`).
 
 ## Slimming a big zip on the iPad
 

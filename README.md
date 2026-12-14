@@ -1,6 +1,6 @@
 # Asset Zoo
 
-A private store of 3D model packs (Kenney, Quaternius, KayKit and others; mostly CC0) in the makers' own arrangement, plus a phone-friendly three.js app, the **Asset Zoo**, to browse them at real size and pick models for [Dreamers](https://github.com/Pirdabirdamis/Dreamers).
+A store of 3D model packs (Kenney, Quaternius, KayKit, Grab3D and others; all CC0 so far) in the makers' own arrangement, plus a phone-friendly three.js app, the **Asset Zoo**, to browse them at real size and pick models for [Dreamers](https://github.com/Pirdabirdamis/Dreamers).
 
 - **Rules for anyone (or any AI) working here:** [RULES.md](RULES.md)
 - **Where the build stands:** [docs/HANDOFF.md](docs/HANDOFF.md)
@@ -42,7 +42,7 @@ It loads every new model in a headless browser, measures it, draws its thumbnail
 
 ## A private preview with no hosting
 
-To open the zoo on a phone or iPad without hosting 480 MB of packs, make a copy that holds only the app, the catalog and the thumbnails (packed into about 25 sprite sheets: 48 files, 4 MB; the models are left out):
+To open the zoo on a phone or iPad without hosting 460 MB of packs, make a copy that holds only the app, the catalog and the thumbnails (packed into about 25 sprite sheets: 48 files, 4 MB; the models are left out):
 
 ```
 python3 scripts/make_preview.py ../zoo-preview --force      # needs Pillow
@@ -50,4 +50,13 @@ python3 scripts/make_preview.py ../zoo-preview --force      # needs Pillow
 
 That folder can be published as a private page. (A published page may hold at most 512 files, which is why the thumbnails are packed into sheets.) Browsing, facts and picks work there; **View in 3D** says the file is not available. Run it again after rebuilding the catalog.
 
-**This repo must stay private** while any pack in it is not CC0 (see RULES.md and CREDITS.md).
+**This repo must stay private** while any pack in it, or in its history, is not CC0 (see RULES.md and CREDITS.md). All 14 packs now here are CC0.
+
+## Putting it on GitHub Pages (free, opens on any phone)
+
+Pages serves the repo's files as a website, models included, so the walkable worlds work there.
+
+1. Make the repo public: on GitHub, Settings, General, Danger Zone, **Change visibility**. Everything in it becomes public: the packs (all CC0), the docs and the whole history.
+2. Settings, **Pages**: Source "Deploy from a branch", pick the branch (`main` once merged) and folder `/ (root)`. The empty `.nojekyll` file in the repo makes Pages serve the folders exactly as they are.
+3. After a few minutes the zoo is at `https://<owner>.github.io/<repo>/`. The site is about 460 MB, under Pages' 1 GB limit.
+

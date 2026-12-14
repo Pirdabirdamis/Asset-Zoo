@@ -5,7 +5,7 @@ Read this before writing or changing anything. Follow it exactly unless I say ot
 **This file is the one set of rules for every AI tool** (Claude, Gemini or any other). `CLAUDE.md`, `GEMINI.md` and `AGENTS.md` each say only "Read RULES.md first and follow it." Never copy these rules into those files; change them here.
 
 ## What this is
-A private store of 3D model packs (Kenney, Quaternius, KayKit and others; mostly CC0), kept in the way their makers arranged them, plus the **Asset Zoo**: a phone-friendly three.js app to browse the packs, see models at real size, and pick the ones to use in Dreamers (and any later project).
+A store of 3D model packs (Kenney, Quaternius, KayKit and others; all CC0 so far), kept in the way their makers arranged them, plus the **Asset Zoo**: a phone-friendly three.js app to browse the packs, see models at real size, and pick the ones to use in Dreamers (and any later project).
 
 Dreamers (the game) lives in its own repo and has its own rules. Nothing here changes how it works. What leaves this repo is a **pick list**, and the models on it are copied into Dreamers.
 
@@ -14,7 +14,7 @@ Read `docs/HANDOFF.md` at the start of every session and update it at the end.
 ## Packs
 - Packs live in `packs/<author>/<pack-name>/` (for example `packs/kenney/nature-kit/`). **Keep the maker's own folder arrangement inside.** Never rename, move or edit files inside a pack.
 - Keep each pack's license file next to it, and add a row to `CREDITS.md` (author, pack, license, link, date added).
-- **Read every pack's license when it arrives; never assume CC0.** `scripts/ingest_pack.py` says CC0 or NOT CC0 for each pack. CC0 packs can be shared freely. A pack under another license (for example the Quaternius Asset License, used by the Bestiary kit) may be used in the game, but its files must **not be redistributed as assets**. So while any such pack is in this repo, **the repo stays private and the zoo is never put on public hosting** (public GitHub Pages included). Making the repo or the zoo public means taking those packs out first, with the owner's OK.
+- **Read every pack's license when it arrives; never assume CC0.** `scripts/ingest_pack.py` says CC0 or NOT CC0 for each pack. CC0 packs can be shared freely. A pack under another license (for example the Quaternius Asset License) may be used in the game, but its files must **not be redistributed as assets**. So while any such pack is in this repo, **the repo stays private and the zoo is never put on public hosting** (public GitHub Pages included). Making the repo or the zoo public means taking those packs out first, with the owner's OK. **Deleting the files is not enough: they stay in git history, and a public repo shows its history.** Clean the history too (this was done for the Bestiary pack on 2026-12-14: rebuild only the commits that touch it, so the rest keep their hashes, and force-push the branches before anything is merged).
 - Keep only the glTF versions (`.glb`, or `.gltf` with its `.bin` and textures). Leave out the FBX, OBJ and Blender copies to keep the repo small, unless I ask for them.
 - **Zip files don't stay in the repo.** I upload them to a branch named `inbox`, or, if branches are fiddly, anywhere on `main`. Claude unzips each pack onto a new branch from `main` and removes the zip in a commit of its own (git history keeps it).
 - Keep the repo under about 1 GB, and any single file under 50 MB (GitHub refuses 100 MB).
