@@ -1,6 +1,8 @@
 # Credits
 
-Every pack in `packs/`, and where it came from. All packs are CC0 (public domain), which needs no credit, but listing them keeps track of what came from where and lets Dreamers' own CREDITS.md point back here.
+Every pack in `packs/`, and where it came from. Most packs are CC0 (public domain), which needs no credit. Not all: check the License column. Listing them keeps track of what came from where and lets Dreamers' own CREDITS.md point back here.
+
+**Packs that are not CC0 may be used in the game but must not be redistributed as assets, so this repo must stay private and the zoo must not be hosted publicly while one is in it** (see RULES.md).
 
 ## Packs
 
@@ -13,6 +15,7 @@ Every pack in `packs/`, and where it came from. All packs are CC0 (public domain
 | Quaternius | Fantasy Props MegaKit [Standard] (94 models; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
 | Quaternius | Medieval Village MegaKit [Standard] (176 modular building pieces; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
 | Quaternius | Stylized Nature MegaKit [Standard] (68 trees, rocks, plants and flowers; the free part of a larger pack) | CC0 | https://quaternius.com | 2026-12-14 |
+| Quaternius | Bestiary - Dungeon Monsters Kit [Standard] (2 rigged monsters, Imp and Puglin, with colour variants; the free part of a larger pack) | **Quaternius Asset License v1.0, NOT CC0**: free to use in games, no credit required, but the asset files may not be redistributed as assets | https://quaternius.com/license.html | 2026-12-14 |
 
 ## Code libraries
 

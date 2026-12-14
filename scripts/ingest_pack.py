@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Add a model pack to packs/ from its zip, keeping only what the game needs.
 
-    python3 scripts/ingest_pack.py <pack.zip> <maker-folder> [--dry-run]
+    python3 scripts/ingest_pack.py <pack.zip> <maker-folder> [--dry-run] [--also PATTERN ...]
 
     example: python3 scripts/ingest_pack.py KayKit_Dungeon_Pack_1.1_FREE.zip kaylousberg
 
@@ -13,6 +13,9 @@ What it does (see RULES.md, "Packs"):
      files it points at. That is the whole keep-list: it works for any maker's
      folder arrangement, with no guessing at folder names.
   3. Also keeps the license file(s) and the pack's overview picture at the top.
+     Anything else that is part of the kit but not pointed at by a model, such as
+     alternate colour textures, is kept with --also (a pattern relative to the
+     pack folder, for example --also 'Textures/*_BaseColor_[23].png').
   4. Copies the keepers into packs/<maker-folder>/<pack-folder>/ with the same
      relative paths, so the maker's arrangement is untouched.
   5. Checks every copied file is byte-for-byte what the maker made.
@@ -21,6 +24,7 @@ What it does (see RULES.md, "Packs"):
 Standard library only. It never changes anything outside packs/.
 """
 import argparse
+import fnmatch
 import hashlib
 import json
 import re
@@ -122,6 +126,8 @@ def main():
     ap.add_argument('zip')
     ap.add_argument('maker', help='folder under packs/, such as kaylousberg, kenney or quaternius')
     ap.add_argument('--dry-run', action='store_true', help='report only; copy nothing')
+    ap.add_argument('--also', action='append', default=[], metavar='PATTERN',
+                    help='also keep files matching this pattern (relative to the pack folder); repeatable')
     ap.add_argument('--packs-dir', default='packs')
     args = ap.parse_args()
 
@@ -166,6 +172,12 @@ def main():
             if p.parent == root and COVER_NAME.match(p.name) and p.stat().st_size <= COVER_MAX_BYTES:
                 keep.add(p)
 
+        for pattern in args.also:
+            matched = [p for p in everything if fnmatch.fnmatch(p.relative_to(root).as_posix(), pattern)]
+            if not matched:
+                problems.append(f'--also "{pattern}" matched no files')
+            keep.update(matched)
+
         # Report
         kept_bytes = sum(p.stat().st_size for p in keep)
         all_bytes = sum(p.stat().st_size for p in everything)
@@ -193,6 +205,20 @@ def main():
                   f'{next(iter(dupes))}: {next(iter(dupes.values()))}). Both are kept; ask before dropping one.')
         for problem in problems:
             print('  PROBLEM:', problem)
+
+        # License check: say plainly whether the pack is CC0, and show the wording if not.
+        licenses = [p for p in keep if p.parent == root and LICENSE_NAME.search(p.stem) and p.suffix.lower() in ('.txt', '.md')]
+        if not licenses:
+            print('  LICENSE: no license file found. Find out the license before using this pack.')
+        for lic in licenses:
+            text = lic.read_text(encoding='utf-8', errors='replace')
+            if re.search(r'CC0|Creative Commons Zero|public domain', text, re.I):
+                print(f'  license: CC0 ({lic.name})')
+            else:
+                lines = [ln.strip() for ln in text.splitlines()]
+                at = next((i for i, ln in enumerate(lines) if re.match(r'licen[cs]e', ln, re.I)), 0)
+                shown = ' | '.join(ln for ln in lines[at:at + 4] if ln)
+                print(f'  LICENSE: NOT CC0 ({lic.name}). Read it before going on: {shown[:230]}')
 
         if args.dry_run:
             print('Dry run: nothing copied.')

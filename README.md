@@ -1,6 +1,6 @@
 # Asset Zoo
 
-A private store of CC0 3D model packs (Kenney, Quaternius, KayKit) in the makers' own arrangement, plus a phone-friendly three.js app, the **Asset Zoo**, to browse them at real size and pick models for [Dreamers](https://github.com/Pirdabirdamis/Dreamers).
+A private store of 3D model packs (Kenney, Quaternius, KayKit; mostly CC0) in the makers' own arrangement, plus a phone-friendly three.js app, the **Asset Zoo**, to browse them at real size and pick models for [Dreamers](https://github.com/Pirdabirdamis/Dreamers).
 
 - **Rules for anyone (or any AI) working here:** [RULES.md](RULES.md)
 - **Where the build stands:** [docs/HANDOFF.md](docs/HANDOFF.md)
