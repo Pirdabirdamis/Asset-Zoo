@@ -19,6 +19,17 @@ python3 -m http.server       # in this folder, then open http://localhost:8000
 - Tap the star (or "Add to picks") to pick models. **Picks** at the top copies the list as text for Dreamers.
 - Without the `packs/` folder (for example a copy of just the catalog) browsing, facts and picks still work; only the 3D view says the file is not available.
 
+## Walking inside a pack
+
+Choose one pack and tap **Walk in** (or **Walk to it** on a model's sheet) to stand inside that pack as a small town: one district per category, every model at its true size, a 1.7 m figure at the start so size means something. Only the models near you are loaded; the rest show as a faint box of true size. Leaving gives all the memory back.
+
+- **Touch:** put your left thumb anywhere on the left half and drag (a joystick appears) to walk; drag on the right half to look; tap a model to select it. **Run** toggles running; **Districts** jumps to a district.
+- **Keyboard and mouse (for testing):** W A S D or arrows, Shift to run, drag to look, Esc to leave.
+- The model in the middle of the screen (or the one you tapped) gets a card with **Pick** and **Details**. Picks go into the same list as in the browser.
+- There is no collision: you can walk through things.
+- A link such as `?world=<pack id>&focus=<model file>` opens a pack's world straight away. Add `?debug` to expose `window.__zooWorld` for tests.
+- It needs the model files, so on a copy without `packs/` (such as the private preview) you can walk the layout, but models stay as boxes and a note says so.
+
 ## Keeping the catalog up to date
 
 After adding a pack with `scripts/ingest_pack.py`, run:

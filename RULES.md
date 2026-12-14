@@ -39,8 +39,14 @@ src/main.js             starts the zoo, nothing else
 src/catalog.js          reads the catalog; sizes, flags and search in plain words
 src/picks.js            the pick list and its screen
 src/thumb.js            a model's picture: its own thumbnail file, or a cut-out of a sprite sheet (preview package)
-src/viewer.js           the 3D view (three.js); only downloaded when 3D is asked for
-src/ui/                 browser.js (packs, filters, grid), detail.js (a model's sheet)
+src/renderer.js         the ONE renderer and canvas, shared by the viewer and the world (made on first use)
+src/viewer.js           the 3D view of one model (three.js); only downloaded when 3D is asked for
+src/world/              the walkable pack world, only downloaded when someone walks in:
+                        layout.js (where everything stands, from the catalog alone; no imports, testable in Node),
+                        textures.js (shares and shrinks pictures), streamer.js (models in and out as you walk),
+                        controls.js (thumbs / keyboard), hud.js (buttons and the model card), World.js (puts it together)
+src/ui/                 browser.js (packs, filters, grid), detail.js (a model's sheet), walk.js (the way into a world),
+                        dom.js (the small element-building helper)
 ```
 
 ## Technical givens
@@ -49,6 +55,7 @@ src/ui/                 browser.js (packs, filters, grid), detail.js (a model's 
 - One renderer and one canvas for the whole app. Pixel ratio: `Math.min(window.devicePixelRatio, 2)`.
 - **Touch first.** Everything works with touch alone; keyboard and mouse are for testing.
 - **Phone memory comes first.** Load models in small groups, show them, and free them (geometries, materials, textures) before the next group. After leaving a pack, `renderer.info.memory` should drop back down.
+- **Pack worlds follow the same memory rule, with numbers.** A world is laid out from the catalog alone and loads models only near the visitor, within a budget (models, triangles, picture bytes) that is smaller on touch screens. A picture file used by many models is loaded once and shared; pictures are shrunk before they reach the graphics card (shared files to 1024 px, pictures packed inside a model to 512 px); leaving frees everything, and `renderer.info.memory` must return to its idle level (geometries 2, textures 3, plus at most one cached see-through picture of three.js's own). The world reuses one scene and one camera for every visit, because three.js never frees the per-scene "glass" picture it makes for see-through models.
 - Unsure about a three.js API? Check https://threejs.org/docs/llms.txt, and `docs/TOOLBOX.md` in the Dreamers repo lists the ready-made parts three.js already ships. Use those before writing your own.
 
 ## Working in the repo
