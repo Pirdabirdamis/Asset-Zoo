@@ -17,6 +17,7 @@ Read `docs/HANDOFF.md` at the start of every session and update it at the end.
 - **Read every pack's license when it arrives; never assume CC0.** `scripts/ingest_pack.py` says CC0 or NOT CC0 for each pack. CC0 packs can be shared freely. A pack under another license (for example the Quaternius Asset License) may be used in the game, but its files must **not be redistributed as assets**. So while any such pack is in this repo, **the repo stays private and the zoo is never put on public hosting** (public GitHub Pages included). Making the repo or the zoo public means taking those packs out first, with the owner's OK. **Deleting the files is not enough: they stay in git history, and a public repo shows its history.** Clean the history too (this was done for the Bestiary pack on 2026-12-14: rebuild only the commits that touch it, so the rest keep their hashes, and force-push the branches before anything is merged).
 - Keep only the glTF versions (`.glb`, or `.gltf` with its `.bin` and textures). Leave out the FBX, OBJ and Blender copies to keep the repo small, unless I ask for them.
 - **Zip files don't stay in the repo.** I upload them to a branch named `inbox`, or, if branches are fiddly, anywhere on `main`. Claude unzips each pack onto a new branch from `main` and removes the zip in a commit of its own (git history keeps it).
+- **Game copies are separate from the packs.** `game/` holds lighter versions (pictures shrunk, origin on the floor) made by `scripts/make_game_copy.mjs`; see `game/README.md`. They are generated, never edited by hand, and `packs/` stays byte-identical to the makers' files.
 - Keep the repo under about 1 GB, and any single file under 50 MB (GitHub refuses 100 MB).
 
 ## The catalog
@@ -34,8 +35,10 @@ docs/                   HANDOFF.md
                         skills-lock.json). Third-party text: never edit by hand, update with `npx skills update`
 packs/<maker>/<pack>/   the packs, as their makers arranged them
 catalog/                GENERATED: index.json, packs/<pack>.json, thumbs/<pack>/*.webp
+game/<pack id>/         GENERATED game copies of a pack: one .glb per model, textures/ (shared, at most 1024 px), manifest.json
 scripts/                dev-only tools: ingest_pack.py (adds a pack), build_catalog.mjs + catalog_page.js (makes the catalog),
-                        make_preview.py (packs the zoo without the models, for a private preview)
+                        make_game_copy.mjs (makes game/; needs `npm install` in scripts/), make_preview.py (packs the zoo
+                        without the models, for a private preview)
 index.html, style.css   the zoo page
 src/main.js             starts the zoo, nothing else
 src/catalog.js          reads the catalog; sizes, flags and search in plain words

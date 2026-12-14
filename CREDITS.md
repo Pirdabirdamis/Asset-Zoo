@@ -23,6 +23,10 @@ Every pack in `packs/`, and where it came from. Every pack here is CC0 (public d
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12 19": 30 underwater models (coral, kelp, sunken ship bow and mast, diving bell, mini submarine, habitat dome, treasure trove and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 | Grab3D (grab3d.com) | "grab3d-basket-2026-12-12": 34 RPG items (anvil, bow, campfire, cauldron, crown, dragon egg, knight helmet, spell book, treasure chest, wizard hat and more) | CC0 1.0, as stated in the `LICENSE.txt` that came with the download (not checked on the website) | https://grab3d.com | 2026-12-14 |
 
+## Game copies
+
+The files in `game/` are made from the three Quaternius packs above (Fantasy Props, Medieval Village, Stylized Nature) by shrinking their pictures and moving their origins (see `game/README.md`). The source packs are CC0, so the copies are too.
+
 ## Code libraries
 
 | Library | License | Link |

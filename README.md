@@ -30,6 +30,10 @@ Choose one pack and tap **Walk in** (or **Walk to it** on a model's sheet) to st
 - A link such as `?world=<pack id>&focus=<model file>` opens a pack's world straight away. Add `?debug` to expose `window.__zooWorld` for tests.
 - It needs the model files, so on a copy without `packs/` (such as the private preview) you can walk the layout, but models stay as boxes and a note says so.
 
+## Game copies
+
+`game/` holds lighter, game-ready copies of the three Quaternius packs: every picture at most 1024 px (shared files) and every model's origin on the floor, one `.glb` per model, with a `manifest.json` that records what changed. The originals in `packs/` stay exactly as the makers made them. Make or refresh them with `node scripts/make_game_copy.mjs <pack id> --force` (after `npm install` inside `scripts/`). Details: [game/README.md](game/README.md).
+
 ## Keeping the catalog up to date
 
 After adding a pack with `scripts/ingest_pack.py`, run:
