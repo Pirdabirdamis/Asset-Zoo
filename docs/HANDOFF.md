@@ -65,6 +65,7 @@ Read this at the start of every session. Update it at the end of every session: 
 
 | Date | Tool | Branch | What changed |
 | --- | --- | --- | --- |
+| 2026-12-14 | Claude | claude/threejs-skills | Added the 13 MIT-licensed `cloudai-x/threejs-skills` notes to `.claude/skills/` (plus `skills-lock.json`) so AI tools load them at session start; credited them in CREDITS.md and pointed RULES.md at them. They had already caught three real issues in the world code. Branch is stacked on `claude/pack-worlds` |
 | 2026-12-14 | Claude | claude/pack-worlds | Checked the world code against the `cloudai-x/threejs-skills` notes (installed in a scratch folder only, not in any repo): replaced the deprecated `THREE.Clock` with `THREE.Timer`, dispose per-object renderer state when a model is freed, build a model's shaders before it appears (only where the browser supports it); 78 world checks pass |
 | 2026-12-14 | Claude | claude/pack-worlds | Built the walkable pack worlds (`src/world/`: layout from the catalog, shared and shrunk pictures, streaming within a budget, touch controls, HUD, Pick and Details inside the world), one shared renderer for the viewer and the world, Walk in / Walk to it buttons and a `?world=` link; tested in headless Chromium (73 world checks, 56 earlier checks, layout test on all 15 packs); fixed a per-visit graphics-memory leak found by the tests |
 | 2026-12-14 | Claude | claude/setup | Created the repo; added rules, readme, credits, gitignore, pointer files and this handoff (no packs or code) |

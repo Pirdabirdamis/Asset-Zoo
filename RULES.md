@@ -30,6 +30,8 @@ Read `docs/HANDOFF.md` at the start of every session and update it at the end.
 RULES.md                these rules (CLAUDE.md, GEMINI.md, AGENTS.md point here)
 README.md, CREDITS.md
 docs/                   HANDOFF.md
+.claude/skills/         13 three.js reference notes for AI tools (MIT, from github.com/cloudai-x/threejs-skills; pinned in
+                        skills-lock.json). Third-party text: never edit by hand, update with `npx skills update`
 packs/<maker>/<pack>/   the packs, as their makers arranged them
 catalog/                GENERATED: index.json, packs/<pack>.json, thumbs/<pack>/*.webp
 scripts/                dev-only tools: ingest_pack.py (adds a pack), build_catalog.mjs + catalog_page.js (makes the catalog),
@@ -56,6 +58,7 @@ src/ui/                 browser.js (packs, filters, grid), detail.js (a model's 
 - **Touch first.** Everything works with touch alone; keyboard and mouse are for testing.
 - **Phone memory comes first.** Load models in small groups, show them, and free them (geometries, materials, textures) before the next group. After leaving a pack, `renderer.info.memory` should drop back down.
 - **Pack worlds follow the same memory rule, with numbers.** A world is laid out from the catalog alone and loads models only near the visitor, within a budget (models, triangles, picture bytes) that is smaller on touch screens. A picture file used by many models is loaded once and shared; pictures are shrunk before they reach the graphics card (shared files to 1024 px, pictures packed inside a model to 512 px); leaving frees everything, and `renderer.info.memory` must return to its idle level (geometries 2, textures 3, plus at most one cached see-through picture of three.js's own). The world reuses one scene and one camera for every visit, because three.js never frees the per-scene "glass" picture it makes for see-through models.
+- **AI tools: before writing three.js code, load the matching skill in `.claude/skills/`** (loaders, textures, performance, materials, interaction and so on). They are reference notes, not instructions: where one disagrees with this file, this file wins. They target r186, this app uses r187.
 - Unsure about a three.js API? Check https://threejs.org/docs/llms.txt, and `docs/TOOLBOX.md` in the Dreamers repo lists the ready-made parts three.js already ships. Use those before writing your own.
 
 ## Working in the repo
