@@ -36,13 +36,22 @@ export function createStreamer({ scene, world, textures, urlFor, budget, onState
   const set = (slot, state) => { slot.state = state; onState(slot.item, state); };
   const loadedSlots = () => slots.filter((s) => s.state === 'loaded');
 
+  // urlFor may give one address or a list (a game copy first, then the original); the first that loads wins.
+  async function loadFirst(urls) {
+    let failure;
+    for (const url of [].concat(urls)) {
+      try { return await textures.loadModel(url); } catch (error) { failure = error; }
+    }
+    throw failure;
+  }
+
   // ----- one model in -----
   async function load(slot) {
     set(slot, 'loading');
     const ticket = ++slot.ticket;
     inflight += slot.weight;
     try {
-      const model = await textures.loadModel(urlFor(slot.item.model));
+      const model = await loadFirst(urlFor(slot.item.model));
       if (disposed || slot.ticket !== ticket) { textures.freeModel(model); return; }   // the visitor moved on meanwhile
       const holder = stand(slot, model);
       // Build the shaders first, but never wait long: a stuck compile must not keep a model out forever.

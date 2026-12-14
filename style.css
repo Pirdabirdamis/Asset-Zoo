@@ -86,6 +86,7 @@ textarea { padding: 8px 10px; width: 100%; resize: vertical; }
 .chip { font-size: 11px; line-height: 1; padding: 3px 6px; border-radius: 999px; background: #2a3342; color: var(--muted); }
 .chip.heavy, .chip.big-textures { color: var(--warn); }
 .chip.pivot, .chip.scale { color: var(--bad); }
+.chip.game { color: var(--accent); }
 .star { position: absolute; top: 10px; right: 10px; min-width: 40px; min-height: 40px; padding: 0; border-radius: 999px; background: rgba(14, 17, 22, 0.72); font-size: 20px; color: var(--accent); }
 .star[aria-pressed="true"] { background: var(--accent); color: #0b1a14; }
 .empty { grid-column: 1 / -1; padding: 24px 4px; }

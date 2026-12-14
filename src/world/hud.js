@@ -8,7 +8,7 @@
 import { FLAGS, formatCount, formatSize, prettyName } from '../catalog.js';
 import { el } from '../ui/dom.js';
 
-export function createHud(root, { pack, on }) {
+export function createHud(root, { pack, on, gameCopies = false }) {
   const coarse = window.matchMedia?.('(pointer: coarse)').matches;
 
   const canvasHost = el('div', { class: 'world-canvas' });
@@ -20,7 +20,8 @@ export function createHud(root, { pack, on }) {
 
   // top bar
   const where = el('strong', {}, 'Start');
-  const whereSub = el('small', {}, pack.name);
+  const subtitle = gameCopies ? `${pack.name} · game copies` : pack.name;
+  const whereSub = el('small', {}, subtitle);
   const picksCount = el('span', {}, '0');
   const top = el('div', { class: 'world-top' },
     el('button', { type: 'button', class: 'w-btn', onclick: () => on.leave() }, '‹ Leave'),
@@ -62,17 +63,19 @@ export function createHud(root, { pack, on }) {
 
   // The card changes only when the target changes, so taps on its buttons are not lost to a redraw.
   let shownKey = null;
-  function showTarget(model, picked) {
+  function showTarget(model, picked, hasGameCopy = false) {
     if (!model) { card.hidden = true; shownKey = null; return; }
-    const key = `${model.file}|${picked}`;
+    const key = `${model.file}|${picked}|${hasGameCopy}`;
     if (key === shownKey) return;
     shownKey = key;
     card.hidden = false;
+    // A game copy has its pictures shrunk and its origin on the floor, so those two warnings no longer apply to it.
+    const flags = hasGameCopy ? ['game', ...model.flags.filter((f) => f !== 'big-textures' && f !== 'pivot')] : model.flags;
     card.replaceChildren(
       el('div', { class: 'w-target-text' },
         el('strong', {}, prettyName(model.name)),
         el('small', {}, `${formatSize(model.size)} · ${formatCount(model.tris)} triangles`),
-        el('span', { class: 'chips' }, ...model.flags.map((f) => el('span', { class: `chip ${f}`, title: FLAGS[f].text }, FLAGS[f].label)))),
+        el('span', { class: 'chips' }, ...flags.map((f) => el('span', { class: `chip ${f}`, title: FLAGS[f].text }, FLAGS[f].label)))),
       el('div', { class: 'w-target-buttons' },
         el('button', { type: 'button', class: picked ? 'primary on' : 'primary', 'aria-pressed': String(picked), onclick: () => on.pick(model) }, picked ? '★ Picked' : '☆ Pick'),
         el('button', { type: 'button', onclick: () => on.details(model) }, 'Details'),
@@ -100,7 +103,7 @@ export function createHud(root, { pack, on }) {
     say,
     showStick,
     showTarget,
-    setWhere(title, sub = pack.name) { where.textContent = title; whereSub.textContent = sub; },
+    setWhere(title, sub = subtitle) { where.textContent = title; whereSub.textContent = sub; },
     setPickCount(n) { picksCount.textContent = String(n); },
     setSprint(on_) { sprint.setAttribute('aria-pressed', String(on_)); sprint.classList.toggle('active', on_); sprint.textContent = on_ ? 'Walk' : 'Run'; },
     // true while a sheet is open over the world, so walking should stop

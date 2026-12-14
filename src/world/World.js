@@ -13,7 +13,7 @@
 
 import * as THREE from 'three';
 import { getShared } from '../renderer.js';
-import { modelUrl } from '../catalog.js';
+import { gameUrl, loadGameCopy, modelUrl } from '../catalog.js';
 import { picks } from '../picks.js';
 import { openDetail } from '../ui/detail.js';
 import { layoutPack } from './layout.js';
@@ -88,6 +88,7 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
   const coarse = window.matchMedia?.('(pointer: coarse)').matches ?? false;
   const budget = { ...(coarse ? PHONE_BUDGET : DESKTOP_BUDGET) };
   const world = layoutPack(pack);
+  const game = await loadGameCopy(pack);          // the pack's lighter game copies, when it has them
 
   let finished = false;
   let tapped = null;                // a model chosen by tapping
@@ -98,6 +99,7 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
   // ----- the screen -----
   const hud = createHud(root, {
     pack,
+    gameCopies: !!game,
     on: {
       world: () => world,
       leave: () => exit(),
@@ -216,7 +218,8 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
     || (query.has('debug') && query.get('precompile') === '1');
   const streamer = createStreamer({
     scene, world, textures, budget,
-    urlFor: modelUrl,
+    // the game copy first (lighter pictures), the original if that cannot be loaded
+    urlFor: (model) => { const copy = game?.byFile.get(model.file); return copy ? [gameUrl(pack, copy), modelUrl(model)] : modelUrl(model); },
     precompile: parallelCompile ? (object) => renderer.compileAsync(object, camera, scene) : null,   // shaders ready before a model appears
     onState: (item, state) => { itemState[item.index] = state; paintGhost(item); },
   });
@@ -303,7 +306,7 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
     if (candidate?.index !== dismissed) dismissed = -1;  // looked at something else: forget the closed card
     const item = candidate && candidate.index !== dismissed ? candidate : null;
     shownItem = item;
-    hud.showTarget(item?.model ?? null, item ? picks.has(item.model) : false);
+    hud.showTarget(item?.model ?? null, item ? picks.has(item.model) : false, !!item && !!game?.byFile.has(item.model.file));
     if (item) {
       const [sx, sy, sz] = item.model.size;
       frame.position.set(item.x, Math.max(sy, 0.05) / 2, item.z);
@@ -434,7 +437,7 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
 
   if (query.has('debug')) {
     window.__zooWorld = {
-      world, streamer, textures, controls, camera, scene, renderer, hud, picks, budget,
+      world, game, streamer, textures, controls, camera, scene, renderer, hud, picks, budget,
       fps: () => frames.fps,
       pauseDrawing: (on) => { frames.paused = on; },          // tests: skip the slow software drawing
       drawOnce: () => renderer.render(scene, camera),

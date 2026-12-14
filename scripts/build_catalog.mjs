@@ -322,6 +322,8 @@ for (const pack of packs) {
 const index = [];
 for (const file of fs.readdirSync(path.join(ROOT, 'catalog', 'packs')).filter((f) => f.endsWith('.json')).sort()) {
   const { models, ...header } = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalog', 'packs', file), 'utf8'));
+  // A pack with game copies (made by scripts/make_game_copy.mjs) says so, so the zoo knows without asking the server.
+  if (fs.existsSync(path.join(ROOT, 'game', header.id, 'manifest.json'))) header.game = `game/${header.id}`;
   index.push(header);
 }
 fs.writeFileSync(path.join(ROOT, 'catalog', 'index.json'), `${JSON.stringify({ generated: new Date().toISOString().slice(0, 10), threeVersion: importMap.version, thumbnailPixels: PIXELS, packs: index }, null, 1)}\n`);

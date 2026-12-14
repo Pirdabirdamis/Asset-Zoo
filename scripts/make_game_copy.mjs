@@ -21,6 +21,7 @@
 //   4. manifest.json describes every model: size, triangles, category, the pivot change, the pictures it uses.
 //
 // Output: <out>/<pack id>/<Model>.glb, <out>/<pack id>/textures/*.png, <out>/<pack id>/manifest.json
+// It also marks the pack in catalog/index.json (`game`), which is how the zoo knows to use the copies.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -301,6 +302,15 @@ async function makePack(id) {
     models: entries,
   };
   fs.writeFileSync(path.join(outDir, 'manifest.json'), `${JSON.stringify(manifest, null, 1)}\n`);
+
+  // Tell the catalog index this pack has game copies, so the zoo knows without asking the server.
+  // (Same file format as build_catalog.mjs writes: JSON, one space of indent.)
+  if (OUT === path.join(ROOT, 'game')) {
+    const indexFile = path.join(ROOT, 'catalog/index.json');
+    const index = JSON.parse(fs.readFileSync(indexFile, 'utf8'));
+    index.packs.find((p) => p.id === id).game = `game/${id}`;
+    fs.writeFileSync(indexFile, `${JSON.stringify(index, null, 1)}\n`);
+  }
 
   const mb = (n) => (n / 1048576).toFixed(1);
   console.log(`  pictures: ${sourcePictures.size} files, ${mb(texturesBefore)} MB -> ${written.size} files, ${mb(texturesAfter)} MB (${stats.shrunkPictures.size} shrunk)`);

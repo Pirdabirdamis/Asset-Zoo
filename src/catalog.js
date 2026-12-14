@@ -40,6 +40,29 @@ export function modelUrl(model) {
   return [...model.pack.path.split('/'), ...model.file.split('/')].map(encodeURIComponent).join('/');
 }
 
+// ---------- game copies (made by scripts/make_game_copy.mjs, see game/README.md) ----------
+
+// A pack's game-copy manifest, or null when it has none (or cannot be read in a few seconds).
+// Resolves { manifest, byFile } where byFile maps an original's path inside the pack to its manifest entry.
+const gameCache = new Map();
+export function loadGameCopy(pack) {
+  if (!gameCache.has(pack.id)) {
+    gameCache.set(pack.id, (async () => {
+      // The catalog index says which packs have game copies, so packs without them cost no request (and no 404).
+      const header = (await loadIndex()).packs.find((p) => p.id === pack.id);
+      if (!header?.game) return null;
+      const fetched = fetch(`${header.game.split('/').map(encodeURIComponent).join('/')}/manifest.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+      const patience = new Promise((resolve) => setTimeout(resolve, 4000, null));
+      const manifest = await Promise.race([fetched, patience]);
+      return manifest?.models ? { manifest, byFile: new Map(manifest.models.map((e) => [e.source, e])) } : null;
+    })());
+  }
+  return gameCache.get(pack.id);
+}
+
+// Where a model's game copy is, as a URL relative to index.html.
+export const gameUrl = (pack, entry) => `game/${encodeURIComponent(pack.id)}/${encodeURIComponent(entry.file)}`;
+
 // ---------- showing numbers in plain words ----------
 
 export const prettyName = (name) => name.replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -63,6 +86,7 @@ export const FLAGS = {
   heavy: { label: 'heavy', text: 'Over 10,000 triangles. Fine to look at, but simplify it before a phone draws many of them.' },
   'big-textures': { label: 'big textures', text: 'A texture larger than 1024 px. Phones want 1024 px or smaller (RULES.md in Dreamers).' },
   pivot: { label: 'pivot off base', text: 'Its origin is not at the bottom, so it will not sit on the floor where it is placed until it is offset.' },
+  game: { label: 'game copy', text: 'This model has a game copy: pictures at most 1024 px and the origin on the floor. The world shows that one.' },
   scale: { label: 'odd scale', text: 'Very large (over 12 m) or very small (under 5 cm). It will need a scale factor.' },
 };
 

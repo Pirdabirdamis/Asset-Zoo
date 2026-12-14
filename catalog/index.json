@@ -371,7 +371,8 @@
     "workbench": 2
    },
    "cover": "catalog/thumbs/quaternius--fantasy-props-megakit-standard/exports-gltf-anvil.webp",
-   "triangles": 121603
+   "triangles": 121603,
+   "game": "game/quaternius--fantasy-props-megakit-standard"
   },
   {
    "id": "quaternius--medieval-village-megakit-standard",
@@ -405,7 +406,8 @@
     "window": 14
    },
    "cover": "catalog/thumbs/quaternius--medieval-village-megakit-standard/gltf-balcony-cross-corner.webp",
-   "triangles": 117880
+   "triangles": 117880,
+   "game": "game/quaternius--medieval-village-megakit-standard"
   },
   {
    "id": "quaternius--stylized-nature-megakit-standard",
@@ -436,7 +438,8 @@
     "rock": 13
    },
    "cover": "catalog/thumbs/quaternius--stylized-nature-megakit-standard/gltf-bush-common.webp",
-   "triangles": 148947
+   "triangles": 148947,
+   "game": "game/quaternius--stylized-nature-megakit-standard"
   }
  ]
 }
