@@ -97,7 +97,7 @@ window.runBatch = async function runBatch(items, pixels) {
       scene.add(root);
       root.updateMatrixWorld(true);
 
-      const box = new THREE.Box3().setFromObject(root);
+      const box = new THREE.Box3().setFromObject(root, true);   // true = from the vertices, not the bounds a file declares (a few files declare wrong ones)
       const sphere = box.getBoundingSphere(new THREE.Sphere());
       const facts = measure(gltf, box);
 

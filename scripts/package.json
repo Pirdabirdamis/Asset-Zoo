@@ -1,0 +1,12 @@
+{
+  "name": "asset-zoo-scripts",
+  "private": true,
+  "description": "Dev-only tools for the Asset Zoo repo. The zoo app itself uses no npm.",
+  "type": "module",
+  "dependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "sharp": "0.35.6"
+  }
+}
