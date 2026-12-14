@@ -23,6 +23,7 @@ Read `docs/HANDOFF.md` at the start of every session and update it at the end.
 ## The catalog
 - `catalog/` is **generated** by `node scripts/build_catalog.mjs`, never edited by hand. It holds one JSON file per pack, an index, and a small thumbnail for every model. Rebuild it whenever a pack is added (the script skips packs that are already done; `--force` redoes them).
 - Each model's entry records: name, pack, path, category (worked out from its name and folder, or from the maker's own category where the pack lists one), real size in meters, triangle count, textures, animations, and flags for anything odd (very large or small, pivot not at the base, big textures).
+- `index.json` also has a `game` field for a pack that has game copies in `game/` (set by the builder and by `scripts/make_game_copy.mjs`), which is how the worlds know to use them.
 - The app browses the catalog and loads a model only when its 3D view is opened. It never loads a whole pack at once, and it works without the model files at all (thumbnails and facts only), so a copy of just the catalog can be used as a private preview.
 - The pick list is what leaves the zoo: plain text naming each model's pack, folder and file. It is the input for putting chosen models into Dreamers.
 

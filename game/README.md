@@ -43,6 +43,11 @@ node scripts/make_game_copy.mjs quaternius--medieval-village-megakit-standard --
 
 Pack ids are in `catalog/index.json`. Options: `--max 512` (a smaller picture cap), `--vertical-only` (put the lowest point on the floor but keep the maker's sideways origin, if the horizontal change is not wanted), `--out <folder>`, `--force` (replace an existing copy), `--limit 5` (try on the first five models).
 
+## Where they are used
+
+- **The zoo's walkable worlds** load the game copies for any pack that has them (`catalog/index.json` carries a `game` field for those packs; the catalog builder and `make_game_copy.mjs` both set it), and fall back to the original if a copy cannot be loaded. The same walk through Medieval Village downloads 19 MB instead of 50 MB.
+- **Dreamers** keeps a copy of them in `assets/stock/` as the edit-mode palette. Its `core/Assets.js` shares each picture between models, so many pieces can be used together.
+
 ## What it does not do
 
 - **No compressed (KTX2) pictures.** That is the real fix for phone memory, but it needs a tool that is not available in the cloud session. Shrinking is the lever used. KTX2 can be added later by running these files through gltf.report or a tool on a Mac.

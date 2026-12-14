@@ -27,6 +27,7 @@ Choose one pack and tap **Walk in** (or **Walk to it** on a model's sheet) to st
 - **Keyboard and mouse (for testing):** W A S D or arrows, Shift to run, drag to look, Esc to leave.
 - The model in the middle of the screen (or the one you tapped) gets a card with **Pick** and **Details**. Picks go into the same list as in the browser.
 - There is no collision: you can walk through things.
+- A pack with **game copies** (see below; the three Quaternius packs so far) is walked with those: the same walk downloads about 60% less, and a model's card says "game copy" instead of the big-texture and pivot warnings. If a copy cannot be loaded, the original is used.
 - A link such as `?world=<pack id>&focus=<model file>` opens a pack's world straight away. Add `?debug` to expose `window.__zooWorld` for tests.
 - It needs the model files, so on a copy without `packs/` (such as the private preview) you can walk the layout, but models stay as boxes and a note says so.
 
