@@ -136,6 +136,7 @@ export function createTextureCache({ anisotropy = 4 } = {}) {
   function freeModel(model) {
     const { scene, keys } = model;
     scene.traverse((node) => {
+      node.dispose?.();                         // per-object renderer state (instanced buffers and the like)
       node.geometry?.dispose();
       const materials = Array.isArray(node.material) ? node.material : node.material ? [node.material] : [];
       for (const material of materials) {

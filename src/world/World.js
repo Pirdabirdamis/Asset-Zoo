@@ -209,9 +209,15 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
 
   // ----- models in and out -----
   const textures = createTextureCache({ anisotropy: coarse ? 2 : 4 });
+  // Building a model's shaders before it appears only helps where the browser can do it in parallel;
+  // elsewhere three.js would just print a warning for every model. (?debug&precompile=1 forces it, for tests.)
+  const query = new URLSearchParams(location.search);
+  const parallelCompile = renderer.getContext().getSupportedExtensions()?.includes('KHR_parallel_shader_compile')
+    || (query.has('debug') && query.get('precompile') === '1');
   const streamer = createStreamer({
     scene, world, textures, budget,
     urlFor: modelUrl,
+    precompile: parallelCompile ? (object) => renderer.compileAsync(object, camera, scene) : null,   // shaders ready before a model appears
     onState: (item, state) => { itemState[item.index] = state; paintGhost(item); },
   });
 
@@ -337,7 +343,8 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
   fit();
 
   // ----- the loop -----
-  const clock = new THREE.Clock();
+  const timer = new THREE.Timer();          // Clock is deprecated in three.js r183
+  timer.connect(document);                  // pauses while the tab is hidden
   let sinceStream = 1;
   let sinceTarget = 1;
   let sinceWhere = 1;
@@ -347,7 +354,8 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
   const frames = { count: 0, since: performance.now(), fps: 0, paused: false };
 
   function tick() {
-    const dt = Math.min(clock.getDelta(), 0.1);
+    timer.update();
+    const dt = Math.min(timer.getDelta(), 0.1);
     controls.update(dt);
     streamer.animate(dt);
 
@@ -395,6 +403,7 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
     finished = true;
     renderer.setAnimationLoop(null);
     resizer.disconnect();
+    timer.dispose();
     window.removeEventListener('keydown', onKey);
     for (const off of unsubscribers) off();
     controls.dispose();
@@ -423,7 +432,7 @@ export async function enterWorld(pack, { focus = null, onExit = () => {} } = {})
   if (focus) walkToModel(focus);
   updateTarget();
 
-  if (new URLSearchParams(location.search).has('debug')) {
+  if (query.has('debug')) {
     window.__zooWorld = {
       world, streamer, textures, controls, camera, scene, renderer, hud, picks, budget,
       fps: () => frames.fps,

@@ -22,7 +22,9 @@ const SWAP_MARGIN = 4;        // a newcomer must be this much nearer than the mo
 export const PHONE_BUDGET = { items: 60, tris: 260000, bytes: 150e6, load: 22, unload: 36, concurrent: 3, animate: 16 };
 export const DESKTOP_BUDGET = { items: 110, tris: 600000, bytes: 320e6, load: 30, unload: 46, concurrent: 4, animate: 24 };
 
-export function createStreamer({ scene, world, textures, urlFor, budget, onState = () => {} }) {
+// `precompile(object)` (optional) is awaited before a new model is shown: it builds the model's shader
+// programs ahead of time so the picture does not stall for a moment when the model appears.
+export function createStreamer({ scene, world, textures, urlFor, budget, onState = () => {}, precompile = null }) {
   const slots = world.items.map((item) => ({
     item, state: 'far', holder: null, model: null, mixer: null, ticket: 0, dist: Infinity, weight: item.model.textureMax >= 4096 ? 2 : 1,
   }));
@@ -42,7 +44,11 @@ export function createStreamer({ scene, world, textures, urlFor, budget, onState
     try {
       const model = await textures.loadModel(urlFor(slot.item.model));
       if (disposed || slot.ticket !== ticket) { textures.freeModel(model); return; }   // the visitor moved on meanwhile
-      place(slot, model);
+      const holder = stand(slot, model);
+      // Build the shaders first, but never wait long: a stuck compile must not keep a model out forever.
+      if (precompile) await Promise.race([precompile(holder).catch(() => {}), new Promise((r) => setTimeout(r, 3000))]);
+      if (disposed || slot.ticket !== ticket) { textures.freeModel(model); return; }
+      show(slot, model, holder);
       set(slot, 'loaded');
     } catch (error) {
       if (!disposed && slot.ticket === ticket) { slot.error = String(error); set(slot, 'failed'); }
@@ -52,7 +58,8 @@ export function createStreamer({ scene, world, textures, urlFor, budget, onState
   }
 
   // Stand the model on its cell: centred over it, resting on the ground whatever its own origin was.
-  function place(slot, model) {
+  // Returns the holder that carries it; it is not in the scene yet.
+  function stand(slot, model) {
     const root = model.scene;
     root.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(root);
@@ -62,14 +69,18 @@ export function createStreamer({ scene, world, textures, urlFor, budget, onState
     const holder = new THREE.Group();
     holder.position.set(slot.item.x, 0, slot.item.z);
     holder.add(root);
-    scene.add(holder);
+    return holder;
+  }
 
+  // Put a standing model into the scene.
+  function show(slot, model, holder) {
+    scene.add(holder);
     slot.holder = holder;
     slot.model = model;
     counts.loads++;
     if (model.animations.length) {            // characters with their own clips get a gentle idle
       const clip = model.animations.find((a) => /idle/i.test(a.name)) ?? model.animations[0];
-      slot.mixer = new THREE.AnimationMixer(root);
+      slot.mixer = new THREE.AnimationMixer(model.scene);
       slot.mixer.clipAction(clip).play();
     }
   }
